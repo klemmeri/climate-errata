@@ -769,6 +769,15 @@
    "note": "Method read: variable-threshold droughts, fixed-threshold floods with a 10-day independence gap, transitions counted per catchment; natural vs regulated difference (5.9 vs 5.1 seasonal transitions) tested with an exact Poisson test. With about 500 catchments in each group the difference would remain clear even allowing for variation between catchments. Event data (HydroShare) could not be reached, so nothing was rerun. No material error found."
   },
   {
+   "cite": "Raphael, Maierhofer, Fogt, Hobbs & Handcock 2025, Communications Earth & Environment",
+   "topic": "A twenty-first century structural change in Antarctica's sea ice system (extreme minima, increased persistence)",
+   "doi": "10.1038/s43247-025-02107-5",
+   "side": "mainstream",
+   "outcome": "nomaterial",
+   "checked": "2026-11-28",
+   "note": "Using the authors' Zenodo archive (14741174), we checked whether the rise in persistence could come from joining a statistical reconstruction (before November 1978) to satellite observations. It does not: the reconstruction members used in the paper are, if anything, more persistent and more variable before 1979 (lag-1 autocorrelation of monthly anomalies, median 0.86; standard deviation 1.13) than the observations of 1979–2007 (0.73; 0.74), and the increase appears within the satellite record itself (0.71 in 1988–2006 to 0.91 in 2007–2024). No material error found."
+  },
+  {
    "cite": "Hirschi, Crezee, Stradiotti, Dorigo & Seneviratne 2025, Hydrology and Earth System Sciences",
    "topic": "Soil drying trends 2000–2022 from ESA CCI soil moisture and reanalyses",
    "doi": "10.5194/hess-29-397-2025",

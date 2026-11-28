@@ -769,6 +769,69 @@
    "note": "Method read: variable-threshold droughts, fixed-threshold floods with a 10-day independence gap, transitions counted per catchment; natural vs regulated difference (5.9 vs 5.1 seasonal transitions) tested with an exact Poisson test. With about 500 catchments in each group the difference would remain clear even allowing for variation between catchments. Event data (HydroShare) could not be reached, so nothing was rerun. No material error found."
   },
   {
+   "cite": "Hirschi, Crezee, Stradiotti, Dorigo & Seneviratne 2025, Hydrology and Earth System Sciences",
+   "topic": "Soil drying trends 2000–2022 from ESA CCI soil moisture and reanalyses",
+   "doi": "10.5194/hess-29-397-2025",
+   "side": "mainstream",
+   "outcome": "reviewed",
+   "checked": "2026-11-28",
+   "note": "Method read. Trends (Theil–Sen, Mann–Kendall) are reported only where several products agree; the satellite record's sensor changes are handled by the producers' break adjustment, and the paper itself discusses known artefacts (ASCAT wetting trends, MERRA-2 stream joins). Not rerun. No material error found."
+  },
+  {
+   "cite": "Liu, Wang, Zhao et al. 2025, Hydrology and Earth System Sciences",
+   "topic": "Evapotranspiration stress and its sensitivity to soil moisture in China",
+   "doi": "10.5194/hess-29-3379-2025",
+   "side": "mainstream",
+   "outcome": "reviewed",
+   "checked": "2026-11-28",
+   "note": "Method read. The stress index (actual over potential evapotranspiration) and soil moisture are from ERA5-based data, with time-varying regression sensitivities. Not rerun. No material error found."
+  },
+  {
+   "cite": "Turkeltaub & Bel 2024, Hydrology and Earth System Sciences",
+   "topic": "Effect of changes in precipitation and potential evapotranspiration statistics on groundwater recharge in drylands",
+   "doi": "10.5194/hess-28-4263-2024",
+   "side": "mainstream",
+   "outcome": "reviewed",
+   "checked": "2026-11-28",
+   "note": "Method read. A modelling sensitivity study (HYDRUS-1D at 196 sites with stochastic climate series); results are model responses to prescribed changes, not observed trends. Not rerun. No material error found."
+  },
+  {
+   "cite": "Dang & Pokhrel 2024, Hydrology and Earth System Sciences",
+   "topic": "Mekong river regimes over eight decades and the role of dams",
+   "doi": "10.5194/hess-28-3347-2024",
+   "side": "mainstream",
+   "outcome": "reviewed",
+   "checked": "2026-11-28",
+   "note": "Method read. Dam effects are the difference between paired model runs with and without dams (1940–2022), validated against 13 Mekong River Commission gauges; the paper states its limits (dam inputs, omitted land use and sand mining). Not rerun. No material error found."
+  },
+  {
+   "cite": "Wan, Lin, Pielke, Zeng & Nelson 2024, Hydrology and Earth System Sciences",
+   "topic": "Global total precipitable water trends 1958–2021",
+   "doi": "10.5194/hess-28-2123-2024",
+   "side": "mainstream",
+   "outcome": "reviewed",
+   "checked": "2026-11-28",
+   "note": "Method read. Trends from ERA5 and JRA-55 with radiosonde and satellite comparisons; the paper tests the reanalyses for change points, notes the early-1990s discontinuity and treats post-1993 trends as more reliable. Not rerun. No material error found."
+  },
+  {
+   "cite": "Fang, Bevacqua, Rakovec & Zscheischler 2024, Hydrology and Earth System Sciences",
+   "topic": "Spatial extent of European floods 1951–2020",
+   "doi": "10.5194/hess-28-3755-2024",
+   "side": "mainstream",
+   "outcome": "reviewed",
+   "checked": "2026-11-28",
+   "note": "Method read. Flood extent from mHM runoff driven by E-OBS; the paper notes the change in E-OBS station density and checks the trends with GloFAS and an ERA5-driven run. Not rerun. No material error found."
+  },
+  {
+   "cite": "Marra, Koukoula, Canale & Peleg 2024, Hydrology and Earth System Sciences",
+   "topic": "Projecting sub-hourly extreme precipitation from temperature shifts (TENAX)",
+   "doi": "10.5194/hess-28-375-2024",
+   "side": "mainstream",
+   "outcome": "reviewed",
+   "checked": "2026-11-28",
+   "note": "Method read. The method is validated by a split-sample hindcast (fitted on 1981–1999, tested on 2000–2018) at Swiss stations. Not rerun. No material error found."
+  },
+  {
    "cite": "Wang, Luo, Song, Wu, Chen & Zhang 2024, Geophysical Research Letters",
    "topic": "Precipitation seasonality (wet-season minus dry-season 3-month totals) amplifies as Earth warms",
    "doi": "10.1029/2024GL109132",

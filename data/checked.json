@@ -769,6 +769,15 @@
    "note": "Method read: variable-threshold droughts, fixed-threshold floods with a 10-day independence gap, transitions counted per catchment; natural vs regulated difference (5.9 vs 5.1 seasonal transitions) tested with an exact Poisson test. With about 500 catchments in each group the difference would remain clear even allowing for variation between catchments. Event data (HydroShare) could not be reached, so nothing was rerun. No material error found."
   },
   {
+   "cite": "Zhong, Tian, Kim, Yuan, Liu, Zhu, Wu, Wang & Wang 2025, Communications Earth & Environment",
+   "topic": "Daily fraction of precipitation transformed into terrestrial water storage (about 64%) in 121 river basins, 2002–2021",
+   "doi": "10.1038/s43247-024-01967-7",
+   "side": "mainstream",
+   "outcome": "reviewed",
+   "checked": "2026-11-28",
+   "note": "Method read. The 64% is the fitted coefficient of a linear-reservoir model (storage decays exponentially and gains a fixed fraction of each day's precipitation) calibrated to detrended, deseasonalized GRACE anomalies; it is a model parameter rather than a measured share of rainfall. Not rerun. No material error found."
+  },
+  {
    "cite": "Raphael, Maierhofer, Fogt, Hobbs & Handcock 2025, Communications Earth & Environment",
    "topic": "A twenty-first century structural change in Antarctica's sea ice system (extreme minima, increased persistence)",
    "doi": "10.1038/s43247-025-02107-5",

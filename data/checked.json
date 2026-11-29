@@ -929,6 +929,24 @@
    "outcome": "reviewed",
    "checked": "2026-11-29",
    "note": "Method read and the bias-adjustment code checked against the paper (ClimateImpactLab/dodola: QDM training and yearly adjustment windows, wet-day frequency pre- and post-correction, precipitation and temperature-range limits). The code matches the described method; clipping of extreme precipitation and its counts are disclosed in the paper. Not rerun on the dataset. No material error found."
+  },
+  {
+   "cite": "Wang et al. 2024, Journal of Geophysical Research: Atmospheres",
+   "topic": "Increasing occurrence of sudden turns from drought to flood over China, 1961–2020 (about 699 stations)",
+   "doi": "10.1029/2023JD039974",
+   "side": "mainstream",
+   "outcome": "reviewed",
+   "checked": "2026-11-29",
+   "note": "Method read: SPEI-based drought (at least 40 days below −0.5) followed within 10 days by 3-, 5- or 10-day rainfall above the 99.5th, 99.3rd or 98.7th percentile; Mann–Kendall trends; Bayesian regression for the contributions of drought frequency, flood frequency and rainfall variability. Station data not public, so not rerun. No material error found."
+  },
+  {
+   "cite": "Choi, Khalifa & Eltahir 2024, Geophysical Research Letters",
+   "topic": "Climate change impact on \"outdoor days\" (daily mean temperature 10–25 °C) over the United States: ERA5 1959–2021 and NEX-GDDP projections to 2100",
+   "doi": "10.1029/2024GL111607",
+   "side": "mainstream",
+   "outcome": "reviewed",
+   "checked": "2026-11-29",
+   "note": "Method read: outdoor days counted from daily mean temperature thresholds (or wet-bulb 8–17 °C) in ERA5 and bias-corrected NEX-GDDP-CMIP5/CMIP6 projections, 1976–2005 vs 2071–2100. Not rerun. No material error found."
   }
  ],
  "other_since": "early November 2026",

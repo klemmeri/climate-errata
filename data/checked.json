@@ -902,6 +902,15 @@
    "outcome": "reviewed",
    "checked": "2026-11-28",
    "note": "Method read: compound days from ERA5 temperature and soil-moisture percentiles (1982–2011 baseline), coupling from the π diagnostic of Miralles et al. (2012) with anomalies standardized on 1982–2001. The two baselines differ but this does not affect the 2022 result. Reanalysis-based, so land–atmosphere coupling reflects the ERA5 land model. Not rerun. No material error found."
+  },
+  {
+   "cite": "Raghuraman et al. 2024, Atmospheric Chemistry and Physics",
+   "topic": "The 2023 global warming spike was driven by the El Niño–Southern Oscillation (64 unforced model runs, 58,021 years)",
+   "doi": "10.5194/acp-24-11275-2024",
+   "side": "mainstream",
+   "outcome": "nomaterial",
+   "checked": "2026-11-29",
+   "note": "Recomputed the multi-model spike probabilities from the per-model values in the archived notebook (Zenodo 13852018) and tested the main comparisons model by model: a spike is more likely after a long La Niña turning into El Niño than after El Niño alone (paired test p ≈ 0.0005), and more likely with El Niño than without (57 of 64 models higher, none lower). The conclusions hold. No material error found."
   }
  ],
  "other_since": "early November 2026",

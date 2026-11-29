@@ -911,6 +911,24 @@
    "outcome": "nomaterial",
    "checked": "2026-11-29",
    "note": "Recomputed the multi-model spike probabilities from the per-model values in the archived notebook (Zenodo 13852018) and tested the main comparisons model by model: a spike is more likely after a long La Niña turning into El Niño than after El Niño alone (paired test p ≈ 0.0005), and more likely with El Niño than without (57 of 64 models higher, none lower). The conclusions hold. No material error found."
+  },
+  {
+   "cite": "Olivetti & Messori 2024, Geoscientific Model Development",
+   "topic": "Do data-driven models beat numerical models in forecasting weather extremes? IFS HRES vs Pangu-Weather and GraphCast, 2020",
+   "doi": "10.5194/gmd-17-7915-2024",
+   "side": "mainstream",
+   "outcome": "reviewed",
+   "checked": "2026-11-29",
+   "note": "Method read: all models verified against ERA5 in the main text, with HRES verified against its own analysis in Appendix D; regional and grid-point extreme thresholds; code archived (Zenodo 13329880). Not rerun. No material error found."
+  },
+  {
+   "cite": "Gergel et al. 2024, Geoscientific Model Development",
+   "topic": "Global Downscaled Projections for Climate Impacts Research (GDPCIR): quantile delta mapping and analog downscaling of CMIP6",
+   "doi": "10.5194/gmd-17-191-2024",
+   "side": "mainstream",
+   "outcome": "reviewed",
+   "checked": "2026-11-29",
+   "note": "Method read and the bias-adjustment code checked against the paper (ClimateImpactLab/dodola: QDM training and yearly adjustment windows, wet-day frequency pre- and post-correction, precipitation and temperature-range limits). The code matches the described method; clipping of extreme precipitation and its counts are disclosed in the paper. Not rerun on the dataset. No material error found."
   }
  ],
  "other_since": "early November 2026",

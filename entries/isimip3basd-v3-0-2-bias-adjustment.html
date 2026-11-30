@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ISIMIP3BASD v3.0.2 bias adjustment (plotting position) — Climate Errata</title>
+<meta name="description" content="In map_quantiles_non_parametric_brute_force the source ranks are divided by n instead of n−1, so the largest value never maps to the largest target va">
+<link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
+<body>
+<header class="site"><div class="banner"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><path d="M7 27 L13 22 L18 25 L24 15 L29 18 L34 10" fill="none" stroke="#7cc4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 31 L34 31" stroke="currentColor" stroke-opacity=".35" stroke-width="1.6"/><circle cx="24" cy="15" r="5.2" fill="none" stroke="#f4c26b" stroke-width="2.4"/><path d="M27.8 18.8 L31.5 22.5" stroke="#f4c26b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="bt"><span class="bn">Climate Errata</span><span class="tag">Independent, reproducible checks of weather, climate and environmental papers, datasets and code</span></span></a></div></div>
+<nav class="site"><div class="wrap"><a href="/">Register</a><a href="/checked.html">What we checked</a><a href="/recommendations.html">Method recommendations</a><a href="/recommendations.html">Method recommendations</a><a href="/datasets/">Datasets</a><a href="/search.html">Search</a><a href="/doi.html">Discuss a DOI</a><a href="/report.html">Write to us</a><a href="/about.html">How it works</a><a href="/policies.html">Policies</a><a href="/updates.html">Updates</a><a href="https://github.com/klemmeri/climate-errata/discussions">Discussions</a></div></nav></header>
+
+<main><div class="wrap">
+<p class="meta"><a href="/">← Register</a></p>
+<h1>ISIMIP3BASD v3.0.2 bias adjustment (plotting position)</h1>
+<div class="meta"><span class="pill st-reported">Reported (open)</span><span class="pill type">code</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: High</a></div>
+<h2>What it is</h2>
+<p>ISIMIP3BASD is the bias-adjustment and statistical-downscaling method (and Python code) used to produce the ISIMIP3 climate input data, which drive impact models of crops, water, health and ecosystems in the Inter-Sectoral Impact Model Intercomparison Project.</p>
+<h2>Finding</h2>
+<p>In map_quantiles_non_parametric_brute_force the source ranks are divided by n instead of n−1, so the largest value never maps to the largest target value. Used for pr, sfcWind and tasrange in the ISIMIP3 production settings. With no bias and no change (output should equal input) the precipitation mean annual maximum comes out about 7% low and the record maximum about 20% low; wind and diurnal-range tails are also low. Means change by only 1–3%.</p>
+<table class="facts">
+<tr><th>Verdict</th><td>Real error</td></tr>
+<tr><th>Significance</th><td><strong>High</strong> (Size 2 · Reach 2 · Consequence 1 = 5 of 6)<div class="meta" style="margin-top:4px">Basis: Upper tail of precipitation about 7% low in annual maxima and about 20% low in record maxima when nothing should change (S2); ISIMIP3 bias-adjusted climate data drive impact models worldwide (R2); effect on the released ISIMIP3b data not tested (C1)</div></td></tr>
+<tr><th>Outcome</th><td>Reported – no response (3 weeks)</td></tr>
+
+<tr><th>Where reported</th><td>Email to the code author, 7 Nov 2026, with a reproduction script; dated notice 22 Nov 2026 (a follow-up that day was rejected by the recipient&#x27;s spam filter)<br><a href="https://doi.org/10.5194/gmd-12-3055-2019">https://doi.org/10.5194/gmd-12-3055-2019</a></td></tr>
+<tr><th>Date</th><td>2026-11-30</td></tr>
+</table>
+<h2>Summary</h2>
+<p>ISIMIP3BASD v3.0.2 (Lange 2019, <i>Geoscientific Model Development</i>; latest release 2022) maps simulated values onto observed quantiles. In one function the source values are given plotting positions that never reach 1, so the largest simulated value is mapped below the largest target value. In the ISIMIP3 production settings this pulls the upper tail of precipitation, wind speed and diurnal temperature range down. In a test where nothing should change, the precipitation mean annual maximum comes out about 7% low.</p>
+
+<h2>What we found</h2>
+<ul>
+<li><b>The line.</b> In <code>utility_functions.map_quantiles_non_parametric_brute_force</code> the source plotting positions are <code>(rankdata(x) - 1) / x.size</code>, so the largest value gets (n−1)/n, while the target positions run from 0 to 1 (<code>np.linspace(0, 1, y.size)</code>). Mapping the values [1, 2, 3, 4, 10] onto themselves returns [1, 1.8, 2.6, 3.4, 5.2]. Dividing by <code>x.size - 1</code> gives the identity.</li>
+<li><b>Where it is used.</b> The function is called from <code>map_quantiles_parametric_trend_preserving</code> whenever a distribution and a threshold are both set. In the ISIMIP3 production settings (the package's application example) that is precipitation (gamma), near-surface wind speed and diurnal temperature range (Weibull), and through the range also daily maximum and minimum temperature. In the 31-day running-window mode the largest value in each window is pulled toward the second largest.</li>
+<li><b>Size of the effect.</b> Synthetic data with no bias and no change, production settings, 30 years, four runs; the output should equal the input:</li>
+</ul>
+<table class="data">
+<tr><th>Variable</th><th>Mean annual maximum: input → current → corrected</th><th>Record maximum: input → current → corrected</th></tr>
+<tr><td>Precipitation (mm/day)</td><td>31.2 → <b>29.0</b> → 31.9</td><td>46–52 → <b>40.8</b> → 50.6</td></tr>
+<tr><td>Wind speed (m/s)</td><td>12.7 → <b>12.1</b> → 12.7</td><td>15.7–17.4 → <b>13.6</b> → 16.2</td></tr>
+<tr><td>Diurnal temperature range (K)</td><td>18.6 → <b>18.0</b> → 18.6</td><td>21.5–23.0 → <b>19.4</b> → 21.9</td></tr>
+</table>
+<ul>
+<li>Wet-day 99.9th percentile of precipitation: about 8% low. Means change by only 1–3%. With a bias and a 20% wetter future, correcting the line raises the precipitation mean annual maximum from 33.6 to 38.2 mm (+14%).</li>
+<li><b>Limits.</b> The corrected version runs 2–4% high on the extreme measures in the no-change test; we have not explained that. We have not tested the effect on the released ISIMIP3b data, and we have not tested the random-seed reset in the same code path.</li>
+<li><b>Related code.</b> ECMWF's ibicus copies the same line in its "isimipv3.0" mode; its default mode differs.</li>
+</ul>
+
+<h2>Who is affected</h2>
+<p>Users of ISIMIP3 bias-adjusted climate data, and anyone running ISIMIP3BASD v3.0.2 (or ibicus in its ISIMIP v3.0 mode) for precipitation, wind or temperature-range extremes: heavy-rainfall, flood, wind-damage and heat-extreme impact studies. Means and moderate quantiles are little affected.</p>
+
+<h2>Response</h2>
+<p>Reported to the code author on 7 November 2026 with a reproduction script. A follow-up on 22 November was rejected by the recipient's spam filter, and a plain-text dated notice was sent the same day naming this listing date. No response after three weeks.</p>
+
+<h2>What users can do</h2>
+<p>Change the plotting position to <code>(rankdata(x) - 1) / (x.size - 1)</code> before running the adjustment, or treat upper-tail statistics of the adjusted precipitation, wind and temperature-range data with caution.</p>
+
+<h2>Reproduce</h2>
+<p>ISIMIP3BASD v3.0.2 (Zenodo release, 2022). The no-change test generates synthetic daily series, runs the bias adjustment with the production settings from the package's application example, and compares annual maxima of output and input. Our script is available on request through the register.</p>
+
+<section id="affected" data-entry="isimip3basd-v3-0-2-bias-adjustment"></section><script src="/assets/affected.js" defer></script>
+<section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=ISIMIP3BASD%20v3.0.2%20bias%20adjustment%20%28plotting%20position%29">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>
+<section class="comments"><h2>Discussion</h2><p class="meta" style="display:block">Questions and discussion are welcome: ask other readers, the authors or the maintainer. Authors and developers are especially welcome to reply. Comments use GitHub Discussions (sign in with GitHub). No GitHub account? <a href="/report.html">Write to us</a>.</p>
+<div class="policy"><b>Found a new error?</b> Please tell the authors or data producers first, or <a href="/report.html">report it to us privately</a>. New error claims posted here may be hidden until the responsible party has been contacted. <a href="/about.html#posting">Posting policy</a></div>
+
+<script src="https://giscus.app/client.js" data-repo="klemmeri/climate-errata" data-repo-id="R_kgDOV30cyQ" data-category="Announcements" data-category-id="DIC_kwDOV30cyc4DLu90" data-mapping="pathname" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="preferred_color_scheme" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script></section>
+</div></main>
+<footer class="site"><div class="wrap">Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, School of Meteorology, University of Oklahoma. Content CC BY 4.0; code MIT. Corrections to our own entries are made openly and dated. · <a href="/policies.html">Policies and privacy</a> · <a href="/updates.html">Site updates</a> · <a href="/stats.html">Site statistics</a> · <a href="/report.html">Write to us</a></div></footer>
+</body></html>

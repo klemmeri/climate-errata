@@ -1,0 +1,32 @@
+<h2>Summary</h2>
+<p>ISIMIP3BASD v3.0.2 (Lange 2019, <i>Geoscientific Model Development</i>; latest release 2022) maps simulated values onto observed quantiles. In one function the source values are given plotting positions that never reach 1, so the largest simulated value is mapped below the largest target value. In the ISIMIP3 production settings this pulls the upper tail of precipitation, wind speed and diurnal temperature range down. In a test where nothing should change, the precipitation mean annual maximum comes out about 7% low.</p>
+
+<h2>What we found</h2>
+<ul>
+<li><b>The line.</b> In <code>utility_functions.map_quantiles_non_parametric_brute_force</code> the source plotting positions are <code>(rankdata(x) - 1) / x.size</code>, so the largest value gets (n−1)/n, while the target positions run from 0 to 1 (<code>np.linspace(0, 1, y.size)</code>). Mapping the values [1, 2, 3, 4, 10] onto themselves returns [1, 1.8, 2.6, 3.4, 5.2]. Dividing by <code>x.size - 1</code> gives the identity.</li>
+<li><b>Where it is used.</b> The function is called from <code>map_quantiles_parametric_trend_preserving</code> whenever a distribution and a threshold are both set. In the ISIMIP3 production settings (the package's application example) that is precipitation (gamma), near-surface wind speed and diurnal temperature range (Weibull), and through the range also daily maximum and minimum temperature. In the 31-day running-window mode the largest value in each window is pulled toward the second largest.</li>
+<li><b>Size of the effect.</b> Synthetic data with no bias and no change, production settings, 30 years, four runs; the output should equal the input:</li>
+</ul>
+<table class="data">
+<tr><th>Variable</th><th>Mean annual maximum: input → current → corrected</th><th>Record maximum: input → current → corrected</th></tr>
+<tr><td>Precipitation (mm/day)</td><td>31.2 → <b>29.0</b> → 31.9</td><td>46–52 → <b>40.8</b> → 50.6</td></tr>
+<tr><td>Wind speed (m/s)</td><td>12.7 → <b>12.1</b> → 12.7</td><td>15.7–17.4 → <b>13.6</b> → 16.2</td></tr>
+<tr><td>Diurnal temperature range (K)</td><td>18.6 → <b>18.0</b> → 18.6</td><td>21.5–23.0 → <b>19.4</b> → 21.9</td></tr>
+</table>
+<ul>
+<li>Wet-day 99.9th percentile of precipitation: about 8% low. Means change by only 1–3%. With a bias and a 20% wetter future, correcting the line raises the precipitation mean annual maximum from 33.6 to 38.2 mm (+14%).</li>
+<li><b>Limits.</b> The corrected version runs 2–4% high on the extreme measures in the no-change test; we have not explained that. We have not tested the effect on the released ISIMIP3b data, and we have not tested the random-seed reset in the same code path.</li>
+<li><b>Related code.</b> ECMWF's ibicus copies the same line in its "isimipv3.0" mode; its default mode differs.</li>
+</ul>
+
+<h2>Who is affected</h2>
+<p>Users of ISIMIP3 bias-adjusted climate data, and anyone running ISIMIP3BASD v3.0.2 (or ibicus in its ISIMIP v3.0 mode) for precipitation, wind or temperature-range extremes: heavy-rainfall, flood, wind-damage and heat-extreme impact studies. Means and moderate quantiles are little affected.</p>
+
+<h2>Response</h2>
+<p>Reported to the code author on 7 November 2026 with a reproduction script. A follow-up on 22 November was rejected by the recipient's spam filter, and a plain-text dated notice was sent the same day naming this listing date. No response after three weeks.</p>
+
+<h2>What users can do</h2>
+<p>Change the plotting position to <code>(rankdata(x) - 1) / (x.size - 1)</code> before running the adjustment, or treat upper-tail statistics of the adjusted precipitation, wind and temperature-range data with caution.</p>
+
+<h2>Reproduce</h2>
+<p>ISIMIP3BASD v3.0.2 (Zenodo release, 2022). The no-change test generates synthetic daily series, runs the bias adjustment with the production settings from the package's application example, and compares annual maxima of output and input. Our script is available on request through the register.</p>

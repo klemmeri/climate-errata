@@ -947,6 +947,24 @@
    "outcome": "reviewed",
    "checked": "2026-11-29",
    "note": "Method read: outdoor days counted from daily mean temperature thresholds (or wet-bulb 8–17 °C) in ERA5 and bias-corrected NEX-GDDP-CMIP5/CMIP6 projections, 1976–2005 vs 2071–2100. Not rerun. No material error found."
+  },
+  {
+   "cite": "Hunt 2024, Weather and Climate Dynamics",
+   "topic": "Increasing frequency and lengthening season of western disturbances, linked to the subtropical jet (ERA5 tracks, 1950–2022)",
+   "doi": "10.5194/wcd-5-345-2024",
+   "side": "mainstream",
+   "outcome": "nomaterial",
+   "checked": "2026-11-29",
+   "note": "Recounted monthly western-disturbance tracks entering the paper's box (20–40° N, 50–80° E) from the archived ERA5 track catalogue (Zenodo 8208019) and recomputed the trends: winter counts rise about 10% per century over 1950–2022 (p ≈ 0.03), and spring and early-summer counts rise (June p ≈ 0.002). The direction of the reported changes holds. No material error found."
+  },
+  {
+   "cite": "Outten & Davy 2024, Weather and Climate Dynamics",
+   "topic": "Changes in the North Atlantic Oscillation over the 20th century (explained variance of the leading winter SLP mode in 30-year windows)",
+   "doi": "10.5194/wcd-5-753-2024",
+   "side": "mainstream",
+   "outcome": "nomaterial",
+   "checked": "2026-11-29",
+   "note": "Recomputed the leading EOF of winter sea level pressure (20–80° N, 90° W–40° E) in 30-year moving windows from the 20th Century Reanalysis V2c: explained variance rises from 33% (1901–1930) to 51% (1981–2010), close to the paper's 32% to 53%. A test that reorders the winters at random puts the first-to-last rise beyond chance (p ≈ 0.02). No material error found."
   }
  ],
  "other_since": "early November 2026",

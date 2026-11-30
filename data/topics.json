@@ -886,6 +886,14 @@
   "row:92": [
    "precip",
    "land"
+  ],
+  "paper:Hamdeno et al. 2024, Ocean Science": [
+   "ocean",
+   "extreme"
+  ],
+  "paper:Beranová et al. 2025, Journal of Hydrometeorology": [
+   "precip",
+   "trend"
   ]
  }
 }

@@ -97,3 +97,4 @@ details.chk[open] .arr{transform:rotate(90deg)}
 @media (prefers-color-scheme:dark){.jump a{color:#0d1117}}
 html{scroll-behavior:smooth;scroll-padding-top:16px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+nav.site a[href="/subscribe.html"]{color:var(--accent);font-weight:600}

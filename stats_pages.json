@@ -320,6 +320,62 @@
 "title": "Site statistics"
 },
 {
+"path": "/topics/extreme.html",
+"title": "Extremes & attribution"
+},
+{
+"path": "/topics/forecast.html",
+"title": "Weather forecasting & AI models"
+},
+{
+"path": "/topics/impacts.html",
+"title": "Impacts, economics & policy"
+},
+{
+"path": "/topics/",
+"title": "Topics"
+},
+{
+"path": "/topics/land.html",
+"title": "Hydrology, land & ecosystems"
+},
+{
+"path": "/topics/model.html",
+"title": "Model physics code"
+},
+{
+"path": "/topics/ocean.html",
+"title": "Ocean, ice & sea level"
+},
+{
+"path": "/topics/precip.html",
+"title": "Precipitation data"
+},
+{
+"path": "/topics/tc.html",
+"title": "Tropical cyclones"
+},
+{
+"path": "/topics/temp.html",
+"title": "Temperature records & observing networks"
+},
+{
+"path": "/topics/tools.html",
+"title": "Analysis & bias-adjustment tools"
+},
+{
+"path": "/topics/trend.html",
+"title": "Trend & significance tests"
+},
+{
+"path": "/topics/warming.html",
+"title": "Global warming, forcing & sensitivity"
+},
+{
+"path": "/topics/wind.html",
+"title": "Wind & energy"
+},
+{
 "path": "/updates.html",
 "title": "Site updates"
 }

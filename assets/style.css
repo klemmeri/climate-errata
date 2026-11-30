@@ -75,3 +75,13 @@ a.pill.sig{color:var(--fg);text-decoration:none}a.pill.sig:hover{text-decoration
 .stats-table{width:100%;border-collapse:collapse;margin-top:10px;font-size:15px}
 .stats-table th,.stats-table td{padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
 .stats-table th{text-align:left;color:var(--muted);font-weight:600}
+
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin:16px 0}
+.tile{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;min-height:92px}
+.tile:hover,.tile:focus-visible{border-color:var(--info)}
+.tile b{display:block;font-size:17px;line-height:1.3;margin-bottom:4px}
+.tile span{font-size:13.5px;color:var(--muted)}
+.tile i{font-style:normal;color:var(--bad);font-weight:600}
+details.chk{border:1px solid var(--line);border-radius:10px;padding:0 14px;margin:12px 0}
+details.chk summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+@media(max-width:600px){.tiles{grid-template-columns:1fr 1fr}.tile b{font-size:15.5px}}

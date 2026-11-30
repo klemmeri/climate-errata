@@ -136,6 +136,11 @@ for c in CUSTOM:
     c.setdefault("about", ABOUT.get(c["id"], ""))
     c.setdefault("target_doi", "")
     c.setdefault("dois", [c["target_doi"]] if c["target_doi"] else [])
+TOP = json.load(open(ROOT / "data/topics.json"))
+for ent, r in zip(entries, rows):
+    ent["topics"] = TOP["tags"].get(f"row:{r['row']}", [])
+for c in CUSTOM:
+    c["topics"] = TOP["tags"].get(f"custom:{c['id']}", [])
 entries += CUSTOM
 json.dump(entries, open(ROOT / "entries.json", "w"), indent=1, ensure_ascii=False)
 print(len(entries), "entries")
@@ -238,6 +243,68 @@ body = f"""<h1>What we checked</h1>
     HEAD.replace("%TITLE%", "What we checked — Climate Errata").replace("%DESC%", "Every paper, dataset and piece of code checked, with the outcome, including those with no error.")
     + "\n<main><div class=\"wrap\">\n" + body + "\n</div></main>\n" + FOOT)
 print(len(DS), "datasets,", len(CO), "code lines on checked.html")
+
+
+# ---------------------------------------------------------------- Topics pages
+TNAME = dict(TOP["topics"]); SUBS = {k: v for k, v in TOP["subtopics"].items()}
+def _top(tags): return {t.split("/")[0] for t in tags}
+def _sub(tags, k): return next((t.split("/")[1] for t in tags if t.startswith(k + "/")), "")
+items = []
+for ent in entries:
+    items.append(dict(kind="entry", tags=ent.get("topics", []), html=(
+        f'<article class="entry"><h3><a href="/entries/{e(ent["id"])}.html">{e(ent["title"])}</a></h3>'
+        f'<div class="meta"><span class="pill st-{e(ent["status"])}">{e(ent["status_label"])}</span><span class="pill type">{e(ent["type"])}</span>'
+        f'<span class="pill sig">Significance: {e(ent["significance"])}</span><span>Reported {e(ent["reported"])}</span></div>'
+        f'<p style="margin:6px 0 0">{e(ent["summary"])}</p></article>'),
+        sigo={"High": 3, "Medium": 2, "Low": 1}.get(ent["significance"], 0), date=ent["reported"]))
+for kind, lst in (("paper", CK["papers"]), ("dataset", CK["datasets"]), ("code", CK["code"])):
+    for pp in lst:
+        if "cite" not in pp or pp["outcome"] == "flagged":
+            continue
+        items.append(dict(kind=kind, tags=TOP["tags"].get(f"{kind}:{pp['cite']}", []), html=_li(pp), out=pp["outcome"]))
+def _block(its):
+    ents = sorted([i for i in its if i["kind"] == "entry"], key=lambda i: (-i["sigo"], i["date"]), reverse=False)
+    ents = sorted(ents, key=lambda i: (-i["sigo"], "".join(chr(255 - ord(ch)) for ch in i["date"])))
+    chk = [i for i in its if i["kind"] != "entry"]
+    h = ""
+    if ents:
+        h += "".join(i["html"] for i in ents)
+    if chk:
+        h += (f'<details class="chk"><summary>Checked with no error, no material error, or already known ({len(chk)})</summary><ul>'
+              + "".join(i["html"] for i in chk) + "</ul></details>")
+    return h or '<p class="meta">Nothing here yet.</p>'
+import os
+os.makedirs(ROOT / "topics", exist_ok=True)
+tiles = []
+for k, name in TOP["topics"]:
+    its = [i for i in items if k in _top(i["tags"])]
+    ne = sum(1 for i in its if i["kind"] == "entry"); nh = sum(1 for i in its if i["kind"] == "entry" and i["sigo"] == 3)
+    nc = len(its) - ne
+    tiles.append(f'<a class="tile" href="/topics/{k}.html"><b>{e(name)}</b><span>{ne} register entr{"y" if ne == 1 else "ies"}'
+                 f'{f" · <i>{nh} High</i>" if nh else ""} · {nc} other checks</span></a>')
+    if k in SUBS:
+        body = ""
+        nav = " · ".join(f'<a href="#{sk}">{e(sn)}</a>' for sk, sn in SUBS[k] if any(_sub(i["tags"], k) == sk for i in its))
+        for sk, sn in SUBS[k]:
+            sub = [i for i in its if _sub(i["tags"], k) == sk]
+            if sub:
+                body += f'<h2 id="{sk}">{e(sn)}</h2>' + _block(sub)
+        rest = [i for i in its if not _sub(i["tags"], k)]
+        if rest:
+            body += '<h2 id="other">Other</h2>' + _block(rest)
+        body = f'<p class="meta" style="display:block">{nav}</p>' + body
+    else:
+        body = _block(its)
+    page = (f'<p class="meta"><a href="/topics/">← All topics</a></p><h1>{e(name)}</h1>'
+            f'<p class="lede">{ne} register entr{"y" if ne == 1 else "ies"} and {nc} other checked papers, datasets and code on this topic. '
+            f'Register entries come first, most significant first; the full lists are on the <a href="/">register</a> and <a href="/checked.html">What we checked</a>.</p>' + body)
+    (ROOT / "topics" / f"{k}.html").write_text(HEAD.replace("%TITLE%", e(name) + " — Climate Errata").replace("%DESC%", e("Register entries and checks on " + name))
+        + '\n<main><div class="wrap">\n' + page + "\n</div></main>\n" + FOOT)
+idx = ('<h1>Topics</h1><p class="lede">Everything on the site by subject: register entries, papers, datasets and code we checked. '
+       'An item can appear under up to two topics.</p><div class="tiles">' + "".join(tiles) + "</div>")
+(ROOT / "topics" / "index.html").write_text(HEAD.replace("%TITLE%", "Topics — Climate Errata").replace("%DESC%", "Climate Errata entries and checks by topic.")
+    + '\n<main><div class="wrap">\n' + idx + "\n</div></main>\n" + FOOT)
+print(len(TOP["topics"]), "topic pages")
 
 # ---------------------------------------------------------------- one-line activity summary (home page)
 def _activity_line():

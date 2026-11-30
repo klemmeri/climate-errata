@@ -16,6 +16,9 @@
   "target_doi": "",
   "dois": [
    "10.5281/zenodo.23486713"
+  ],
+  "topics": [
+   "model/radiation"
   ]
  },
  {
@@ -33,7 +36,11 @@
   "about": "The COARE algorithm calculates the exchange of heat, moisture and momentum between the ocean surface and the atmosphere (air–sea fluxes). Versions of it are used in the coupling code of climate models such as CESM (CMEPS), E3SM and NorESM.",
   "fixed": "",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "model/pbl",
+   "ocean"
+  ]
  },
  {
   "id": "climate-indices",
@@ -50,7 +57,11 @@
   "about": "climate_indices is a Python package that computes drought indices such as the Standardized Precipitation Index (SPI), which expresses rainfall over a period as a number of standard deviations from normal.",
   "fixed": "2026-11-05",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "tools/drought",
+   "precip"
+  ]
  },
  {
   "id": "r-spei-package",
@@ -67,7 +78,11 @@
   "about": "SPEI is the R package, written by the index's developers, that computes the Standardized Precipitation Index (SPI) and the Standardized Precipitation-Evapotranspiration Index (SPEI), two of the most widely used drought indices.",
   "fixed": "2026-11-07",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "tools/drought",
+   "precip"
+  ]
  },
  {
   "id": "xclim-spi",
@@ -84,7 +99,11 @@
   "about": "xclim is a Python library from Ouranos (Montreal) for computing climate indices from model and observational data. Its SPI function converts rainfall totals into a standardized drought index.",
   "fixed": "",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "tools/drought",
+   "precip"
+  ]
  },
  {
   "id": "martinvonk-spei",
@@ -101,7 +120,11 @@
   "about": "martinvonk/SPEI is a Python package for computing standardized drought indices (SPI, SPEI) from rainfall and evaporation series.",
   "fixed": "",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "tools/drought",
+   "precip"
+  ]
  },
  {
   "id": "climdex-pcic-etccdi-indices",
@@ -118,7 +141,11 @@
   "about": "climdex.pcic is the R package from the Pacific Climate Impacts Consortium that computes the 27 ETCCDI climate-extremes indices (hot days, warm spells, heavy rain and so on). Its output feeds the HadEX3 global extremes dataset and CMIP6 index sets.",
   "fixed": "",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "tools/indices",
+   "extreme"
+  ]
  },
  {
   "id": "cdo-etccdi-operators",
@@ -135,7 +162,11 @@
   "about": "CDO (Climate Data Operators) is a widely used command-line toolkit for processing climate model and gridded data. Its etccdi operators compute the standard ETCCDI climate-extremes indices.",
   "fixed": "",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "tools/indices",
+   "extreme"
+  ]
  },
  {
   "id": "climpact",
@@ -152,7 +183,11 @@
   "about": "ClimPACT is the World Meteorological Organization's software for computing climate indices (extremes, heatwaves, drought) from station data, used by national weather services.",
   "fixed": "",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "tools/indices",
+   "extreme"
+  ]
  },
  {
   "id": "pymannkendall",
@@ -171,6 +206,10 @@
   "target_doi": "",
   "dois": [
    "10.5281/zenodo.24015742"
+  ],
+  "topics": [
+   "tools/trend",
+   "trend"
   ]
  },
  {
@@ -190,6 +229,10 @@
   "target_doi": "",
   "dois": [
    "10.5281/zenodo.24015742"
+  ],
+  "topics": [
+   "tools/trend",
+   "trend"
   ]
  },
  {
@@ -207,7 +250,11 @@
   "about": "The Hamed–Rao test is a version of the Mann–Kendall trend test that inflates the test's variance to allow for autocorrelation. It is implemented in pyMannKendall and modifiedmk.",
   "fixed": "",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "tools/trend",
+   "trend"
+  ]
  },
  {
   "id": "xsdba-xclim-sdba-qdm-bias-adjustment",
@@ -224,7 +271,11 @@
   "about": "xsdba (formerly xclim.sdba) is Ouranos's Python library for statistical bias adjustment of climate model output. Quantile Delta Mapping (QDM) corrects a model's distribution against observations while preserving its projected changes.",
   "fixed": "2026-11-12",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "tools/bias",
+   "precip"
+  ]
  },
  {
   "id": "xclim-pet-and-heat-index",
@@ -241,7 +292,11 @@
   "about": "xclim's potential evapotranspiration (PET) functions estimate how much water the atmosphere could take up; the Thornthwaite method uses temperature only. Its heat index combines temperature and humidity into an apparent temperature.",
   "fixed": "2026-11-12",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "tools/drought",
+   "temp"
+  ]
  },
  {
   "id": "pcmdi-metrics-package",
@@ -258,7 +313,10 @@
   "about": "The PCMDI Metrics Package (PMP), from Lawrence Livermore National Laboratory, is the standard software for benchmarking CMIP climate models against observations.",
   "fixed": "2026-11-11",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "tools/verif"
+  ]
  },
  {
   "id": "climpred",
@@ -275,7 +333,11 @@
   "about": "climpred is a Python package for verifying initialized decadal and seasonal climate predictions, including comparing them with uninitialized (free-running) model simulations.",
   "fixed": "2026-11-09",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "tools/verif",
+   "forecast"
+  ]
  },
  {
   "id": "skyborn",
@@ -292,7 +354,11 @@
   "about": "Skyborn is a Python package for optimal fingerprinting, the regression method used to detect and attribute climate change to particular causes (greenhouse gases, aerosols, natural factors).",
   "fixed": "2026-11-08",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "tools/trend",
+   "warming"
+  ]
  },
  {
   "id": "tcpypi",
@@ -309,7 +375,11 @@
   "about": "tcpyPI is the Python implementation of the potential-intensity algorithm (Bister and Emanuel), which estimates the maximum intensity a hurricane could reach given ocean and atmospheric conditions.",
   "fixed": "2026-11-18",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "tc",
+   "tools/other"
+  ]
  },
  {
   "id": "rwwa",
@@ -326,7 +396,11 @@
   "about": "rwwa is World Weather Attribution's R code for extreme-event attribution: it fits extreme-value distributions that shift with global warming and estimates how much climate change altered an event's likelihood.",
   "fixed": "",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "tools/trend",
+   "extreme"
+  ]
  },
  {
   "id": "ncar-mmm-physics-kim-tofd-option",
@@ -343,7 +417,11 @@
   "about": "MMM-physics is NCAR's shared library of physics schemes for the WRF and MPAS weather models. The KIM TOFD option represents turbulent orographic form drag (the drag of small-scale terrain on the wind).",
   "fixed": "",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "model/pbl",
+   "wind"
+  ]
  },
  {
   "id": "metpy-vorticity-divergence",
@@ -360,7 +438,10 @@
   "about": "MetPy is a widely used Python library for meteorological calculations. Its vorticity and divergence functions compute rotation and spreading of the wind from gridded data.",
   "fixed": "",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "tools/grid"
+  ]
  },
  {
   "id": "wrf-python-updraft-helicity",
@@ -377,7 +458,10 @@
   "about": "wrf-python is NCAR's Python library for post-processing WRF model output. Updraft helicity is a diagnostic used to identify rotating thunderstorms (supercells).",
   "fixed": "",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "tools/grid"
+  ]
  },
  {
   "id": "geocat-comp-seasonal-averages",
@@ -394,7 +478,10 @@
   "about": "GeoCAT-comp is NCAR's Python library of geoscience computations (the successor to NCL functions). Its seasonal-average routines compute DJF, MAM, JJA and SON means.",
   "fixed": "",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "tools/grid"
+  ]
  },
  {
   "id": "geocat-comp-gradient",
@@ -411,7 +498,10 @@
   "about": "GeoCAT-comp's gradient() function computes spatial derivatives of gridded fields, used for example in moisture-convergence calculations.",
   "fixed": "",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "tools/grid"
+  ]
  },
  {
   "id": "xcdat-seasonal-averages",
@@ -428,7 +518,10 @@
   "about": "xCDAT (Xarray Climate Data Analysis Tools) is a Python library, developed with DOE support, for common climate-data operations such as temporal and seasonal averaging.",
   "fixed": "",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "tools/grid"
+  ]
  },
  {
   "id": "xesmf-conservative-regridding",
@@ -445,7 +538,10 @@
   "about": "xESMF is a Python package for regridding (interpolating) climate data between grids. Conservative regridding is meant to preserve totals such as rainfall or energy.",
   "fixed": "2026-11-16",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "tools/grid"
+  ]
  },
  {
   "id": "earthkit-meteo",
@@ -462,7 +558,11 @@
   "about": "earthkit-meteo is ECMWF's Python library of meteorological calculations, including humidity and wet-bulb temperature functions.",
   "fixed": "2026-11-18",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "tools/heat",
+   "temp"
+  ]
  },
  {
   "id": "climada-er11-hurricane-wind-profile",
@@ -479,7 +579,11 @@
   "about": "CLIMADA is ETH Zurich's open-source platform for climate risk assessment. Its tropical-cyclone module models the wind field around a storm track (here the Emanuel–Rotunno 2011 profile).",
   "fixed": "",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "tc",
+   "impacts"
+  ]
  },
  {
   "id": "hydroeval-non-parametric-kge",
@@ -496,7 +600,11 @@
   "about": "hydroeval is a Python package of goodness-of-fit scores for hydrological models. The non-parametric Kling–Gupta efficiency (KGE_NP) compares simulated and observed river flows using ranks.",
   "fixed": "",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "tools/verif",
+   "land"
+  ]
  },
  {
   "id": "eofs-xeofs",
@@ -513,7 +621,10 @@
   "about": "eofs and xeofs are Python packages for Empirical Orthogonal Function (EOF) analysis, which finds the dominant spatial patterns of variability in climate data.",
   "fixed": "",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "tools/trend"
+  ]
  },
  {
   "id": "global-warming-index-igcc-forcing-zelinka",
@@ -530,7 +641,11 @@
   "about": "Three widely used reference products: the Global Warming Index (human-induced warming to date), the radiative-forcing series of the Indicators of Global Climate Change (IGCC), and Mark Zelinka's tables of climate sensitivity and feedbacks for CMIP models.",
   "fixed": "",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "warming",
+   "model/simple"
+  ]
  },
  {
   "id": "clean-checks-properscoring-pykrige-thermofeel-esmvalcore",
@@ -547,7 +662,10 @@
   "about": "A group of climate and statistics packages and workflows we checked and found to be correct: forecast scoring (properscoring, xskillscore), kriging (PyKrige), thermal-comfort indices (thermofeel), model evaluation (ESMValCore), multivariate bias correction (MBC), PET in R SPEI, fire-weather indices (GEFF, xclim) and a heat–mortality workflow (dlnm).",
   "fixed": "",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "tools/verif"
+  ]
  },
  {
   "id": "asos-wind-sensors",
@@ -566,6 +684,10 @@
   "target_doi": "",
   "dois": [
    "10.5281/zenodo.24357792"
+  ],
+  "topics": [
+   "wind",
+   "temp"
   ]
  },
  {
@@ -585,6 +707,9 @@
   "target_doi": "",
   "dois": [
    "10.5281/zenodo.24327949"
+  ],
+  "topics": [
+   "precip"
   ]
  },
  {
@@ -604,6 +729,10 @@
   "target_doi": "",
   "dois": [
    "10.5281/zenodo.24092539"
+  ],
+  "topics": [
+   "ocean",
+   "temp"
   ]
  },
  {
@@ -621,7 +750,10 @@
   "about": "IBTrACS (International Best Track Archive for Climate Stewardship) is NOAA's global archive of tropical-cyclone tracks and intensities, combining the records of the world's forecast agencies.",
   "fixed": "",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "tc"
+  ]
  },
  {
   "id": "asos-dew-point-sensor-swap",
@@ -638,7 +770,10 @@
   "about": "The ASOS humidity sensor (DTS1) replaced the earlier chilled-mirror dew-point sensors at US airport weather stations in 2002–06.",
   "fixed": "",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "temp"
+  ]
  },
  {
   "id": "noaa-oisst-v2-1",
@@ -655,7 +790,11 @@
   "about": "NOAA's Optimum Interpolation Sea Surface Temperature (OISST) v2.1 is a daily, 0.25° global map of sea-surface temperature blending satellite, ship and buoy data. It is the standard dataset for marine-heatwave studies.",
   "fixed": "",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "ocean",
+   "extreme"
+  ]
  },
  {
   "id": "boers-2021-ncc-boulton-et-al",
@@ -672,7 +811,11 @@
   "about": "Boers (2021, Nature Climate Change) reported early-warning signals that the Atlantic overturning circulation (AMOC) is losing stability; Boulton et al. (2022, Nature Climate Change) reported the same for the Amazon rainforest. Both use rising variance and autocorrelation tested against surrogate data.",
   "fixed": "",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "ocean",
+   "trend"
+  ]
  },
  {
   "id": "kossin-et-al-2020-pnas",
@@ -691,6 +834,10 @@
   "target_doi": "",
   "dois": [
    "10.5281/zenodo.24096379"
+  ],
+  "topics": [
+   "tc",
+   "trend"
   ]
  },
  {
@@ -710,6 +857,10 @@
   "target_doi": "",
   "dois": [
    "10.5281/zenodo.24144930"
+  ],
+  "topics": [
+   "tc",
+   "precip"
   ]
  },
  {
@@ -729,6 +880,10 @@
   "target_doi": "",
   "dois": [
    "10.5281/zenodo.24046533"
+  ],
+  "topics": [
+   "warming",
+   "trend"
   ]
  },
  {
@@ -748,6 +903,9 @@
   "target_doi": "",
   "dois": [
    "10.5281/zenodo.24357792"
+  ],
+  "topics": [
+   "wind"
   ]
  },
  {
@@ -765,7 +923,11 @@
   "about": "Six widely cited studies we tested independently and found to hold: Earth's energy imbalance doubling (Mauritsen 2025), sea-level acceleration (Nerem 2018), coastal extremes (Dangendorf 2026), drought (Xu 2026), hourly rainfall extremes (Guerreiro 2018) and the IGCC 2025 marine-heatwave indicator.",
   "fixed": "",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "warming",
+   "ocean"
+  ]
  },
  {
   "id": "lmoments3-1-0-8-and-standard",
@@ -782,7 +944,11 @@
   "about": "lmoments3 is the Python library (maintained by Ouranos) that fits extreme-value distributions by L-moments; it is the engine behind xclim's distribution fits. standard_precip is a Python package for computing the Standardized Precipitation Index.",
   "fixed": "2026-11-24",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "tools/evt",
+   "extreme"
+  ]
  },
  {
   "id": "hugonnet-et-al-2021-nature",
@@ -801,6 +967,10 @@
   "target_doi": "",
   "dois": [
    "10.1038/s41586-021-03436-z"
+  ],
+  "topics": [
+   "ocean",
+   "trend"
   ]
  },
  {
@@ -818,7 +988,10 @@
   "about": "MERRA-2 is NASA's global atmospheric reanalysis. Its corrected precipitation (PRECTOTCORR), which drives the land surface, is adjusted toward NOAA's CPC Unified daily gauge analysis over land.",
   "fixed": "",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "precip"
+  ]
  },
  {
   "id": "e-obs-v34-0e-precipitation-northern",
@@ -835,7 +1008,10 @@
   "about": "",
   "fixed": "",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "precip"
+  ]
  },
  {
   "id": "e-obs-v34-0e-precipitation-greece",
@@ -852,7 +1028,10 @@
   "about": "",
   "fixed": "",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "precip"
+  ]
  },
  {
   "id": "koutsoyiannis-et-al-2023-sci",
@@ -872,6 +1051,10 @@
   "dois": [
    "10.5281/zenodo.24566283",
    "10.3390/sci5030035"
+  ],
+  "topics": [
+   "warming",
+   "trend"
   ]
  },
  {
@@ -892,6 +1075,10 @@
   "dois": [
    "10.5281/zenodo.24566615",
    "10.1038/s41467-026-74651-3"
+  ],
+  "topics": [
+   "tc",
+   "trend"
   ]
  },
  {
@@ -911,6 +1098,10 @@
   "target_doi": "",
   "dois": [
    "10.1038/s41558-025-02247-8"
+  ],
+  "topics": [
+   "warming",
+   "extreme"
   ]
  },
  {
@@ -930,6 +1121,10 @@
   "target_doi": "",
   "dois": [
    "10.5194/gmd-12-3055-2019"
+  ],
+  "topics": [
+   "tools/bias",
+   "precip"
   ]
  },
  {
@@ -953,6 +1148,10 @@
   "fixed": "2026-11-22",
   "about": "pyextremes is a Python library for extreme-value analysis, used to estimate return levels (for example the 100-year flood or rainfall) from block maxima or peaks over a threshold.",
   "target_doi": "",
-  "dois": []
+  "dois": [],
+  "topics": [
+   "tools/evt",
+   "extreme"
+  ]
  }
 ]

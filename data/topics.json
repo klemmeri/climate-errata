@@ -894,6 +894,18 @@
   "paper:Beranová et al. 2025, Journal of Hydrometeorology": [
    "precip",
    "trend"
+  ],
+  "paper:Champagne et al. 2024, Journal of Hydrometeorology": [
+   "precip",
+   "trend"
+  ],
+  "paper:Trepanier et al. 2024, Journal of Applied Meteorology and Climatology": [
+   "tc",
+   "trend"
+  ],
+  "paper:Willoughby, Hernandez & Pinnock 2024, Journal of Applied Meteorology and Climatology": [
+   "tc",
+   "impacts"
   ]
  }
 }

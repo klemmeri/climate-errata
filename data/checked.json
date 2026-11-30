@@ -991,6 +991,33 @@
    "outcome": "reviewed",
    "checked": "2026-11-30",
    "note": "Method read: Sen slopes and Mann–Kendall tests for winter and summer precipitation totals, rainy-day probability and intensity in 315 ECA&D stations and five gridded datasets, compared over all grid points and at the points nearest the stations. Not rerun. No material error found."
+  },
+  {
+   "cite": "Champagne et al. 2024, Journal of Hydrometeorology",
+   "topic": "Artificial trends or real changes? Precipitation records in Ny-Ålesund, Svalbard (gauge undercatch corrections, 1975–2022)",
+   "doi": "10.1175/JHM-D-23-0182.1",
+   "side": "mainstream",
+   "outcome": "reviewed",
+   "checked": "2026-11-30",
+   "note": "Method read: seven wind- and temperature-based undercatch corrections applied to 12-hourly gauge data, repeated with ERA5 wind because the station wind record changed instruments and location, and trends computed for nine overlapping 40-year windows. Not rerun. No material error found."
+  },
+  {
+   "cite": "Trepanier et al. 2024, Journal of Applied Meteorology and Climatology",
+   "topic": "Stalling North Atlantic tropical cyclones (track within 200 km for 72 h), 1900–2020",
+   "doi": "10.1175/JAMC-D-23-0229.1",
+   "side": "mainstream",
+   "outcome": "nomaterial",
+   "checked": "2026-11-30",
+   "note": "Recounted stalls from IBTrACS v04r01 North Atlantic tracks (HURDAT2 6-hourly positions), with each 72-hour track segment required to stay within 200 km of its centroid. Stalling storms rise by about 2% per year over 1966–2020, similar to the paper's 1.5% per year, which the paper gives with p = 0.1. No material error found."
+  },
+  {
+   "cite": "Willoughby, Hernandez & Pinnock 2024, Journal of Applied Meteorology and Climatology",
+   "topic": "Trends in U.S. Atlantic tropical cyclone damage, 1900–2022 (normalized damage +1.06% per year)",
+   "doi": "10.1175/JAMC-D-24-0047.1",
+   "side": "mainstream",
+   "outcome": "inprint",
+   "checked": "2026-11-30",
+   "note": "The damage dataset behind the result (ICAT, extended to 2022) is disputed in a published comment, Pielke (2025, JAMC, doi:10.1175/JAMC-D-24-0222.1), with a reply by the authors (doi:10.1175/JAMC-D-24-0236.1). The extended dataset is not public, so we did not rerun the trend."
   }
  ],
  "other_since": "early November 2026",

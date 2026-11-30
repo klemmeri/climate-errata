@@ -1036,6 +1036,42 @@
    "outcome": "nomaterial",
    "checked": "2026-11-30",
    "note": "Recomputed the regional soil-moisture series for western Russia and northern Pakistan from the archived atlas (Zenodo 11059894) and reproduced the paper's event counts exactly (31 and 52). The excess of concurrent events after 1900 holds when the instrumental years (1990–2020) are left out (8 of 30 events against 2.7 expected, p ≈ 0.004), and the variance of both regional series is stable across centuries. No material error found."
+  },
+  {
+   "cite": "Jiang, Seager & Cane 2024, Journal of Climate",
+   "topic": "Historical subsurface cooling in the tropical Pacific since 1958 and its dynamics",
+   "doi": "10.1175/JCLI-D-24-0007.1",
+   "side": "mainstream",
+   "outcome": "reviewed",
+   "checked": "2026-11-30",
+   "note": "Method read (preprint): trends since 1958 in the ORAS5 ocean reanalysis, cross-checked against SODA2.2.4, EN4 and Ishii, with effective degrees of freedom in the significance tests and stated caveats about sparse early observations. Not rerun. No material error found."
+  },
+  {
+   "cite": "Lombardo & Bitting 2024, Monthly Weather Review",
+   "topic": "A climatology of convective precipitation over Europe (IMERG, EURADCLIM and ERA5 with ATDnet lightning)",
+   "doi": "10.1175/MWR-D-23-0156.1",
+   "side": "mainstream",
+   "outcome": "reviewed",
+   "checked": "2026-11-30",
+   "note": "Method read. Because the 10 mm per hour convective threshold is applied to products of different grid sizes, we estimated the grid-size effect with Stage IV radar data: a perfect 0.1° product would have about 10–15% less rain above that rate than a 2–4 km product. The paper acknowledges the effect, and it is small compared with the contrasts it reports. No material error found."
+  },
+  {
+   "cite": "Wessel et al. 2025, Monthly Weather Review",
+   "topic": "Improving probabilistic forecasts of extreme wind speeds with weighted scoring rules (threshold-weighted CRPS)",
+   "doi": "10.1175/MWR-D-24-0151.1",
+   "side": "mainstream",
+   "outcome": "nomaterial",
+   "checked": "2026-11-30",
+   "note": "Checked the closed-form threshold-weighted CRPS expressions in the appendix against direct numerical integration for nine distributions (normal, logistic, exponential, gamma, generalized Pareto, log-normal, uniform, truncated normal, truncated logistic): all agree to rounding error. The forecast data are not public, so the postprocessing results were not rerun. No material error found."
+  },
+  {
+   "cite": "Antonio & Aitchison 2025, Monthly Weather Review",
+   "topic": "How to derive skill from the fractions skill score (random-forecast reference)",
+   "doi": "10.1175/MWR-D-24-0120.1",
+   "side": "mainstream",
+   "outcome": "nomaterial",
+   "checked": "2026-11-30",
+   "note": "Checked the paper's expected FSS for a random forecast by Monte Carlo simulation on synthetic fields with different spatial correlation, base rates and neighbourhood sizes: the formula matches the simulated values within sampling error. No material error found."
   }
  ],
  "other_since": "early November 2026",

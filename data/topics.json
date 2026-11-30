@@ -914,6 +914,22 @@
   "paper:Cook et al. 2024, Journal of Climate": [
    "extreme",
    "land"
+  ],
+  "paper:Jiang, Seager & Cane 2024, Journal of Climate": [
+   "ocean",
+   "trend"
+  ],
+  "paper:Lombardo & Bitting 2024, Monthly Weather Review": [
+   "precip",
+   "extreme"
+  ],
+  "paper:Wessel et al. 2025, Monthly Weather Review": [
+   "forecast",
+   "wind"
+  ],
+  "paper:Antonio & Aitchison 2025, Monthly Weather Review": [
+   "forecast",
+   "precip"
   ]
  }
 }

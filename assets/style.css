@@ -85,3 +85,10 @@ a.pill.sig{color:var(--fg);text-decoration:none}a.pill.sig:hover{text-decoration
 details.chk{border:1px solid var(--line);border-radius:10px;padding:0 14px;margin:12px 0}
 details.chk summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
 @media(max-width:600px){.tiles{grid-template-columns:1fr 1fr}.tile b{font-size:15.5px}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 20px;padding:12px 14px;background:var(--card);border:1px solid var(--line);border-radius:10px}
+.jump b{width:100%;font-size:14px;color:var(--muted);font-weight:600}
+.jump a{display:inline-flex;align-items:center;gap:4px;min-height:40px;padding:0 14px;border:1px solid var(--info);border-radius:999px;text-decoration:none;font-size:14.5px;font-weight:600;color:var(--info);background:var(--bg,transparent)}
+.jump a:hover,.jump a:focus-visible{background:var(--infobg)}
+.jump a span{font-weight:400;color:var(--muted)}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

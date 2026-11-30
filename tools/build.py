@@ -284,7 +284,7 @@ for k, name in TOP["topics"]:
                  f'{f" · <i>{nh} High</i>" if nh else ""} · {nc} other checks</span></a>')
     if k in SUBS:
         body = ""
-        nav = " · ".join(f'<a href="#{sk}">{e(sn)}</a>' for sk, sn in SUBS[k] if any(_sub(i["tags"], k) == sk for i in its))
+        nav = "".join(f'<a href="#{sk}">{e(sn)} <span>({sum(1 for i in its if _sub(i["tags"], k) == sk)})</span></a>' for sk, sn in SUBS[k] if any(_sub(i["tags"], k) == sk for i in its))
         for sk, sn in SUBS[k]:
             sub = [i for i in its if _sub(i["tags"], k) == sk]
             if sub:
@@ -292,7 +292,7 @@ for k, name in TOP["topics"]:
         rest = [i for i in its if not _sub(i["tags"], k)]
         if rest:
             body += '<h2 id="other">Other</h2>' + _block(rest)
-        body = f'<p class="meta" style="display:block">{nav}</p>' + body
+        body = f'<nav class="jump" aria-label="Sections on this page"><b>Jump to a section:</b>{nav}</nav>' + body
     else:
         body = _block(its)
     page = (f'<p class="meta"><a href="/topics/">← All topics</a></p><h1>{e(name)}</h1>'

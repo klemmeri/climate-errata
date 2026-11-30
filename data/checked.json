@@ -1018,6 +1018,24 @@
    "outcome": "inprint",
    "checked": "2026-11-30",
    "note": "The damage dataset behind the result (ICAT, extended to 2022) is disputed in a published comment, Pielke (2025, JAMC, doi:10.1175/JAMC-D-24-0222.1), with a reply by the authors (doi:10.1175/JAMC-D-24-0236.1). The extended dataset is not public, so we did not rerun the trend."
+  },
+  {
+   "cite": "Leeper et al. 2025, Journal of Applied Meteorology and Climatology",
+   "topic": "The influence of drought on heat wave intensity, duration and exposure at USCRN stations (2010–21)",
+   "doi": "10.1175/JAMC-D-24-0072.1",
+   "side": "mainstream",
+   "outcome": "reviewed",
+   "checked": "2026-11-30",
+   "note": "Method read: heat waves from station 90th-percentile daily maximum temperature, drought events from the weekly U.S. Drought Monitor, and compound versus noncompound heat waves compared for duration, intensity and exposure at 93 USCRN stations. Not rerun. No material error found."
+  },
+  {
+   "cite": "Cook et al. 2024, Journal of Climate",
+   "topic": "The 2010 Russian heat wave–Pakistan flood concurrent extreme over the last millennium in the Great Eurasian Drought Atlas",
+   "doi": "10.1175/JCLI-D-23-0773.1",
+   "side": "mainstream",
+   "outcome": "nomaterial",
+   "checked": "2026-11-30",
+   "note": "Recomputed the regional soil-moisture series for western Russia and northern Pakistan from the archived atlas (Zenodo 11059894) and reproduced the paper's event counts exactly (31 and 52). The excess of concurrent events after 1900 holds when the instrumental years (1990–2020) are left out (8 of 30 events against 2.7 expected, p ≈ 0.004), and the variance of both regional series is stable across centuries. No material error found."
   }
  ],
  "other_since": "early November 2026",

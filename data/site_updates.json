@@ -2,6 +2,11 @@
  "_about": "Changes to the Climate Errata website itself (not errata). Newest first. Rendered to updates.html and site-updates.xml by tools/build.py.",
  "updates": [
   {
+   "date": "2026-11-30",
+   "title": "Topics pages",
+   "text": "The site can now be browsed by subject. A new Topics page groups register entries and every paper, dataset and piece of code we checked into 13 topics, from precipitation data and temperature records to model physics code and analysis tools; the code and tools pages are split into sections such as radiation, sea ice, drought indices and bias adjustment. The register also has a topic filter. Existing pages and links are unchanged."
+  },
+  {
    "date": "2026-11-24",
    "title": "A place on every entry for authors to respond or object",
    "text": "Every entry now has a short section for the authors, data producers or developers of the work. They can send a response or an objection through Write to us. We review every response promptly; if it shows our finding is wrong, we correct or withdraw the entry openly. A response is shown on the entry, unedited, only if its author wants it there. The Policies page was also updated: an objection does not by itself remove a tested finding, entries never allege misconduct or speculate about motives, and a reported error in an entry is marked as under review until it is resolved."

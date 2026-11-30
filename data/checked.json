@@ -1280,6 +1280,12 @@
   {
    "outcome": "inprogress",
    "count": 2
+  },
+  {
+   "cite": "PyCO2SYS 1.8.3.4 (marine carbonate system solver)",
+   "topic": "Ocean carbonate chemistry: equilibrium constants and solving from any two parameters",
+   "outcome": "clean",
+   "note": "Equilibrium constants at S = 35, 25 °C match the published check values (K0, Lueker K1 and K2, borate, sulfate, fluoride, water, silicate, phosphate). Solving from all 30 valid input pairs reproduces the same system to within 1e-13 over salinity 5–40, temperature −1.5 to 35 °C, pressure 0–5000 dbar, including the output-condition conversions."
   }
  ]
 }

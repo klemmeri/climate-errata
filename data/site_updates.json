@@ -3,6 +3,11 @@
  "updates": [
   {
    "date": "2026-11-30",
+   "title": "Monthly email update",
+   "text": "You can now sign up for a short monthly email listing new register entries, fixes released by data producers and developers, and new method notes. Sign-up is opt-in, on the new Monthly email update page linked at the foot of every page; addresses are used only for the update and are deleted on request. The register and site-updates RSS feeds remain available."
+  },
+  {
+   "date": "2026-11-30",
    "title": "Topics pages",
    "text": "The site can now be browsed by subject. A new Topics page groups register entries and every paper, dataset and piece of code we checked into 13 topics, from precipitation data and temperature records to model physics code and analysis tools; the code and tools pages are split into sections such as radiation, sea ice, drought indices and bias adjustment. The register also has a topic filter. Existing pages and links are unchanged."
   },
@@ -24,12 +29,12 @@
   {
    "date": "2026-11-23",
    "title": "Checks for authors: unpublished manuscripts paused",
-   "text": "Because the analysis runs on an AI service in the cloud, and we cannot yet tell authors exactly how files sent there are stored and for how long, <a href=\"/check.html\">Ask for a check</a> now covers published papers and public preprints only. Unpublished and embargoed manuscripts are not accepted for now."
+   "text": "Because the analysis runs on an AI service in the cloud, and we cannot yet tell authors exactly how files sent there are stored and for how long, Ask for a check now covers published papers and public preprints only. Unpublished and embargoed manuscripts are not accepted for now."
   },
   {
    "date": "2026-11-23",
    "title": "Correction: Hugonnet et al. 2021 rescored Medium; verdicts shown on the register; confidentiality of checks clarified",
-   "text": "The Hugonnet et al. (2021) glacier entry was scored High with Consequence 2. Under our rubric, Consequence 2 requires a published headline to change; here the interval widens but the acceleration remains significant, so Consequence is 1 and the entry is Medium (Size 1, Reach 2, Consequence 1). The register list now shows each entry's verdict (for example, \"Real error; claim survives\") next to its status. The <a href=\"/check.html#confidential\">Ask for a check</a> page now states that the analysis runs on an AI service in the cloud, so files sent for a check are processed there. The MERRA-2 Australia entry now links its year-by-year totals as a CSV file instead of offering scripts on request. These changes follow an outside review of the site."
+   "text": "The Hugonnet et al. (2021) glacier entry was scored High with Consequence 2. Under our rubric, Consequence 2 requires a published headline to change; here the interval widens but the acceleration remains significant, so Consequence is 1 and the entry is Medium (Size 1, Reach 2, Consequence 1). The register list now shows each entry's verdict (for example, \"Real error; claim survives\") next to its status. The Ask for a check page now states that the analysis runs on an AI service in the cloud, so files sent for a check are processed there. The MERRA-2 Australia entry now links its year-by-year totals as a CSV file instead of offering scripts on request. These changes follow an outside review of the site."
   },
   {
    "date": "2026-11-23",
@@ -39,7 +44,7 @@
   {
    "date": "2026-11-23",
    "title": "Confidential checks for authors and reproduction statements",
-   "text": "Authors can now ask for a free, confidential check of the statistics and data handling in their own paper, preprint or manuscript. Nothing about a check is posted unless the author asks. When we reproduce a result, we offer the authors a short independent reproduction statement they can cite. See <a href=\"/check.html\">Ask for a check</a>."
+   "text": "Authors can now ask for a free, confidential check of the statistics and data handling in their own paper, preprint or manuscript. Nothing about a check is posted unless the author asks. When we reproduce a result, we offer the authors a short independent reproduction statement they can cite. See Ask for a check."
   },
   {
    "date": "2026-11-23",

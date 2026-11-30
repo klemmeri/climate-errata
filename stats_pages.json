@@ -324,6 +324,10 @@
 "title": "Site statistics"
 },
 {
+"path": "/subscribe.html",
+"title": "Monthly email update"
+},
+{
 "path": "/topics/extreme.html",
 "title": "Extremes & attribution"
 },

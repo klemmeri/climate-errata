@@ -313,9 +313,11 @@ def _activity_line():
     ck = _j.loads((ROOT / "data" / "checked.json").read_text())
     n = lambda xs: sum(int(x.get("count", 1)) for x in xs)
     checks = n(ck["papers"]) + n(ck["datasets"]) + n(ck["code"]) + len(reg)
-    fixed = sum(1 for r in reg if str(r.get("outcome", "")).startswith(("Fixed", "Resolved")))
+    ents = _j.loads((ROOT / "entries.json").read_text())
+    probs = sum(1 for x in ents if x.get("status") not in ("clean", "known"))
+    fixed = sum(1 for x in ents if x.get("status") == "fixed")
     return (f'<!--ACTIVITY--><p class="note activity">Since November 2026 we have recorded {checks} checks of papers, '
-            f'datasets and code (<a href="/checked.html">what we checked</a>). {len(reg)} problems are on the register, '
+            f'datasets and code (<a href="/checked.html">what we checked</a>). {probs} problems are on the register, '
             f'{fixed} of them since fixed by the developers or producers.</p><!--/ACTIVITY-->')
 
 import re as _re

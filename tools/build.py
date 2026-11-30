@@ -270,7 +270,7 @@ def _block(its):
     if ents:
         h += "".join(i["html"] for i in ents)
     if chk:
-        h += (f'<details class="chk"><summary>Checked with no error, no material error, or already known ({len(chk)})</summary><ul>'
+        h += (f'<details class="chk"><summary><span class="arr" aria-hidden="true">▸</span> Show {len(chk)} other check{"s" if len(chk) != 1 else ""} (no error, no material error, or already known)</summary><ul>'
               + "".join(i["html"] for i in chk) + "</ul></details>")
     return h or '<p class="meta">Nothing here yet.</p>'
 import os

@@ -1,0 +1,37 @@
+<h2>Summary</h2>
+<p>Cannon (2025, <i>Nature Climate Change</i> 15:266) asked what a first run of twelve consecutive months above 1.5 °C, as seen in June 2024, says about the long-term (20-year) threshold. In a CMIP6 ensemble weighted to the assessed climate sensitivity, the long-term threshold had usually been crossed already when such a run first occurred: probability 0.76 (SSP2-4.5), 0.78 (SSP5-8.5) and 0.88 in the CESM2 large ensemble. That probability uses the run as the only information. It does not take into account how far the forced warming had progressed at the time, and in the model ensemble the answer depends strongly on that. With an independent estimate of the real-world forced warming in 2024, the probability for June 2024 is roughly 0.3–0.5. The author agrees with the central point.</p>
+
+<h2>What we found</h2>
+<ul>
+<li><b>Reproduction.</b> From the author's archived data and R functions (Zenodo 14640213) we reproduced the weighted CMIP6 probabilities (0.77 / 0.58 / 0.79 for SSP2-4.5 / SSP1-2.6 / SSP5-8.5, published 0.76 / 0.56 / 0.78) and the CESM2-LE value (0.88). The small differences come from the paper inverting a weighted quantile function rather than taking direct weighted proportions; the author confirmed both.</li>
+<li><b>The forced level at the time of the run.</b> In CESM2-LE the model's own forced warming (ensemble mean, 10-year smoothed) when each member's first 12-month run occurs has a median of 1.62 °C, so in most members the run happens after the forced warming has already passed 1.5 °C. Much of that is the forced seasonal cycle, since runs cluster at June completions; removing the cycle gives a median of 1.56 °C and lowers the unconditional probability from 0.88 to 0.74 (the author's calculation).</li>
+<li><b>The probability depends on that level.</b> Pooling thresholds from 1.0 to 2.0 °C (1,100 member-thresholds):</li>
+</ul>
+<table class="data">
+<tr><th>Forced warming minus threshold at the run</th><th>Cases</th><th>P(long-term threshold already crossed)</th></tr>
+<tr><td>≤ −0.20 °C</td><td>10</td><td>0.10</td></tr>
+<tr><td>−0.20 to −0.10</td><td>40</td><td>0.35–0.40</td></tr>
+<tr><td>−0.10 to −0.05</td><td>64</td><td>0.47</td></tr>
+<tr><td>−0.05 to 0</td><td>81</td><td>0.75</td></tr>
+<tr><td>0 to +0.05</td><td>151</td><td>0.90</td></tr>
+<tr><td>&gt; +0.05</td><td>754</td><td>0.98</td></tr>
+</table>
+<ul>
+<li><b>The real world in 2024.</b> Indicators of Global Climate Change 2024 (Forster et al. 2025, ESSD 17:2641) gives 1.52 °C observed for 2024, of which 1.36 °C is human-induced: the June 2024 run happened with forced warming about 0.14 °C below 1.5 °C. Propagating the IGCC uncertainty and allowing for the definitional differences (GMST versus GSAT, single-year versus centred means, ERA5 versus the four-dataset average) gives roughly <b>0.3–0.5</b> for June 2024, not 0.76–0.88. An earlier figure of ours, 0.35–0.40, was too narrow: the relevant bin holds only 25 members, three of them at 1.5 °C itself.</li>
+<li><b>Reliability check.</b> The probability integral transform check (r = 0.52, CI 0.23–0.73) uses 35 strongly dependent samples, so its interval is too narrow; with an effective sample size below 10 the 90% interval includes zero. It is best read as descriptive.</li>
+</ul>
+
+<h2>What it does not change</h2>
+<p>The paper's ensemble statistics are reproducible, and its probability correctly answers the question it was designed for: what a first 12-month run implies when the run is the only information. The direction of travel is not in doubt. The point is that the run is no longer the only information: independent estimates of the forced warming exist, and they give a lower probability that the long-term threshold had been crossed by mid-2024. Thorne et al. (2026, ESSD, in press) reach a consistent view from 56 methods.</p>
+
+<h2>Response</h2>
+<p>We wrote to the author on 22 November 2026. He replied the next day: “Short answer, I definitely agree with your central point.” In summary, he holds that:</p>
+<ul>
+<li>the published probability answers the question it was designed for, where the run is the only information;</li>
+<li>once an independent forced-warming estimate is available, conditioning on it is the better guide, and gives roughly 0.3–0.5 for June 2024 in CESM2-LE;</li>
+<li>the forced seasonal cycle matters (removing it lowers the unconditional CESM2-LE value from 0.88 to 0.74), the reliability check's confidence interval is best read as descriptive, and the CESM2-LE scenario is SSP3-7.0, not SSP5-8.5 as labelled; he will correct the label on Zenodo.</li>
+</ul>
+<p>This entry is listed, and he is quoted, with his permission.</p>
+
+<h2>Reproduce</h2>
+<p>Data and functions: <a href="https://doi.org/10.5281/zenodo.14640213">Zenodo 14640213</a> (monthly GSAT anomalies for each CMIP6 model and CESM2-LE member, with the ECS weights). The conditional table bins each member's first 12-month run by the ensemble-mean forced warming (10-year smoothed) at that time, pooling thresholds 1.0–2.0 °C. Real-world forced warming: Forster et al. (2025), Indicators of Global Climate Change 2024. Our script is available on request through the register.</p>

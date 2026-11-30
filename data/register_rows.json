@@ -925,5 +925,22 @@
   "reported": "Email to J. Leung (repository contact), 13 Nov 2026. He replied on 22 Nov 2026: “I think this is an important point, and your explanation is sound.” Quoted with his permission; he wrote for himself, not on behalf of all co-authors.",
   "sd": "2026-11-12",
   "date": "2026-11-26"
+ },
+ {
+  "row": 89,
+  "area": "Paper",
+  "target": "Cannon 2025, Nat Clim Change (twelve months at 1.5 °C and the long-term threshold)",
+  "link": "https://doi.org/10.1038/s41558-025-02247-8",
+  "doi": null,
+  "found": "The paper's headline probability that the long-term 1.5 °C threshold had already been crossed once a first 12-month run above 1.5 °C occurs (0.76–0.88) does not take into account how far the forced warming had progressed when the run happened. In the CESM2 large ensemble that probability depends strongly on the forced level: about 0.9 or more when the forced warming is at or above the threshold, under 0.5 when it is 0.1 °C or more below. Real-world forced warming in 2024 is estimated at about 1.36 °C (Forster et al. 2025), about 0.14 °C below 1.5 °C, which gives roughly 0.3–0.5 for June 2024 rather than 0.76–0.88. The reliability check's confidence interval treats 35 strongly dependent samples as independent and is best read as descriptive.",
+  "verdict": "Real issue (probability not conditioned on the forced warming level)",
+  "S": 2,
+  "R": 2,
+  "C": 1,
+  "basis": "The headline probability for June 2024 falls from 0.76–0.88 to roughly 0.3–0.5 once the forced level is used (S2); widely read and cited, with wide press coverage (R2); the conditional numbers rest on one large ensemble with small bins, though the direction is robust and the author agrees (C1)",
+  "outcome": "Acknowledged",
+  "reported": "Email to the author, 22 Nov 2026. He replied on 23 Nov 2026: “Short answer, I definitely agree with your central point.” Listed and quoted with his permission",
+  "sd": "2026-11-22",
+  "date": "2026-11-30"
  }
 ]

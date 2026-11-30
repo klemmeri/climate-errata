@@ -568,7 +568,7 @@
   {
    "side": "mainstream",
    "outcome": "withauthors",
-   "count": 44
+   "count": 43
   },
   {
    "side": "mainstream",
@@ -965,6 +965,14 @@
    "outcome": "nomaterial",
    "checked": "2026-11-29",
    "note": "Recomputed the leading EOF of winter sea level pressure (20–80° N, 90° W–40° E) in 30-year moving windows from the 20th Century Reanalysis V2c: explained variance rises from 33% (1901–1930) to 51% (1981–2010), close to the paper's 32% to 53%. A test that reorders the winters at random puts the first-to-last rise beyond chance (p ≈ 0.02). No material error found."
+  },
+  {
+   "cite": "Cannon 2025, Nat Clim Change",
+   "topic": "Twelve months at 1.5 °C and the long-term threshold",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-11-22",
+   "entry": "/entries/cannon-2025-nat-clim-change.html"
   }
  ],
  "other_since": "early November 2026",

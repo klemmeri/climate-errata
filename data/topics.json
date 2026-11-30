@@ -882,6 +882,10 @@
   "dataset:HadSST.4.2.0.0": [
    "ocean",
    "temp"
+  ],
+  "row:92": [
+   "precip",
+   "land"
   ]
  }
 }

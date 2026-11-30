@@ -1,0 +1,37 @@
+<h2>Summary</h2>
+<p>CRU TS 4.10 precipitation over Australia swings only about half as much from year to year after 2011 as it did before. The change matches a drop in the number of stations behind each grid cell. Against the Bureau of Meteorology's national rainfall series, CRU's year-to-year swings were about the same size in 1979–1990 and about 0.87 times as large in 1991–2005, then 0.46 times as large in 2011–2025. GPCP shows no such change. Western and central Canada show the same pattern, with an even larger loss of stations. Drought indices built on CRU TS precipitation, such as CRU scPDSI and SPEIbase, are exposed in these regions after about 2010.</p>
+
+<h2>What we found</h2>
+<table class="data">
+<tr><th>Australia, annual rainfall</th><th>1979–1990</th><th>1991–2005</th><th>2011–2025</th></tr>
+<tr><td>CRU TS / BoM national series, ratio of standard deviations</td><td>1.01</td><td>0.87</td><td><b>0.46</b></td></tr>
+<tr><td>GPCP / BoM national series, ratio of standard deviations</td><td>1.10</td><td>1.12</td><td>1.09</td></tr>
+<tr><td>Correlation, CRU TS with BoM</td><td>0.98</td><td>0.98</td><td>0.97</td></tr>
+<tr><td>CRU TS stations per 0.5° land cell (from the .stn file)</td><td>7.6</td><td>7.0</td><td><b>2.4</b></td></tr>
+</table>
+<ul>
+<li>CRU TS still gets the timing of wet and dry years right but gives them about half their size. Anomalies against 1991–2010 means, BoM vs CRU TS: 2011 +203 vs +73 mm; 2019 −219 vs −119 mm; 2022 +95 vs +45 mm; 2024 +107 vs +24 mm.</li>
+<li>Over 1979–2025, the BoM series has 2019 as the driest year and 2011 as the second wettest. CRU TS ranks them third driest and fourth wettest.</li>
+<li><b>Canada (50–70°N, 125–90°W).</b> Stations per 0.5° land cell fell from about 3.3 (1991–2005) to 1.2 (2011–2025). The share of land with no station in range rose from 0.20 to 0.49. CRU's interannual variability relative to GPCP fell from 0.50 to 0.30. Against NCEP Reanalysis 2, CRU's variability fell sharply while GPCP's did not.</li>
+</ul>
+
+<h2>How the damping happens</h2>
+<p>We split the 2.5° cell-months by station support (CRU TS .stn file) and compared monthly anomalies with GPCP v2.3:</p>
+<ul>
+<li><b>No station in range.</b> CRU TS returns its climatology, so its anomaly is zero. This covers 16% of Australian land and 49% of the Canadian box in 2011–2025. In the same cell-months, GPCP and NCEP R2 still agree with each other, so real variability is being lost.</li>
+<li><b>One to a few stations.</b> Here the anomalies are interpolated, but they are smaller relative to GPCP than where many stations contribute. In Australia, 2011–2025, the slope of CRU on GPCP is 0.47 with fewer than 2 stations, 0.60 with 2–4, and 0.68 with 4 or more. Before 2011, most cells had more than 4.</li>
+<li>In Australia, most of the loss comes from cells that still have a few stations. In Canada, cells with no station make up the larger part.</li>
+</ul>
+<p>Our comparisons are against the BoM national series, GPCP and NCEP R2, not against a known truth. The station counts come from CRU's own .stn file. We have not established why fewer stations reach CRU TS after 2010.</p>
+
+<h2>Who is affected</h2>
+<p>Users of CRU TS precipitation after about 2010 over Australia and western/central Canada, and of indices built on it (CRU scPDSI, SPEIbase). This includes drought, trend, variability and extreme-year studies. A screen of all land cells found similar signs elsewhere, notably Alaska and central Africa, but it was a screen, not a confirmed count.</p>
+
+<h2>Response</h2>
+<p>Reported to the Climatic Research Unit on 23 November 2026, with a Canada addendum on 30 November. CRU replied on 30 November that they will look into the decline and see whether additional Australian precipitation stations can be incorporated.</p>
+
+<h2>What users can do</h2>
+<p>For Australia after 2010, use the Bureau's AGCD precipitation or GPCC, or check CRU TS against them. Treat CRU TS-based drought indices after 2010 with caution in Australia and western/central Canada. The .stn file shows station support for any cell and month.</p>
+
+<h2>Reproduce</h2>
+<p>CRU TS 4.10 cru_ts4.10.1901.2025.pre.dat.gz and .pre.stn.gz, aggregated to 2.5°. GPCP v2.3 monthly and NCEP R2 prate (NOAA PSL). BoM annual Australian rainfall time series (bom.gov.au climate change time series, rain/0112/aus). Australia mask 44°S–10.75°S, 112.5°E–154°E. Scripts on request.</p>

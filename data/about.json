@@ -48,5 +48,6 @@
  "83": "Hugonnet et al. (2021, Nature) mapped thinning of nearly all of the world's ~220,000 glaciers from satellite elevation data and reported that glacier mass loss accelerated over 2000–2019.",
  "84": "MERRA-2 is NASA's global atmospheric reanalysis. Its corrected precipitation (PRECTOTCORR), which drives the land surface, is adjusted toward NOAA's CPC Unified daily gauge analysis over land.",
  "pyextremes-gaps": "pyextremes is a Python library for extreme-value analysis, used to estimate return levels (for example the 100-year flood or rainfall) from block maxima or peaks over a threshold.",
- "91": "ISIMIP3BASD is the bias-adjustment and statistical-downscaling method (and Python code) used to produce the ISIMIP3 climate input data, which drive impact models of crops, water, health and ecosystems in the Inter-Sectoral Impact Model Intercomparison Project."
+ "91": "ISIMIP3BASD is the bias-adjustment and statistical-downscaling method (and Python code) used to produce the ISIMIP3 climate input data, which drive impact models of crops, water, health and ecosystems in the Inter-Sectoral Impact Model Intercomparison Project.",
+ "92": "CRU TS is the Climatic Research Unit's monthly 0.5° gridded dataset of land climate since 1901, interpolated from station records. Its precipitation is the input to widely used drought indices such as CRU scPDSI and SPEIbase."
 }

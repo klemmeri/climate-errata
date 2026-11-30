@@ -959,5 +959,22 @@
   "C": 1,
   "basis": "Upper tail of precipitation about 7% low in annual maxima and about 20% low in record maxima when nothing should change (S2); ISIMIP3 bias-adjusted climate data drive impact models worldwide (R2); effect on the released ISIMIP3b data not tested (C1)",
   "sd": "2026-11-07"
+ },
+ {
+  "row": 92,
+  "area": "Observing data",
+  "target": "CRU TS 4.10 precipitation, Australia and Canada after 2011",
+  "found": "Station support behind CRU TS precipitation falls after 2010: over Australia from about 7 to 2.4 stations per 0.5° land cell, over western/central Canada from about 3.3 to 1.2, with half the Canadian land then having no station in range. Year-to-year variability shrinks accordingly. Against the Bureau of Meteorology national series, CRU's interannual standard deviation is 1.01 times BoM's in 1979–1990, 0.87 in 1991–2005 and 0.46 in 2011–2025, while GPCP stays at 1.09–1.12. 2019 (BoM: driest year since 1979, −219 mm) is −119 mm in CRU TS.",
+  "verdict": "Real error (station loss)",
+  "outcome": "Acknowledged",
+  "reported": "Email to the Climatic Research Unit, 23 Nov 2026, with a Canada addendum 30 Nov. CRU replied on 30 Nov 2026 that they will look into the decline and see whether additional Australian precipitation stations can be incorporated.",
+  "date": "2026-11-30",
+  "link": "https://crudata.uea.ac.uk/cru/data/hrg/cru_ts_4.10/",
+  "doi": null,
+  "S": 2,
+  "R": 2,
+  "C": 1,
+  "basis": "Australian interannual rainfall variability about halved after 2011 against the BoM series, with Canada similar (S2); CRU TS and the drought indices built on it (CRU scPDSI, SPEIbase) are used worldwide (R2); no published result rerun yet (C1)",
+  "sd": "2026-11-23"
  }
 ]

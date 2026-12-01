@@ -934,6 +934,14 @@
   "paper:Tippett, Malloy & Lee 2024, Monthly Weather Review": [
    "extreme",
    "forecast"
+  ],
+  "paper:Malloy & Tippett 2024, Monthly Weather Review": [
+   "extreme",
+   "forecast"
+  ],
+  "paper:Walz et al. 2024, Monthly Weather Review": [
+   "forecast",
+   "precip"
   ]
  }
 }

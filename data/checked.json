@@ -1081,6 +1081,24 @@
    "outcome": "nomaterial",
    "checked": "2026-11-30",
    "note": "Reproduced the monthly regime–tornado permutation tests from the archived regime classification (Zenodo 8165165) and SPC (E)F1+ tornado reports, 1979–2022; our day-level results match the paper's. We also repeated the tests allowing for regime persistence. No material error found."
+  },
+  {
+   "cite": "Malloy & Tippett 2024, Monthly Weather Review",
+   "topic": "A stochastic statistical model for U.S. outbreak-level tornado occurrence based on the large-scale environment",
+   "doi": "10.1175/MWR-D-23-0219.1",
+   "side": "mainstream",
+   "outcome": "reviewed",
+   "checked": "2026-11-30",
+   "note": "Method reviewed, not rerun: outbreak definition (six or more F/EF1+ tornadoes with gaps of at most 6 h), logistic outbreak index from NARR helicity, CAPE and convective precipitation, negative binomial count model, reliability and rank-correlation checks. Rerunning needs the NARR fields."
+  },
+  {
+   "cite": "Walz et al. 2024, Monthly Weather Review",
+   "topic": "Physics-based vs data-driven 24-hour probabilistic precipitation forecasts for northern tropical Africa",
+   "doi": "10.1175/MWR-D-24-0005.1",
+   "side": "mainstream",
+   "outcome": "reviewed",
+   "checked": "2026-11-30",
+   "note": "Method reviewed, not rerun: forecasts and IMERG observations compared on the same 1° grid, annual expanding-window evaluation folds, Brier score and CRPS with Diebold–Mariano tests. Rerunning needs the ECMWF forecasts and ERA5 predictors."
   }
  ],
  "other_since": "early November 2026",

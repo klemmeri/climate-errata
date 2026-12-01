@@ -189,7 +189,7 @@ def _li(p):
     return (f'<li>{link}: {e(p["topic"])}. <strong>{OUT[p["outcome"]]}</strong>'
             f'{(". " + e(p["note"])) if p.get("note") else ""}{reps}</li>')
 REP = {"accurate": "accurately", "mixed": "mixed (some coverage overstated or misread the result)", "misreported": "widely misreported", "understated": "understated in coverage"}
-HDR = '<tr><th></th><th>Checked</th><th>No error / no material error</th><th>Already known or in print</th><th>Error found or sent to authors</th><th>Not finished</th></tr>'
+HDR = '<tr><th></th><th>Finished checks</th><th>No error / no material error</th><th>Already known or in print</th><th>Error found or sent to authors</th><th>Not finished</th></tr>'
 def _row(label, items, side=None):
     return (f'<tr><th>{label}</th><td>{_cnt(items, ["clean","nomaterial","reviewed","inprint","flagged","withauthors"], side)}</td>'
             f'<td>{_cnt(items, ["clean","nomaterial","reviewed"], side)}</td><td>{_cnt(items, ["inprint"], side)}</td>'

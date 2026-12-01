@@ -568,7 +568,7 @@
   {
    "side": "mainstream",
    "outcome": "withauthors",
-   "count": 46
+   "count": 49
   },
   {
    "side": "mainstream",
@@ -1144,6 +1144,24 @@
    "outcome": "inprint",
    "checked": "2026-12-01",
    "note": "Already challenged in print (Landsea et al. 2006; Kossin et al. 2007). Our same-storm retest on ADT-HURSAT: the best-track rise in the Category 4–5 share (about 0.25 in the 1980s to 0.36 in 1990–2004) is flat in the satellite record (0.37–0.41 to 0.34–0.38); a smaller rise appears in both records after 2004 (0.43–0.48 in 2005–2019)."
+  },
+  {
+   "cite": "Arellano-Nava et al. 2025, Science Advances",
+   "topic": "Recent and early 20th century destabilization of the subpolar North Atlantic recorded in bivalves",
+   "doi": "10.1126/sciadv.adw3468",
+   "side": "mainstream",
+   "outcome": "nomaterial",
+   "checked": "2026-12-01",
+   "note": "Tested the size of the paper's significance test (Mann–Kendall trend in sliding-window AR(1), with surrogates made by resampling the detrended residuals) on simulated AR(1) series with no change: rejection rates 0.07–0.11 at the nominal 0.10, so the test holds its size. Proxy records not rerun."
+  },
+  {
+   "cite": "Blaschke et al. 2024, Earth's Future",
+   "topic": "Spatial correlation increase in single-sensor satellite data reveals loss of Amazon rainforest resilience",
+   "doi": "10.1029/2023EF004040",
+   "side": "mainstream",
+   "outcome": "nomaterial",
+   "checked": "2026-12-01",
+   "note": "Reproduced the shares of grid cells where all three resilience indicators rise (29%, 59%, 25%, 21%) from the archived trend files. The stated no-change baseline of 12.5% is too low because the three indicators' trends are correlated (about 17–25% in a null calibrated to the data's own autocorrelation and spatial correlation), but the observed shares still exceed that baseline in all four bands (one marginally)."
   }
  ],
  "other_since": "early November 2026",
@@ -1483,6 +1501,13 @@
    "topic": "Bulk two-moment cloud microphysics (mp_physics = 10): water conservation and positivity",
    "outcome": "nomaterial",
    "note": "Ran the scheme on 20,000 random single columns (60 levels, −83 to 32 °C, all five hydrometeor species, time steps 5–120 s) in single and double precision. Total water (vapour + condensate + surface precipitation) is conserved to within about 2 parts in 10 million of the precipitation, and no negative mixing ratios are left at the end of a step. Sedimentation is conservative by construction. No material error found."
+  },
+  {
+   "cite": "R extreme-value packages: extRemes 2.2.1, ismev 1.43, evd 2.3.7.1, lmomco 2.5.8",
+   "topic": "GEV and GPD fitting, return levels and confidence intervals (stationary and nonstationary)",
+   "outcome": "nomaterial",
+   "checked": "2026-12-01",
+   "note": "GEV estimates agree across packages to 3–4 decimals; peaks-over-threshold fits handle missing data correctly; nonstationary GEV confidence intervals for a change in the 100-year level cover 0.88–0.96. One documented weakness: extRemes' default profile-likelihood interval for return levels (ci(..., method=\"proflik\") without xrange) gave a usable interval in only 2 of 180 simulated cases, usually failing visibly; setting xrange and nint fixes it (coverage 0.92–0.95). lmomco reports the GEV shape with the opposite sign (documented)."
   }
  ]
 }

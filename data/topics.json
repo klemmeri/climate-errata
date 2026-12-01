@@ -968,6 +968,18 @@
   "paper:Webster, Holland, Curry & Chang 2005, Science": [
    "tc",
    "extreme"
+  ],
+  "paper:Arellano-Nava et al. 2025, Science Advances": [
+   "ocean",
+   "trend"
+  ],
+  "paper:Blaschke et al. 2024, Earth's Future": [
+   "land",
+   "trend"
+  ],
+  "code:R extreme-value packages: extRemes 2.2.1, ismev 1.43, evd 2.3.7.1, lmomco 2.5.8": [
+   "tools/evt",
+   "extreme"
   ]
  }
 }

@@ -1126,6 +1126,24 @@
    "outcome": "reviewed",
    "checked": "2026-11-30",
    "note": "Method reviewed, not rerun: GEFSv12 reforecast control-member precipitation and PRISM observations averaged over 2,125 HUC-8 watersheds, 2000–2019, with critical success index for each watershed's observed top-1% wet days at lead times of 1–9 days. Rerunning needs the reforecast archive."
+  },
+  {
+   "cite": "Emanuel 2005, Nature",
+   "topic": "Increasing destructiveness of tropical cyclones over the past 30 years (power dissipation index)",
+   "doi": "10.1038/nature03906",
+   "side": "mainstream",
+   "outcome": "inprint",
+   "checked": "2026-12-01",
+   "note": "Already challenged in print (Landsea 2005; Kossin et al. 2007). Our same-storm retest on the homogeneous ADT-HURSAT satellite record, extended to 2024: the North Atlantic rise is real but was a mid-1990s step that has not continued (1982–2024 trend +19%/decade, not significant); the West Pacific and global rises do not appear in the satellite record (global −5%/decade, 1982–2024)."
+  },
+  {
+   "cite": "Webster, Holland, Curry & Chang 2005, Science",
+   "topic": "Changes in tropical cyclone number, duration, and intensity in a warming environment (Category 4–5 share)",
+   "doi": "10.1126/science.1116448",
+   "side": "mainstream",
+   "outcome": "inprint",
+   "checked": "2026-12-01",
+   "note": "Already challenged in print (Landsea et al. 2006; Kossin et al. 2007). Our same-storm retest on ADT-HURSAT: the best-track rise in the Category 4–5 share (about 0.25 in the 1980s to 0.36 in 1990–2004) is flat in the satellite record (0.37–0.41 to 0.34–0.38); a smaller rise appears in both records after 2004 (0.43–0.48 in 2005–2019)."
   }
  ],
  "other_since": "early November 2026",

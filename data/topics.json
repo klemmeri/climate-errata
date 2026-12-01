@@ -960,6 +960,14 @@
   ],
   "dataset:CHIRPS v3.0 rainfall (Climate Hazards Center)": [
    "precip"
+  ],
+  "paper:Emanuel 2005, Nature": [
+   "tc",
+   "extreme"
+  ],
+  "paper:Webster, Holland, Curry & Chang 2005, Science": [
+   "tc",
+   "extreme"
   ]
  }
 }

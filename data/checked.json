@@ -1173,6 +1173,12 @@
    "note": "About 200 sparse high-latitude box-months (one or two observations) rest mostly on misplaced duplicate reports, with single-box anomalies up to +7–8 °C; regional and global means and trends change by 0.024 K or less. The underlying ICOADS problem is on the register. Reported to the producer 10 Nov 2026. The Met Office replied (statement provided by Dr Caroline Sandford, 27 Nov 2026): \"In light of the number of grid boxes reported to be affected (<0.05% of grid boxes) we are content that the HadSST4 quality control is performing as expected. However, we continue to make efforts to improve the data set including consideration of factors that may affect source data, such as the possibility of duplicate records in historical data compilations.\""
   },
   {
+   "cite": "CHIRPS v3.0 rainfall (Climate Hazards Center)",
+   "topic": "Satellite–gauge rainfall used for drought early warning (FEWS NET)",
+   "outcome": "nomaterial",
+   "note": "From CHC's own station lists, the stations used in Africa fell from about 3,900 (1981) to about 900 (2026); Sudan has had none since 2022, Nigeria 3–8 since 2022, and South Africa dropped from about 750 to 90 in 1998. Comparing CHIRPS with its satellite-only version (CHIRP) over these regions showed no significant step in wet-season means after the losses; the main cost is likely in year-to-year and local accuracy, which needs independent gauges to test."
+  },
+  {
    "outcome": "withauthors",
    "count": 3
   },

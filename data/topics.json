@@ -957,6 +957,9 @@
   ],
   "code:RRTMG longwave 4.85 and shortwave 4.0 (AER), as packaged in climlab 0.9.2": [
    "model/radiation"
+  ],
+  "dataset:CHIRPS v3.0 rainfall (Climate Hazards Center)": [
+   "precip"
   ]
  }
 }

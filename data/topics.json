@@ -930,6 +930,10 @@
   "paper:Antonio & Aitchison 2025, Monthly Weather Review": [
    "forecast",
    "precip"
+  ],
+  "paper:Tippett, Malloy & Lee 2024, Monthly Weather Review": [
+   "extreme",
+   "forecast"
   ]
  }
 }

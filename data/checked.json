@@ -1072,6 +1072,15 @@
    "outcome": "nomaterial",
    "checked": "2026-11-30",
    "note": "Checked the paper's expected FSS for a random forecast by Monte Carlo simulation on synthetic fields with different spatial correlation, base rates and neighbourhood sizes: the formula matches the simulated values within sampling error. No material error found."
+  },
+  {
+   "cite": "Tippett, Malloy & Lee 2024, Monthly Weather Review",
+   "topic": "Modulation of U.S. tornado activity by year-round North American weather regimes",
+   "doi": "10.1175/MWR-D-24-0016.1",
+   "side": "mainstream",
+   "outcome": "nomaterial",
+   "checked": "2026-11-30",
+   "note": "Reproduced the monthly regime–tornado permutation tests from the archived regime classification (Zenodo 8165165) and SPC (E)F1+ tornado reports, 1979–2022; our day-level results match the paper's. We also repeated the tests allowing for regime persistence. No material error found."
   }
  ],
  "other_since": "early November 2026",

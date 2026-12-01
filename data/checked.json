@@ -1255,6 +1255,12 @@
    "note": "Reproduces ECMWF's reference output exactly. Tested with gases set to zero, solver consistency, cloud and sun-angle limits, and doubled vertical resolution."
   },
   {
+   "cite": "RRTMG longwave 4.85 and shortwave 4.0 (AER), as packaged in climlab 0.9.2",
+   "topic": "Atmospheric radiation scheme (WRF, NOAA GFS/UFS, CESM2/CAM6, E3SM v1, climlab, konrad)",
+   "outcome": "nomaterial",
+   "note": "Tested with each gas scaled down to zero, warming from 250 to 370 K, CO2 up to 128 times present, 30 to 240 levels and the sun near the horizon; all smooth, with no jump when a gas reaches zero. One known limit: the longwave emission table covers 160–340 K and is extended linearly beyond it, so in an isothermal column emission is 0.5% too low at 350 K and 6% too low at 380 K. This matters only for very hot climates, such as runaway-greenhouse or exoplanet runs."
+  },
+  {
    "cite": "Icepack (CICE Consortium), main branch 5 Nov 2026",
    "topic": "Sea-ice column physics (used by CICE, E3SM and UFS)",
    "outcome": "clean",

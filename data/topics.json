@@ -954,6 +954,9 @@
   "paper:Cordeira et al. 2025, Weather and Forecasting": [
    "forecast",
    "precip"
+  ],
+  "code:RRTMG longwave 4.85 and shortwave 4.0 (AER), as packaged in climlab 0.9.2": [
+   "model/radiation"
   ]
  }
 }

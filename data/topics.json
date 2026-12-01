@@ -942,6 +942,10 @@
   "paper:Walz et al. 2024, Monthly Weather Review": [
    "forecast",
    "precip"
+  ],
+  "paper:Chavas, Knaff & Klotzbach 2025, Weather and Forecasting": [
+   "tc",
+   "forecast"
   ]
  }
 }

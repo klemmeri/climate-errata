@@ -950,6 +950,10 @@
   "paper:Collins et al. 2024, Weather and Forecasting": [
    "forecast",
    "wind"
+  ],
+  "paper:Cordeira et al. 2025, Weather and Forecasting": [
+   "forecast",
+   "precip"
   ]
  }
 }

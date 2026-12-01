@@ -1117,6 +1117,15 @@
    "outcome": "reviewed",
    "checked": "2026-11-30",
    "note": "Method reviewed, not rerun: HRRR 6-h forecasts bilinearly interpolated to about 2,450 MADIS stations, 2016–2022 winters, with bias, hit rate and false alarm ratio for winds and gusts above 20 m/s. Rerunning needs the HRRR archive, which we could not reach."
+  },
+  {
+   "cite": "Cordeira et al. 2025, Weather and Forecasting",
+   "topic": "A summary of U.S. watershed precipitation forecast skill and the FIRO national expansion pathfinder",
+   "doi": "10.1175/WAF-D-24-0188.1",
+   "side": "mainstream",
+   "outcome": "reviewed",
+   "checked": "2026-11-30",
+   "note": "Method reviewed, not rerun: GEFSv12 reforecast control-member precipitation and PRISM observations averaged over 2,125 HUC-8 watersheds, 2000–2019, with critical success index for each watershed's observed top-1% wet days at lead times of 1–9 days. Rerunning needs the reforecast archive."
   }
  ],
  "other_since": "early November 2026",

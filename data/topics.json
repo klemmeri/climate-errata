@@ -946,6 +946,10 @@
   "paper:Chavas, Knaff & Klotzbach 2025, Weather and Forecasting": [
    "tc",
    "forecast"
+  ],
+  "paper:Collins et al. 2024, Weather and Forecasting": [
+   "forecast",
+   "wind"
   ]
  }
 }

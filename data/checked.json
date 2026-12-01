@@ -1108,6 +1108,15 @@
    "outcome": "nomaterial",
    "checked": "2026-11-30",
    "note": "Applied the paper's operational pressure model to storms after its fitting period (IBTrACS 2023–2025, North Atlantic and eastern North Pacific). In the North Atlantic it explains 93.9% of the variance with an RMS error of 5.5 hPa, close to the paper's in-sample 94–95% and 5.1 hPa, and it still beats a wind-only relation. No material error found."
+  },
+  {
+   "cite": "Collins et al. 2024, Weather and Forecasting",
+   "topic": "Forecasting high wind events in the HRRR model over Wyoming and Colorado, Part I: evaluation of wind speeds and gusts",
+   "doi": "10.1175/WAF-D-23-0036.1",
+   "side": "mainstream",
+   "outcome": "reviewed",
+   "checked": "2026-11-30",
+   "note": "Method reviewed, not rerun: HRRR 6-h forecasts bilinearly interpolated to about 2,450 MADIS stations, 2016–2022 winters, with bias, hit rate and false alarm ratio for winds and gusts above 20 m/s. Rerunning needs the HRRR archive, which we could not reach."
   }
  ],
  "other_since": "early November 2026",

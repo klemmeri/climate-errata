@@ -58,3 +58,9 @@ for rel in pages:
     path = "/" if rel == "index.html" else ("/" + rel[:-len("index.html")] if rel.endswith("/index.html") else "/" + rel)
     _sp.append({"path": path, "title": title})
 (ROOT / "stats_pages.json").write_text(json.dumps(_sp, ensure_ascii=False, indent=0) + "\n")
+
+# Canonical tags (added 1 Dec 2026): run last so every rebuilt page keeps its
+# <link rel="canonical">. Older build instructions end with sitemap.py, so this
+# keeps them working without remembering tools/canonical.py.
+import runpy as _runpy, os as _os
+_runpy.run_path(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "canonical.py"), run_name="__main__")

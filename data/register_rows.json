@@ -705,19 +705,26 @@
  {
   "row": 49,
   "area": "Paper",
-  "target": "Boers 2021 NCC (AMOC); Boulton et al. 2022 NCC (Amazon)",
-  "found": "Same surrogate test overstates significance; headlines largely survive",
+  "target": "Boers 2021 NCC (AMOC early-warning signals)",
+  "found": "The surrogate test used to judge the significance of the AMOC early-warning indicators overstates their significance (the same test issue as in Boulton et al. 2022); the headline warning largely survives. The test has since been corrected in the literature: Ben-Yami et al. (2023, Nature Communications 14, 8344, doi:10.1038/s41467-023-44046-9) apply a corrected surrogate test, and the author's reply in Nature Climate Change (Boers 2024, 14, 43–47, doi:10.1038/s41558-023-01878-z) refers to it.",
   "verdict": "Real error; claims mostly hold",
-  "outcome": "Reported",
-  "reported": "Emails to the authors, November 2026",
+  "outcome": "Fixed – in the literature",
+  "reported": "Emails to the author, November 2026. The author confirmed (December 2026) that the issue is addressed by Ben-Yami et al. (2023) and his 2024 reply.",
   "date": "2026-11-06",
-  "link": null,
+  "link": "https://doi.org/10.1038/s41558-021-01097-4",
   "doi": null,
   "S": 1,
   "R": 2,
   "C": 0,
   "basis": "Significance overstated; headlines largely survive (S); high-profile NCC papers (R); none shown (C)",
-  "sd": "2026-11-06"
+  "sd": "2026-11-06",
+  "fix": {
+   "date": "2023-12-15",
+   "fixed_in": "Ben-Yami et al. 2023, Nature Communications 14, 8344; Boers 2024 reply, Nature Climate Change 14, 43–47",
+   "fixed_in_url": "https://doi.org/10.1038/s41467-023-44046-9",
+   "affected": "Boers (2021), Nature Climate Change 11, 680–688",
+   "scope": "The original article is unchanged; the corrected test is in the later papers. Readers citing the 2021 significance levels should use the later analyses."
+  }
  },
  {
   "row": 52,
@@ -993,5 +1000,22 @@
   "C": 1,
   "basis": "Classification metrics and the false/missed-precipitation decomposition are sensitive to the legacy recording (S2); recent J. Hydrometeorology evaluation used for dataset selection (R1); effect on the paper's exact results not rerun; the trend estimate is from the HPD network, not the paper's pipeline (C1)",
   "sd": "2026-11-29"
+ },
+ {
+  "row": 95,
+  "area": "Paper",
+  "target": "Boulton, Lenton & Boers 2022 NCC (Amazon resilience)",
+  "found": "The surrogate test used to judge the significance of the resilience-loss indicators overstates their significance (the same test issue as in Boers 2021); the headline loss of resilience largely survives.",
+  "verdict": "Real error; claims mostly hold",
+  "outcome": "Acknowledged",
+  "reported": "Emails to the authors, November 2026 (corresponding author C. Boulton, 6 November; no reply). Co-author N. Boers acknowledged the issue in December 2026.",
+  "date": "2026-12-02",
+  "link": "https://doi.org/10.1038/s41558-022-01287-8",
+  "doi": null,
+  "S": 1,
+  "R": 2,
+  "C": 0,
+  "basis": "Significance overstated; headline largely survives (S); high-profile NCC paper (R); none shown (C)",
+  "sd": "2026-11-06"
  }
 ]

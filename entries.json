@@ -797,21 +797,25 @@
   ]
  },
  {
-  "id": "boers-2021-ncc-boulton-et-al",
-  "title": "Boers 2021 NCC (AMOC); Boulton et al. 2022 NCC (Amazon)",
-  "target": "Boers 2021 NCC (AMOC); Boulton et al. 2022 NCC (Amazon)",
+  "id": "boers-2021-ncc",
+  "title": "Boers 2021 NCC (AMOC early-warning signals)",
+  "target": "Boers 2021 NCC (AMOC early-warning signals)",
   "type": "paper",
-  "status": "reported",
-  "status_label": "Reported (open)",
+  "status": "fixed",
+  "status_label": "Fixed – in the literature",
   "significance": "Medium",
   "reported": "2026-11-06",
   "updated": "2026-11-22",
-  "summary": "Same surrogate test overstates significance; headlines largely survive",
+  "summary": "The surrogate test used to judge the significance of the AMOC early-warning indicators overstates their significance (the same test issue as in Boulton et al. 2022); the headline warning largely survives. The test has since been corrected in the literature: Ben-Yami et al. (2023, Nature Communications 14, 8344, doi:10.1038/s41467-023-44046-9) apply a corrected surrogate test, and the author's reply in Nature Climate Change (Boers 2024, 14, 43–47, doi:10.1038/s41558-023-01878-z) refers to it.",
   "verdict": "Real error; claims mostly hold",
   "about": "Boers (2021, Nature Climate Change) reported early-warning signals that the Atlantic overturning circulation (AMOC) is losing stability; Boulton et al. (2022, Nature Climate Change) reported the same for the Amazon rainforest. Both use rising variance and autocorrelation tested against surrogate data.",
-  "fixed": "",
+  "fixed": "2023-12-15",
   "target_doi": "",
-  "dois": [],
+  "dois": [
+   "10.1038/s41467-023-44046-9",
+   "10.1038/s41558-023-01878-z",
+   "10.1038/s41558-021-01097-4"
+  ],
   "topics": [
    "ocean",
    "trend"
@@ -1168,6 +1172,29 @@
   ],
   "topics": [
    "precip",
+   "trend"
+  ]
+ },
+ {
+  "id": "boulton-lenton-boers-2022-ncc",
+  "title": "Boulton, Lenton & Boers 2022 NCC (Amazon resilience)",
+  "target": "Boulton, Lenton & Boers 2022 NCC (Amazon resilience)",
+  "type": "paper",
+  "status": "acknowledged",
+  "status_label": "Acknowledged",
+  "significance": "Medium",
+  "reported": "2026-11-06",
+  "updated": "2026-11-22",
+  "summary": "The surrogate test used to judge the significance of the resilience-loss indicators overstates their significance (the same test issue as in Boers 2021); the headline loss of resilience largely survives.",
+  "verdict": "Real error; claims mostly hold",
+  "about": "",
+  "fixed": "",
+  "target_doi": "",
+  "dois": [
+   "10.1038/s41558-022-01287-8"
+  ],
+  "topics": [
+   "land",
    "trend"
   ]
  },

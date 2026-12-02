@@ -988,6 +988,10 @@
   "row:94": [
    "precip",
    "trend"
+  ],
+  "row:95": [
+   "land",
+   "trend"
   ]
  }
 }

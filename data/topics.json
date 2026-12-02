@@ -980,6 +980,10 @@
   "code:R extreme-value packages: extRemes 2.2.1, ismev 1.43, evd 2.3.7.1, lmomco 2.5.8": [
    "tools/evt",
    "extreme"
+  ],
+  "paper:Battaglioli, Taszarek, Groenemeijer, Púčik & Rädler 2026, Nature Geoscience": [
+   "extreme",
+   "trend"
   ]
  }
 }

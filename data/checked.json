@@ -568,7 +568,7 @@
   {
    "side": "mainstream",
    "outcome": "withauthors",
-   "count": 49
+   "count": 50
   },
   {
    "side": "mainstream",
@@ -1162,6 +1162,15 @@
    "outcome": "nomaterial",
    "checked": "2026-12-01",
    "note": "Reproduced the shares of grid cells where all three resilience indicators rise (29%, 59%, 25%, 21%) from the archived trend files. The stated no-change baseline of 12.5% is too low because the three indicators' trends are correlated (about 17–25% in a null calibrated to the data's own autocorrelation and spatial correlation), but the observed shares still exceed that baseline in all four bands (one marginally)."
+  },
+  {
+   "cite": "Battaglioli, Taszarek, Groenemeijer, Púčik & Rädler 2026, Nature Geoscience",
+   "topic": "Contrasting trends in very large hail events and related economic losses across the globe",
+   "doi": "10.1038/s41561-025-01868-0",
+   "side": "mainstream",
+   "outcome": "nomaterial",
+   "checked": "2026-12-01",
+   "note": "Reproduced the published trend and p-value maps exactly from the authors' Zenodo archive (ordinary least-squares trend per grid cell, plain t-test). The test does not allow for year-to-year autocorrelation or for testing many cells at once, but with a false-discovery-rate correction 36% of the hail-prone area stays significant against 40% before, so the pattern holds. No step at 1979, when satellite data enter ERA5; the Southern Hemisphere declines come mostly after about 2000, as the authors note when they say trends depend on the period. ERA5 changes around 2000 and the loss analysis were not tested."
   }
  ],
  "other_since": "early November 2026",

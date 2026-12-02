@@ -3,6 +3,11 @@
  "updates": [
   {
    "date": "2026-12-01",
+   "title": "New page: How the record changed",
+   "text": "A third page for interest shows how much the main temperature records changed between versions, and why: HadCRUT3 to HadCRUT5, NOAA's sea-surface record ERSST v3b to v6, and NOAA's land stations before and after adjustment. Each entry gives the producers' stated reasons, our basis, and a script that reproduces the numbers."
+  },
+  {
+   "date": "2026-12-01",
    "title": "New page: Does it still hold?",
    "text": "A second page for interest re-runs well-known climate findings with today's data and dataset versions, from all sides of the debate. The first three are Emanuel (2005) on hurricane power dissipation, Webster et al. (2005) on category 4–5 hurricanes, and Friis-Christensen & Lassen (1991) on solar cycle length and temperature. Each entry gives its basis and a script that reproduces the numbers."
   },

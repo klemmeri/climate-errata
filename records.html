@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head><link rel="canonical" href="https://climateerrata.org/records.html">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How the record changed — Climate Errata</title>
+<meta name="description" content="How much the main temperature records changed between versions, and why. For interest; a revision is not an error.">
+<link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
+<body>
+<header class="site"><div class="banner"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><path d="M7 27 L13 22 L18 25 L24 15 L29 18 L34 10" fill="none" stroke="#7cc4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 31 L34 31" stroke="currentColor" stroke-opacity=".35" stroke-width="1.6"/><circle cx="24" cy="15" r="5.2" fill="none" stroke="#f4c26b" stroke-width="2.4"/><path d="M27.8 18.8 L31.5 22.5" stroke="#f4c26b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="bt"><span class="bn">Climate Errata</span><span class="tag">Independent, reproducible checks of weather, climate and environmental papers, datasets and code</span></span></a></div></div>
+<nav class="site"><div class="wrap"><a href="/">Register</a><a href="/topics/">Topics</a><a href="/checked.html">What we checked</a><a href="/recommendations.html">Method recommendations</a><a href="/predictions.html">Did it come true?</a><a href="/classics.html">Does it still hold?</a><a href="/records.html">How the record changed</a><a href="/datasets/">Datasets</a><a href="/search.html">Search</a><a href="/doi.html">Discuss a DOI</a><a href="/report.html">Write to us</a><a href="/about.html">How it works</a><a href="/policies.html">Policies</a><a href="/updates.html">Updates</a><a href="https://github.com/klemmeri/climate-errata/discussions">Discussions</a><a href="/subscribe.html">Subscribe</a></div></nav></header>
+
+<main><div class="wrap">
+<h1>How the record changed</h1>
+<p class="lede">The main climate records are revised from time to time: more stations are added, gaps are filled, and known measurement biases are corrected. People often ask whether these revisions change the picture. This page shows, version by version, how much they changed, which years they affected and why. <strong>This page is for interest. A revision is not an error</strong>, and nothing here is listed on the <a href="/">register</a>. See also <a href="/predictions.html">Did it come true?</a> and <a href="/classics.html">Does it still hold?</a></p>
+
+<h2 id="rules">How we compare</h2>
+<ul>
+<li>We download each version as its producer still distributes it and put them side by side, using the same years and the same simple calculations for each.</li>
+<li>For each change we give the producer's own stated reasons, with the paper that describes the new version.</li>
+<li>We report two kinds of number: the long-term warming trend, and the trend over 1998–2012, the period of the much-discussed "slowdown" in warming, which is where most revisions mattered.</li>
+<li>Each entry has a <b>Basis</b> line, and one script reproduces every number: <a href="/data/records_check.py">records_check.py</a>.</li>
+</ul>
+
+<h2 id="summary">Summary</h2>
+<table class="data">
+<tr><th>Record and versions</th><th>Main reasons for the change</th><th>Long-term warming</th><th>1998–2012 trend</th></tr>
+<tr><td><a href="#hadcrut">HadCRUT3 → 4 → 5</a> (global land and ocean)</td><td>More stations, especially in the Arctic; ocean bias corrections; gaps filled statistically</td><td>Up about 20%</td><td>0.02 → 0.12 °C per decade</td></tr>
+<tr><td><a href="#ersst">ERSST v3b → v4 → v5 → v6</a> (sea surface)</td><td>Corrections for the change from ship to buoy measurements; new methods</td><td>Unchanged</td><td>0.02 → 0.05–0.06 °C per decade</td></tr>
+<tr><td><a href="#ghcn">GHCN-Monthly v4, unadjusted → adjusted</a> (land stations)</td><td>Corrections for station moves, instrument changes and observation times</td><td>Up about 20% globally, about 50% in the US</td><td>Global land 0.12 → 0.13 °C per decade (little change)</td></tr>
+</table>
+
+<h2 id="hadcrut">HadCRUT3 → HadCRUT4 → HadCRUT5: global temperature</h2>
+<p><b>What changed and why.</b> HadCRUT4 (<a href="https://doi.org/10.1029/2011JD017187">Morice et al. 2012</a>) added many land stations, including in the Arctic, and used a new sea-surface record with revised bias corrections. HadCRUT5 (<a href="https://doi.org/10.1029/2019JD032361">Morice et al. 2021</a>) fills regions without observations by statistical interpolation instead of leaving them out, and uses a further revised sea-surface record. Leaving out the fast-warming Arctic had made earlier versions run cool in recent years, as <a href="https://doi.org/10.1002/qj.2297">Cowtan &amp; Way (2014)</a> had shown.</p>
+<table class="data">
+<tr><th>Trend, °C per decade</th><th>HadCRUT3</th><th>HadCRUT4.6</th><th>HadCRUT5</th></tr>
+<tr><td>1850–2013</td><td>0.044</td><td>0.047</td><td>0.054</td></tr>
+<tr><td>1979–2013</td><td>0.138</td><td>0.160</td><td>0.169</td></tr>
+<tr><td>1998–2012</td><td>0.020</td><td>0.055</td><td>0.122</td></tr>
+<tr><td>Years 1999–2013 warmer than 1998</td><td>0 of 15</td><td>2 of 15</td><td>6 of 15</td></tr>
+</table>
+<p><b>What it means.</b> The long-term warming grew by about a fifth from HadCRUT3 to HadCRUT5, from the added coverage and the revised ocean corrections together (we have not separated the two). The "slowdown" after 1998 was much stronger in HadCRUT3 than in later versions. This is also why the <a href="/predictions.html#smith">Smith et al. (2007)</a> forecast fails in HadCRUT3 and holds in HadCRUT5.</p>
+<p><b>Basis.</b> Annual global means of each version from the Met Office, downloaded 1 December 2026 (HadCRUT3 ends in 2014, HadCRUT4.6 in 2021); least-squares trends over the same years for every version.</p>
+
+<h2 id="ersst">ERSST v3b → v4 → v5 → v6: sea surface temperature</h2>
+<p><b>What changed and why.</b> NOAA's sea-surface record moved from version 3b to version 4 in 2015 (<a href="https://doi.org/10.1175/JCLI-D-14-00006.1">Huang et al. 2015</a>). The main change was a correction for the growing share of measurements from drifting buoys, which read slightly cooler than ships. <a href="https://doi.org/10.1126/science.aaa5632">Karl et al. (2015)</a>, "Possible artifacts of data biases in the recent global surface warming hiatus", used the new version to argue that the slowdown had been overstated, which made the revision controversial. Version 5 (<a href="https://doi.org/10.1175/JCLI-D-16-0836.1">Huang et al. 2017</a>) added more data and further corrections, and version 6 (<a href="https://doi.org/10.1175/JCLI-D-23-0707.1">Huang et al. 2025</a>) changed the reconstruction method. <a href="https://doi.org/10.1126/sciadv.1601207">Hausfather et al. (2017)</a> later compared ERSST with records from single instrument types (buoys only, satellites only, Argo floats only) and found that they agreed better with the newer version than with v3b over the recent period.</p>
+<table class="data">
+<tr><th>Trend, °C per decade (60°S–60°N)</th><th>v3b</th><th>v4</th><th>v5</th><th>v6</th></tr>
+<tr><td>1880–2019</td><td>0.055</td><td>0.055</td><td>0.057</td><td>0.057</td></tr>
+<tr><td>1900–1940</td><td>0.079</td><td>0.045</td><td>0.054</td><td>0.055</td></tr>
+<tr><td>1951–2012</td><td>0.087</td><td>0.099</td><td>0.094</td><td>0.094</td></tr>
+<tr><td>1998–2012</td><td>0.016</td><td>0.064</td><td>0.060</td><td>0.045</td></tr>
+<tr><td>2000–2014</td><td>0.046</td><td>0.097</td><td>0.090</td><td>0.091</td></tr>
+</table>
+<p><b>What it means.</b> The long-term ocean warming did not change between versions. The 1998–2012 trend roughly quadrupled from v3b to v4, while the early-20th-century warming was revised down, so the revision did not simply add warming: it moved it between periods.</p>
+<p><b>Basis.</b> Monthly grids of each version as distributed by NOAA PSL (v3b and v4 end in 2019), area-weighted means over 60°S–60°N, anomalies from 1971–2000, annual means of complete years; least-squares trends over the same years for every version.</p>
+
+<h2 id="ghcn">GHCN-Monthly: land stations before and after adjustment</h2>
+<p><b>What changed and why.</b> NOAA's land station archive (<a href="https://doi.org/10.1175/JCLI-D-18-0094.1">Menne et al. 2018</a>) is published both as reported and after adjustment. The adjustments, made by comparing each station with its neighbours (<a href="https://doi.org/10.1175/2008JCLI2263.1">Menne &amp; Williams 2009</a>), correct sudden jumps caused by station moves, new instruments and, in the United States especially, changes in the time of day at which volunteer observers read their thermometers. These are the adjustments most often described as "changing the data".</p>
+<table class="data">
+<tr><th>Trend, °C per century</th><th>Global land, unadjusted</th><th>Global land, adjusted</th><th>US, unadjusted</th><th>US, adjusted</th></tr>
+<tr><td>1880–2025</td><td>1.04</td><td>1.24</td><td>0.73</td><td>1.08</td></tr>
+<tr><td>1950–2025</td><td>2.18</td><td>2.35</td><td>1.62</td><td>2.11</td></tr>
+<tr><td>1979–2025</td><td>3.09</td><td>3.25</td><td>2.33</td><td>2.86</td></tr>
+<tr><td>1998–2012 (°C per decade)</td><td>0.121</td><td>0.126</td><td>−0.198</td><td>−0.144</td></tr>
+</table>
+<p><b>What it means.</b> Adjustment raises the land warming trend, by about a fifth globally since 1880 and by about half in the United States, where observing practices changed most. The unadjusted global land stations still show substantial warming in every period we checked: since 1979, about 3.1 °C per century before adjustment and 3.25 °C after.</p>
+<p><b>Basis.</b> GHCN-Monthly v4 mean temperature, unadjusted and adjusted files dated 27 November 2026 (NOAA NCEI). Station anomalies from 1961–1990, quality-flagged values removed, averaged in 5° cells and area-weighted, land only and without filling gaps. This is our simple average, not NOAA's official land series, and the numbers differ somewhat from theirs.</p>
+
+<p class="note">Know of another revision worth showing (from any side)? <a href="/report.html">Write to us</a>. Last updated 1 December 2026.</p>
+</div></main>
+<footer class="site"><div class="wrap">Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, School of Meteorology, University of Oklahoma. Content CC BY 4.0; code MIT. Corrections to our own entries are made openly and dated. · <a href="/policies.html">Policies and privacy</a> · <a href="/updates.html">Site updates</a> · <a href="/stats.html">Site statistics</a> · <a href="/report.html">Write to us</a> · <a href="/subscribe.html">Monthly email update</a></div></footer>
+</body></html>

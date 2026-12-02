@@ -48,3 +48,7 @@ print("Archibald 2006: 2020 minus 2005", f(h5[2020]-h5[2005]), "; 2020 minus 200
 print("Akasofu 2010: trend 2011-25", f(trend(h5,2011,2025)), "; 2021-25 minus 2006-10", f(mean(h5,2021,2025)-mean(h5,2006,2010)))
 print("Klyashtorin & Lyubushin: trend 2003-12", f(trend(h5,2003,2012)), "; trend 2000-25", f(trend(h5,2000,2025)),
       "; 2021-25 minus 1998-2002", f(mean(h5,2021,2025)-mean(h5,1998,2002)), "; 2025 minus 2008", f(h5[2025]-h5[2008]))
+
+m, sd = h5.loc[1950:1959].mean(), h5.loc[1950:1959].std(ddof=1); thr = m + 3 * sd
+stay = next(y for y in range(1988, int(h5.index.max()) + 1) if (h5.loc[y:] > thr).all())
+print(f"Hansen et al. 1988: 1950s mean + 3 sd = {thr:.2f}; years 1988-1999 above: {[y for y in range(1988, 2000) if h5[y] > thr]}; above every year from {stay}")

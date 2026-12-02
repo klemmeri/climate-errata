@@ -22,6 +22,14 @@
 <li>Temperatures are annual global means from HadCRUT5 (Met Office Hadley Centre / University of East Anglia) unless stated.</li>
 </ul>
 
+<h2 id="basis">Where our numbers come from</h2>
+<ul>
+<li><b>Global temperature:</b> annual global means from the Met Office Hadley Centre and the Climatic Research Unit, University of East Anglia: <a href="https://www.metoffice.gov.uk/hadobs/hadcrut5/">HadCRUT5</a> (version 5.0.2.0, the current version), plus <a href="https://www.metoffice.gov.uk/hadobs/hadcrut4/">HadCRUT4.6</a> and <a href="https://www.metoffice.gov.uk/hadobs/hadcrut3/">HadCRUT3</a> where the answer depends on the version. Values are anomalies from the 1961–1990 average. Downloaded 1 December 2026.</li>
+<li><b>Method:</b> simple differences between single years or multi-year averages, chosen to match each prediction's own wording and starting point, and least-squares trends fitted to annual means. Each entry's <b>Basis</b> line says exactly which comparison we used.</li>
+<li><b>Other evidence</b> (sea ice, glaciers) comes from the published sources named in each entry; we did not measure these ourselves.</li>
+<li><b>Reproduce it:</b> <a href="/data/predictions_check.py">predictions_check.py</a> downloads the Met Office series and prints every temperature number on this page. As a check we repeated the calculations with NOAA's global series (<a href="https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/global/time-series">NOAAGlobalTemp, Climate at a Glance</a>): individual numbers differ by up to about 0.15 °C, but no verdict changes. (NOAA, like HadCRUT5, agrees with the Smith et al. forecast; the failure shows up only in the older HadCRUT3.)</li>
+</ul>
+
 <h2 id="scorecard">Scorecard</h2>
 <table class="data">
 <tr><th>Prediction</th><th>For</th><th>Verdict</th></tr>
@@ -32,18 +40,24 @@
 <tr><td><a href="#abdussamatov">Abdussamatov 2012: temperature drop in about 2014</a></td><td>~2014</td><td>Did not</td></tr>
 <tr><td><a href="#easterbrook">Easterbrook &amp; Kovanen 2001: global warming to abate in the coming decades</a></td><td>2000s–2020s</td><td>Did not</td></tr>
 <tr><td><a href="#scafetta">Scafetta 2012: no significant warming for 30 years</a></td><td>2011–2041</td><td>Not holding so far</td></tr>
+<tr><td><a href="#archibald">Archibald 2006: global temperature to fall 1.5 °C by 2020</a></td><td>2006–2020</td><td>Did not</td></tr>
+<tr><td><a href="#akasofu">Akasofu 2010: temperature flat or slightly declining for about 30 years</a></td><td>2010–~2040</td><td>Not holding so far</td></tr>
+<tr><td><a href="#klyashtorin">Klyashtorin &amp; Lyubushin 2003: warming flattens, then cools to the end of the 2020s</a></td><td>2003–2029</td><td>Partly so far (flattening yes; cooling not on track)</td></tr>
+<tr><td><a href="#klyashtorin">Lyubushin &amp; Klyashtorin 2012: global cooling from 2008, continuing through 2011–2030</a></td><td>2011–2030</td><td>Not holding so far</td></tr>
 </table>
 
 <h2 id="maslowski">Maslowski et al. 2012: a nearly ice-free Arctic summer by 2016 ± 3 years</h2>
 <p><b>Source.</b> Maslowski, Clement Kinney, Higgins &amp; Roberts (2012), "The future of Arctic sea ice", <i>Annual Review of Earth and Planetary Sciences</i> 40, 625–654, <a href="https://doi.org/10.1146/annurev-earth-042711-105345">doi:10.1146/annurev-earth-042711-105345</a>.</p>
 <p><b>Prediction.</b> Extrapolating the decline in sea-ice volume from 2007: "it would take only 9 more years or until 2016 ± 3 years to reach a nearly ice-free Arctic Ocean in summer". The authors add that despite the "high uncertainty associated with such an estimate, it does provide a lower bound of the time range for projections". The often-quoted year 2013 comes from a 2007 conference talk as reported in the press, not from the paper.</p>
 <p><b>What happened.</b> "Nearly ice-free" is usually taken as a September extent below 1 million km². The lowest September extent on record is 2012, at about 3.4 million km² (NSIDC). The 2025 minimum, 4.60 million km², tied for the 10th lowest (<a href="https://science.nasa.gov/earth/earth-observatory/arctic-sea-ice-ties-for-10th-lowest-on-record-154807/">NASA Earth Observatory</a>). The 2013–2019 window has passed.</p>
+<p><b>Basis.</b> September sea-ice extent from the NSIDC Sea Ice Index (for the 2012 record) and NASA Earth Observatory's report on the 2025 minimum. The 1 million km² threshold for "nearly ice-free" is the definition commonly used in the research literature; the paper itself gives no number. We did not compute anything ourselves for this entry.</p>
 <p><b>Verdict: did not.</b> Earlier assessments: <a href="https://www.carbonbrief.org/could-arctic-summers-be-sea-ice-free-in-three-years-time/">Carbon Brief (2013)</a>; <a href="https://realclimate.org/index.php/archives/2025/09/but-you-said-the-ice-was-going-to-disappear-in-10-years">RealClimate (2025)</a>.</p>
 
 <h2 id="smith">Smith et al. 2007: the Met Office decadal forecast</h2>
 <p><b>Source.</b> Smith, Cusack, Colman, Folland, Harris &amp; Murphy (2007), "Improved surface temperature prediction for the coming decade from a global climate model", <i>Science</i> 317, 796–799, <a href="https://doi.org/10.1126/science.1139540">doi:10.1126/science.1139540</a>.</p>
 <p><b>Prediction.</b> "…with the year 2014 predicted to be 0.30° ± 0.21°C [5 to 95% confidence interval (CI)] warmer than the observed value for 2004. Furthermore, at least half of the years after 2009 are predicted to be warmer than 1998, the warmest year currently on record."</p>
 <p><b>What happened.</b> The answer depends on which version of the Met Office temperature record is used:</p>
+<p><b>Basis.</b> Annual global means from three versions of the Met Office Hadley Centre/UEA record: HadCRUT3 (the version in use when the forecast was made; the paper itself verified against HadCRUT2v), HadCRUT4.6 and HadCRUT5.0.2.0. We counted the years 2010–2014 warmer than 1998 and took the 2014 value minus the 2004 value, as the paper's two claims are worded.</p>
 <table class="data">
 <tr><th>Record</th><th>Years 2010–2014 warmer than 1998</th><th>2014 minus 2004 (forecast 0.30 ± 0.21 °C)</th></tr>
 <tr><td>HadCRUT3 (the version in use at the time)</td><td>0 of 5</td><td>+0.03 °C (below the range)</td></tr>
@@ -57,31 +71,57 @@
 <p><b>Source.</b> Thompson et al. (2002), "Kilimanjaro ice core records: evidence of Holocene climate change in tropical Africa", <i>Science</i> 298, 589–593, <a href="https://doi.org/10.1126/science.1073198">doi:10.1126/science.1073198</a>.</p>
 <p><b>Prediction.</b> "…if current climatological conditions persist, the remaining ice fields are likely to disappear between 2015 and 2020."</p>
 <p><b>What happened.</b> Ice remained well after 2020. Mapping from high-resolution satellite images of 2021/2022 gives a glacier area of 0.98 km² on Kilimanjaro (Hinzmann et al. 2024, <i>Environmental Research: Climate</i> 3, 011003). The ice is still shrinking rapidly, so the direction was right; the date was too early.</p>
+<p><b>Basis.</b> Published field and satellite mapping (Hinzmann et al. 2024). We did no measurements of our own.</p>
 <p><b>Verdict: did not (on timing).</b></p>
 
 <h2 id="keenlyside">Keenlyside et al. 2008: a pause in global warming</h2>
 <p><b>Source.</b> Keenlyside, Latif, Jungclaus, Kornblueh &amp; Roeckner (2008), "Advancing decadal-scale climate prediction in the North Atlantic sector", <i>Nature</i> 453, 84–88, <a href="https://doi.org/10.1038/nature06921">doi:10.1038/nature06921</a>.</p>
 <p><b>Prediction.</b> Abstract: "global surface temperature may not increase over the next decade, as natural climate variations in the North Atlantic and tropical Pacific temporarily offset the projected anthropogenic warming." In the body, for forecasts started in November 2000 and November 2005: "the initialized prediction indicates a slight cooling relative to 1994–2004 levels, while the anthropogenic-forcing-only simulation suggests a near 0.3 K rise." The forecasts are ten-year means.</p>
 <p><b>What happened.</b> Global mean temperature relative to 1994–2004: 2001–2010 +0.09 °C (HadCRUT3) to +0.14 °C (HadCRUT5); 2006–2015 +0.15 °C (HadCRUT4.6) to +0.20 °C (HadCRUT5). There was no cooling; the uninitialized run's "near 0.3 K rise" was closer.</p>
+<p><b>Basis.</b> Ten-year means of the HadCRUT3, HadCRUT4.6 and HadCRUT5 annual global means, minus the 1994–2004 mean, to match the paper's comparison ("relative to 1994–2004 levels"; forecasts started in 2000 and 2005, ten-year means).</p>
 <p><b>Verdict: did not.</b> Earlier assessment: <a href="https://www.realclimate.org/index.php/archives/2010/11/so-how-did-that-global-cooling-bet-work-out/">RealClimate (2010)</a>.</p>
 
 <h2 id="abdussamatov">Abdussamatov 2012: solar-driven cooling from about 2014</h2>
 <p><b>Source.</b> Abdussamatov (2012), <i>Applied Physics Research</i> 4(1), 178, <a href="https://doi.org/10.5539/apr.v4n1p178">doi:10.5539/apr.v4n1p178</a>; similar wording in <i>Kinematics and Physics of Celestial Bodies</i> 28, 62 (2012).</p>
 <p><b>Prediction.</b> "The Earth as a planet will henceforward have negative balance in the energy budget which will result in the temperature drop in approximately 2014." A new Little Ice Age is forecast "in 2055±11".</p>
 <p><b>What happened.</b> No drop. 2014, 2015 and 2016 each set a new record in HadCRUT5 (0.67, 0.83, 0.93 °C above 1961–1990), and 2016–2025 averaged 0.38 °C warmer than 2001–2010. The 2055 forecast is too early to judge.</p>
+<p><b>Basis.</b> HadCRUT5 annual global means: the values for 2014–2016 and the difference between the 2016–2025 and 2001–2010 averages.</p>
 <p><b>Verdict: did not</b> (for the 2014 drop). Earlier assessments were on blogs only.</p>
 
 <h2 id="easterbrook">Easterbrook &amp; Kovanen 2001: the end of the warm cycle</h2>
 <p><b>Source.</b> Easterbrook &amp; Kovanen (2001), "The next 25 years: global warming or global cooling?", Geological Society of America Annual Meeting, abstract 28039 (a conference abstract, not a peer-reviewed paper).</p>
 <p><b>Prediction.</b> "If the cycles continue as in the past, the current warm cycle should end in the next few years" and "global warming should abate, rather than increase, in the coming decades."</p>
 <p><b>What happened.</b> Warming continued at about 0.26 °C per decade over 2001–2025 (HadCRUT5); 2016–2025 averaged 0.94 °C above 1961–1990, against 0.56 °C for 2001–2010.</p>
+<p><b>Basis.</b> HadCRUT5 annual global means: a least-squares trend over 2001–2025 (the years after the forecast) and ten-year averages.</p>
 <p><b>Verdict: did not.</b> Earlier assessment: <a href="https://skepticalscience.com/lessons-from-past-climate-predictions-don-easterbrook.html">Skeptical Science (2011)</a>.</p>
 
 <h2 id="scafetta">Scafetta 2012: no significant warming for 30 years</h2>
 <p><b>Source.</b> Scafetta (2012), "Testing an astronomically based decadal-scale empirical harmonic climate model versus the IPCC (2007) general circulation climate models", <i>Journal of Atmospheric and Solar-Terrestrial Physics</i> 80, 124–137, <a href="https://doi.org/10.1016/j.jastp.2011.12.005">doi:10.1016/j.jastp.2011.12.005</a>. An earlier paper (<i>JASTP</i> 72, 951–970, 2010) wrote that "climate may stabilize or cool until 2030-2040".</p>
 <p><b>Prediction.</b> "…the temperature may not significantly increase during the next 30 years".</p>
 <p><b>What happened so far.</b> Halfway through the 30 years, global temperature has risen about 0.4 °C: the 2021–2025 average is 0.43 °C above 2007–2011, and the 2011–2025 trend is about 0.39 °C per decade (HadCRUT5). We have not yet compared the paper's forecast curve year by year.</p>
+<p><b>Basis.</b> HadCRUT5 annual global means: the 2021–2025 average minus the 2007–2011 average (the five years before the paper), and a least-squares trend over 2011–2025.</p>
 <p><b>Verdict: not holding so far</b> (the forecast period runs to about 2041). We found no earlier published scoring of this forecast.</p>
+
+<h2 id="archibald">Archibald 2006: a 1.5 °C fall in global temperature by 2020</h2>
+<p><b>Source.</b> Archibald (2006), "Solar Cycles 24 and 25 and Predicted Climate Response", <i>Energy &amp; Environment</i> 17(1), 29–35, <a href="https://doi.org/10.1260/095830506776318796">doi:10.1260/095830506776318796</a>.</p>
+<p><b>Prediction.</b> Expecting weak solar cycles 24 and 25 and using past climate responses to solar cycles, the abstract states that "a global temperature decline of 1.5°C is predicted to 2020", comparable to the Dalton Minimum.</p>
+<p><b>What happened.</b> Solar cycle 24 was indeed weak, but global temperature rose. 2020 was 0.32 °C warmer than 2005 and 0.39 °C warmer than the 2001–2005 average (HadCRUT5), instead of 1.5 °C cooler.</p>
+<p><b>Basis.</b> HadCRUT5 annual global means: the 2020 value (the forecast year) minus the 2005 value (the last full year before the paper) and minus the 2001–2005 average.</p>
+<p><b>Verdict: did not.</b> Earlier assessment: <a href="https://blog.hotwhopper.com/2017/06/david-archibald-again-predicts-ice-age.html">HotWhopper (2017)</a>.</p>
+
+<h2 id="akasofu">Akasofu 2010: a pause of about 30 years</h2>
+<p><b>Source.</b> Akasofu (2010), "On the recovery from the Little Ice Age", <i>Natural Science</i> 2(11), 1211–1224, <a href="https://doi.org/10.4236/ns.2010.211149">doi:10.4236/ns.2010.211149</a>.</p>
+<p><b>Prediction.</b> Treating recent warming as a steady recovery from the Little Ice Age (about 0.5 °C per century) plus a multidecadal oscillation, the paper states that "it is predicted that the temperature change will be flat or in a slightly declining trend during the next 30 years or so", and that the temperature increase by 2100 would be about 0.5 °C ± 0.2 °C. Both rest on the stated assumption that the recovery and the oscillation "would continue".</p>
+<p><b>What happened so far.</b> The 2011–2025 trend is about 0.39 °C per decade, and 2021–2025 averaged 0.43 °C above 2006–2010 (HadCRUT5). That is already close to the paper's rise for the whole century.</p>
+<p><b>Basis.</b> HadCRUT5 annual global means: a least-squares trend over 2011–2025 (the years after the paper) and the 2021–2025 average minus the 2006–2010 average.</p>
+<p><b>Verdict: not holding so far</b> (the 30-year period runs to about 2040). Earlier assessment: <a href="https://skepticalscience.com/print.php?n=862">Skeptical Science (2011)</a>, which judged it too early to tell at the time.</p>
+
+<h2 id="klyashtorin">Klyashtorin &amp; Lyubushin 2003 and 2012: a 60–70-year cycle</h2>
+<p><b>Sources.</b> Klyashtorin &amp; Lyubushin (2003), "On the Coherence between Dynamics of the World Fuel Consumption and Global Temperature Anomaly", <i>Energy &amp; Environment</i> 14(6), 773–782, <a href="https://doi.org/10.1260/095830503322793641">doi:10.1260/095830503322793641</a>; Lyubushin &amp; Klyashtorin (2012), "Short Term Global dT Prediction Using (60–70)-Years Periodicity", <i>Energy &amp; Environment</i> 23(1), 75–85, <a href="https://doi.org/10.1260/0958-305X.23.1.75">doi:10.1260/0958-305X.23.1.75</a>.</p>
+<p><b>Predictions.</b> 2003: the observed rise in global temperature "will flatten in the next 5–10 years", and "we might expect a lowering of dT by nearly 1–0.15°C to the end of the 2020s" (the range is printed this way in the abstract). 2012: a cyclic forecast for the next 20 years shows "the decreasing of global dT (i.e. global cooling instead of global warming)", a cooling that "started at 2008 and will be continuing during 2011–2030".</p>
+<p><b>What happened.</b> The flattening did occur for a while: the 2003–2012 trend was only about 0.07 °C per decade, against about 0.26 °C per decade for 2000–2025 (HadCRUT5). The cooling did not follow. 2021–2025 averaged 0.55 °C above 1998–2002, the 2011–2025 trend is about 0.39 °C per decade, and 2025 was 0.72 °C warmer than 2008.</p>
+<p><b>Basis.</b> HadCRUT5 annual global means: least-squares trends over 2003–2012 (the 2003 paper's "next 5–10 years") and 2000–2025, the 2021–2025 average minus the 1998–2002 average, and the 2025 value minus the 2008 value (the year the 2012 paper says cooling began).</p>
+<p><b>Verdict.</b> 2003 paper: <b>partly so far</b>. The flattening came, but the forecast cooling to the end of the 2020s is far off track (the period ends in 2029). 2012 paper: <b>not holding so far</b>, with three-quarters of its 2011–2030 window gone. We found no earlier published scoring of these forecasts.</p>
 
 <p class="note">Spotted a mistake, or know of a dated forecast we should add (from any side)? <a href="/report.html">Write to us</a>. Last updated 1 December 2026.</p>
 </div></main>

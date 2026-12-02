@@ -1149,6 +1149,29 @@
   ]
  },
  {
+  "id": "wang-tian-2025-j-hydrometeorology",
+  "title": "Wang & Tian 2025, J. Hydrometeorology (hourly evaluation of eight gridded precipitation datasets over the CONUS)",
+  "target": "Wang & Tian 2025, J. Hydrometeorology (hourly evaluation of eight gridded precipitation datasets over the CONUS)",
+  "type": "paper",
+  "status": "acknowledged",
+  "status_label": "Acknowledged",
+  "significance": "Medium",
+  "reported": "2026-11-29",
+  "updated": "2026-11-22",
+  "summary": "The gauge reference, NOAA's COOP Hourly Precipitation Data (HPD v2), changes recording resolution inside the 2002–2021 evaluation period: legacy records are in tenths of an inch, digital records in hundredths, and about 42% of station-hours are legacy. This may affect the paper's hit/miss scores, which use a 0.01-in (0.254 mm) rain/no-rain threshold for all hours. In our emulation (ASOS gauges and Stage IV, central US), re-recording the same gauge totals in 0.1-in steps roughly doubles the false-alarm ratio (0.32 to 0.61), lowers CSI from 0.56 to 0.38 and nearly doubles the false-precipitation error, with KGE almost unchanged. Separately, HPD hourly totals rise by about 7.5% (95% interval 4.6–10.6%) relative to the co-located COOP daily gauge at each station's switch year (1,148 CONUS stations, state-by-year effects), so part of the gauge trend may be associated with the change in recording system: allowing for that step, the 2002–2021 trend in annual mean hourly precipitation is about +7.5% per decade instead of +12.7%, and remains significant (p ≈ 0.03).",
+  "verdict": "Real issue (reference-data inhomogeneity)",
+  "about": "",
+  "fixed": "",
+  "target_doi": "",
+  "dois": [
+   "10.1175/jhm-d-25-0063.1"
+  ],
+  "topics": [
+   "precip",
+   "trend"
+  ]
+ },
+ {
   "id": "pyextremes-gaps",
   "title": "pyextremes: missing data biased return values low",
   "target": "pyextremes (Python extreme-value analysis library), v2.6.1",

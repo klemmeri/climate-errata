@@ -1,0 +1,13 @@
+<h2>Summary</h2>
+<p>An evaluation of eight gridded precipitation products (including Stage IV and NLDAS) against about 1,568 COOP hourly gauges over the contiguous United States, 2002–2021, uses a gauge record whose recording resolution changes during the period. This may affect the paper's hit/miss scores and part of its gauge trend.</p>
+<h2>What we found (our assessment)</h2>
+<p>NOAA upgraded the COOP recording gauges from punched-tape (legacy) to digital recording, mostly in 2009–2013. Legacy hours are recorded in steps of 0.1 inch, so a legacy gauge cannot report 0.01–0.09 inch in an hour; about 42% of station-hours in the period are legacy. The paper treats both kinds of record with a 0.01-inch rain/no-rain threshold, so where a product reports light rain during legacy years it can be scored as a false alarm. In our emulation (ASOS gauges and Stage IV, central US), re-recording the same gauge totals in 0.1-inch steps roughly doubles the false-alarm ratio (0.32 to 0.61) and lowers the critical success index from 0.56 to 0.38, with little effect on KGE.</p>
+<p>Totals also change at the switch: relative to the co-located COOP daily gauge, HPD hourly amounts rise by about 7.5% (95% interval 4.6–10.6%) in each station's switch year (1,148 CONUS stations, state-by-year effects). Part of the gauge trend may therefore be associated with the change in recording system: allowing for the step, the 2002–2021 increase in mean hourly precipitation is about +7.5% per decade instead of +12.7%, about 40% smaller, though it remains significant (p ≈ 0.03). The cause of the step has not been diagnosed, and the adjusted trend depends on the reference observations (the co-located daily gauges) and on the adjustment method.</p>
+<h2>What this means</h2>
+<p>The paper's classification and error-decomposition results mix two kinds of reference record, which may affect them. We have not rerun the paper's own evaluation, so the size of any effect on its tables is not known. Separating legacy and digital records, or applying a 0.1-inch product threshold during legacy years, would settle it.</p>
+<h2>Who is affected</h2>
+<p>Users of HPD v2 for hourly evaluations or trends spanning the switch years. A list of switch years by station is available on request. See also the <a href="/entries/noaa-hourly-precipitation-dataset.html">HPD v2 dataset entry</a>.</p>
+<h2>Response</h2>
+<p>"The authors regard these as potential limitations of the HPD records for hourly product evaluation that warrant further investigation." (D. Tian, December 2026)</p>
+<h2>Reproduce</h2>
+<p>HPD v2 per-station files (NOAA NCEI), GHCN-Daily, ASOS (Iowa Environmental Mesonet) and Stage IV; scripts on request.</p>

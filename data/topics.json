@@ -984,6 +984,10 @@
   "paper:Battaglioli, Taszarek, Groenemeijer, Púčik & Rädler 2026, Nature Geoscience": [
    "extreme",
    "trend"
+  ],
+  "row:94": [
+   "precip",
+   "trend"
   ]
  }
 }

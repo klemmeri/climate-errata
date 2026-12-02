@@ -272,6 +272,10 @@
 "title": "tcpyPI (hurricane potential intensity)"
 },
 {
+"path": "/entries/wang-tian-2025-j-hydrometeorology.html",
+"title": "Wang & Tian 2025, J. Hydrometeorology (hourly evaluation of eight gridded precipitation datasets over the CONUS)"
+},
+{
 "path": "/entries/wrf-python-updraft-helicity.html",
 "title": "wrf-python updraft helicity"
 },

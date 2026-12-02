@@ -304,6 +304,10 @@
 "title": "Policies and privacy"
 },
 {
+"path": "/predictions.html",
+"title": "Did it come true?"
+},
+{
 "path": "/recommendations.html",
 "title": "Method recommendations"
 },

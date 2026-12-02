@@ -2,6 +2,11 @@
  "_about": "Changes to the Climate Errata website itself (not errata). Newest first. Rendered to updates.html and site-updates.xml by tools/build.py.",
  "updates": [
   {
+   "date": "2026-12-01",
+   "title": "New page: Did it come true?",
+   "text": "A new page checks dated, quantitative climate predictions from published papers against what actually happened, with forecasts from mainstream researchers and from authors who question mainstream findings scored by the same rules. It is for interest only: a forecast that did not come true is not an error, and nothing on the page is part of the register. The first seven predictions cover Arctic sea ice, decadal temperature forecasts, Kilimanjaro's ice fields and forecasts of global cooling."
+  },
+  {
    "date": "2026-11-30",
    "title": "Monthly email update",
    "text": "You can now sign up for a short monthly email listing new register entries, fixes released by data producers and developers, and new method notes. Sign-up is opt-in, on the new Monthly email update page linked at the foot of every page; addresses are used only for the update and are deleted on request. The register and site-updates RSS feeds remain available."

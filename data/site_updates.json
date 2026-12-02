@@ -3,6 +3,11 @@
  "updates": [
   {
    "date": "2026-12-01",
+   "title": "New page: Does it still hold?",
+   "text": "A second page for interest re-runs well-known climate findings with today's data and dataset versions, from all sides of the debate. The first three are Emanuel (2005) on hurricane power dissipation, Webster et al. (2005) on category 4–5 hurricanes, and Friis-Christensen & Lassen (1991) on solar cycle length and temperature. Each entry gives its basis and a script that reproduces the numbers."
+  },
+  {
+   "date": "2026-12-01",
    "title": "New page: Did it come true?",
    "text": "A new page checks dated, quantitative climate predictions from published papers against what actually happened, with forecasts from mainstream researchers and from authors who question mainstream findings scored by the same rules. It is for interest only: a forecast that did not come true is not an error, and nothing on the page is part of the register. The first predictions cover Arctic sea ice, decadal temperature forecasts, Kilimanjaro's ice fields and forecasts of global cooling."
   },

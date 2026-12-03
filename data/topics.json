@@ -1004,6 +1004,10 @@
   "paper:Menemenlis, Vecchi, Yang, Fueglistaler & Raghuraman 2025, Nature Climate Change": [
    "ocean",
    "warming"
+  ],
+  "paper:Fu, Xi, Xie, Zhou, Lin, Zhao, Wang & Chan 2025, Nature Climate Change": [
+   "tc",
+   "trend"
   ]
  }
 }

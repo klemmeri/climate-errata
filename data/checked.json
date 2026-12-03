@@ -1198,6 +1198,15 @@
    "outcome": "nomaterial",
    "checked": "2026-12-03",
    "note": "Reproduced the four 1982–2022, 60°S–60°N SST trends (0.093–0.169 °C/decade) from the public datasets; the spread holds for 50°S–50°N, with or without area weighting and without sea-ice cells. The stated 95% intervals ignore month-to-month autocorrelation and are about five times too narrow, but the trend differences between datasets remain significant when tested directly. No error affecting the conclusions."
+  },
+  {
+   "cite": "Fu, Xi, Xie, Zhou, Lin, Zhao, Wang & Chan 2025, Nature Climate Change",
+   "topic": "Shifting hotspot of tropical cyclone clusters from the western North Pacific to the North Atlantic",
+   "doi": "10.1038/s41558-025-02397-9",
+   "side": "mainstream",
+   "outcome": "nomaterial",
+   "checked": "2026-12-03",
+   "note": "Using the authors' archived IBTrACS track tables, recomputed North Atlantic and western North Pacific cluster counts (two or more tropical storms at once) for 1979–2001 and 2002–2024: North Atlantic cluster events rise from 2.4 to 4.5 a year and western North Pacific events fall from 8.4 to 7.0. The North Atlantic increase remains (+74%) when storms lasting two days or less, whose detection improved over the period, are removed. No material error found."
   }
  ],
  "other_since": "early November 2026",

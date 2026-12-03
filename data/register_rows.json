@@ -374,16 +374,23 @@
   "target": "rwwa (World Weather Attribution R code)",
   "found": "Bootstrap refits silently switch optimizer and often fail for shift-scale fits; core statistics hold",
   "verdict": "Real error (limited)",
-  "outcome": "Open",
-  "reported": "GitHub #3",
+  "outcome": "Fixed – not yet released",
+  "reported": "GitHub #3; fixed in PR #4",
   "date": "2026-11-07",
-  "link": null,
+  "link": "https://github.com/WorldWeatherAttribution/rwwa/pull/4",
   "doi": null,
   "S": 1,
   "R": 1,
   "C": 0,
-  "basis": "Bootstrap refits fail for some fits (S); WWA code (R); core statistics hold (C)",
-  "sd": "2026-11-07"
+  "basis": "Bootstrap refits fail for some fits (S); WWA code (R); core statistics hold, fix merged without reruns (C)",
+  "sd": "2026-11-07",
+  "fix": {
+   "date": "2026-11-17",
+   "fixed_in": "PR #4 by Clair Barnes (merged about 17 Nov 2026, commit 788c53c)",
+   "fixed_in_url": "https://github.com/WorldWeatherAttribution/rwwa/pull/4",
+   "affected": "versions before commit 788c53c (first affected version not checked)",
+   "scope": "Fix merged into the main branch: fit_ns now stores the optimizer method and warns when a fit does not converge, and boot_ci counts failed refits. Results computed with earlier code are not corrected unless rerun."
+  }
  },
  {
   "row": 22,

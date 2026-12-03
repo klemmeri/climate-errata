@@ -11,17 +11,17 @@
 <main><div class="wrap">
 <p class="meta"><a href="/">← Register</a></p>
 <h1>rwwa (World Weather Attribution R code)</h1>
-<div class="meta"><span class="pill st-reported">Reported (open)</span><span class="pill type">code</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: Low</a></div>
+<div class="meta"><span class="pill st-fixed">Fixed – not yet released</span><span class="pill type">code</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: Low</a></div>
 <h2>What it is</h2>
 <p>rwwa is World Weather Attribution&#x27;s R code for extreme-event attribution: it fits extreme-value distributions that shift with global warming and estimates how much climate change altered an event&#x27;s likelihood.</p>
 <h2>Finding</h2>
 <p>Bootstrap refits silently switch optimizer and often fail for shift-scale fits; core statistics hold</p>
 <table class="facts">
 <tr><th>Verdict</th><td>Real error (limited)</td></tr>
-<tr><th>Significance</th><td><strong>Low</strong> (Size 1 · Reach 1 · Consequence 0 = 2 of 6)<div class="meta" style="margin-top:4px">Basis: Bootstrap refits fail for some fits (S); WWA code (R); core statistics hold (C)</div></td></tr>
-<tr><th>Outcome</th><td>Open</td></tr>
-
-<tr><th>Where reported</th><td>GitHub #3</td></tr>
+<tr><th>Significance</th><td><strong>Low</strong> (Size 1 · Reach 1 · Consequence 0 = 2 of 6)<div class="meta" style="margin-top:4px">Basis: Bootstrap refits fail for some fits (S); WWA code (R); core statistics hold, fix merged without reruns (C)</div></td></tr>
+<tr><th>Outcome</th><td>Fixed – not yet released</td></tr>
+<tr><th>Fixed on</th><td>2026-11-17</td></tr><tr><th>Fixed in</th><td><a href="https://github.com/WorldWeatherAttribution/rwwa/pull/4">PR #4 by Clair Barnes (merged about 17 Nov 2026, commit 788c53c)</a></td></tr><tr><th>Affected versions</th><td>versions before commit 788c53c (first affected version not checked)</td></tr><tr><th>Is the fix retroactive?</th><td>Fix merged into the main branch: fit_ns now stores the optimizer method and warns when a fit does not converge, and boot_ci counts failed refits. Results computed with earlier code are not corrected unless rerun.</td></tr>
+<tr><th>Where reported</th><td>GitHub #3; fixed in PR #4<br><a href="https://github.com/WorldWeatherAttribution/rwwa/pull/4">https://github.com/WorldWeatherAttribution/rwwa/pull/4</a></td></tr>
 <tr><th>Date</th><td>2026-11-07</td></tr>
 </table>
 <p class="meta">A fuller write-up, with the evidence and reproduction code, will be added to this page. Questions and corrections are welcome below.</p>

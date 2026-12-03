@@ -1180,6 +1180,15 @@
    "outcome": "nomaterial",
    "checked": "2026-12-03",
    "note": "The paper joins GLDAS-Noah v2.0 (to 2014) and v2.1 (2015–2020), so we compared the two versions' deep-layer soil moisture over their 2000–2014 overlap (monthly, 10–40, 40–100 and 100–200 cm). They diverge in 2012–2014: v2.1 is about 2 kg/m² drier at 40–100 cm in the global mean, about twice the year-to-year spread. The authors bias-correct v2.1 to v2.0 over the whole overlap, and GLDAS is one of three reanalyses behind the headline result (with ERA5-Land and CRA-Land, which have no such join). No material effect on the paper's conclusions found; drought statistics were not rerun."
+  },
+  {
+   "cite": "Cluett, Bograd, Jacox, Pozo Buil & Hazen 2025, Nature Climate Change",
+   "topic": "Pan-basin warming now overshadows the Pacific Decadal Oscillation (North Pacific SST EOFs in 30-year windows)",
+   "doi": "10.1038/s41558-025-02482-z",
+   "side": "mainstream",
+   "outcome": "nomaterial",
+   "checked": "2026-12-03",
+   "note": "Reran the authors' CDO EOF code on ERSSTv5. The EOFs are centred on the 1854–2024 climatology, as the paper states, so the reported \"percentage variance\" of the leading mode (rising to over 40% in 1994–2023) includes the recent warm offset; with each 30-year window's mean removed, the leading mode explains about 20–25% in every window and is the PDO pattern. This supports the paper's point that the warming baseline, not a change in PDO variability, now dominates; no material error."
   }
  ],
  "other_since": "early November 2026",

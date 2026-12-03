@@ -1171,6 +1171,15 @@
    "outcome": "nomaterial",
    "checked": "2026-12-01",
    "note": "Reproduced the published trend and p-value maps exactly from the authors' Zenodo archive (ordinary least-squares trend per grid cell, plain t-test). The test does not allow for year-to-year autocorrelation or for testing many cells at once, but with a false-discovery-rate correction 36% of the hail-prone area stays significant against 40% before, so the pattern holds. No step at 1979, when satellite data enter ERA5; the Southern Hemisphere declines come mostly after about 2000, as the authors note when they say trends depend on the period. ERA5 changes around 2000 and the loss analysis were not tested."
+  },
+  {
+   "cite": "Guan, Gu, Dai, Zhou, Yuan, Mishra et al. 2025, Nature Climate Change",
+   "topic": "Anthropogenic enhancement of subsurface soil moisture droughts (deep droughts, 1981–2020)",
+   "doi": "10.1038/s41558-025-02458-z",
+   "side": "mainstream",
+   "outcome": "nomaterial",
+   "checked": "2026-12-03",
+   "note": "The paper joins GLDAS-Noah v2.0 (to 2014) and v2.1 (2015–2020), so we compared the two versions' deep-layer soil moisture over their 2000–2014 overlap (monthly, 10–40, 40–100 and 100–200 cm). They diverge in 2012–2014: v2.1 is about 2 kg/m² drier at 40–100 cm in the global mean, about twice the year-to-year spread. The authors bias-correct v2.1 to v2.0 over the whole overlap, and GLDAS is one of three reanalyses behind the headline result (with ERA5-Land and CRA-Land, which have no such join). No material effect on the paper's conclusions found; drought statistics were not rerun."
   }
  ],
  "other_since": "early November 2026",

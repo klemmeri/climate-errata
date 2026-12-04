@@ -1216,6 +1216,15 @@
    "outcome": "nomaterial",
    "checked": "2026-12-03",
    "note": "Using the authors' archived IBTrACS track tables, recomputed North Atlantic and western North Pacific cluster counts (two or more tropical storms at once) for 1979–2001 and 2002–2024: North Atlantic cluster events rise from 2.4 to 4.5 a year and western North Pacific events fall from 8.4 to 7.0. The North Atlantic increase remains (+74%) when storms lasting two days or less, whose detection improved over the period, are removed. No material error found."
+  },
+  {
+   "cite": "Emerton, Nicolas, Lombardi & Di Napoli 2026, Nature Climate Change",
+   "topic": "Global heat stress (UTCI) intensification since the 1970s and population exposure",
+   "doi": "10.1038/s41558-026-02670-5",
+   "side": "mainstream",
+   "outcome": "reviewed",
+   "checked": "2026-12-04",
+   "note": "Method reviewed, not rerun. Trends use OLS with autocorrelation-robust (HAC) errors; maps use 2015–2024 minus 1970s differences. The 'one billion more people' with extreme heat stress (16% to 22% of a population that grew from 4.06 to 7.77 billion) includes population growth, as the paper states and decomposes; at fixed 2020 population the share change corresponds to about 0.47 billion."
   }
  ],
  "other_since": "early November 2026",

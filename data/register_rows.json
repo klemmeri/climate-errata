@@ -958,6 +958,23 @@
   "date": "2026-11-30"
  },
  {
+  "row": 90,
+  "area": "Paper",
+  "target": "Nikolov & Zeller 2024, Geomatics (albedo variations and Earth's energy imbalance in recent warming)",
+  "found": "The paper attributes all of the 2000–2023 warming to the observed decrease in albedo plus solar-irradiance changes, using a relation (Eq. 15b/16) in which temperature scales with absorbed sunlight to the 1/4 power. Observed albedo enters the relation as an input whose causes it does not identify: cloud changes driven by warming or by other forcings would be counted as solar forcing, so the fit cannot exclude greenhouse forcing or feedbacks. Separately, Section 4.3 states that integrating the top-of-atmosphere imbalance over time is 'physically meaningless' because the energy is 'adiabatically lost to the climate system'; adiabatic cooling moves energy within the Earth system and cannot remove energy that crossed the top of the atmosphere. In the same CERES record (2000–2023) absorbed shortwave rises 0.82 W m−2 per decade against 0.32 for outgoing longwave, and 0–2000 m ocean heat content rose by 22 × 10^22 J over 2005–2025 (about 0.69 W m−2).",
+  "verdict": "Method weakness and a physical error (the fit cannot separate forcing from feedback; the paper's treatment of the energy imbalance conflicts with energy conservation)",
+  "outcome": "Disputed",
+  "reported": "Email to the first author, 25 Nov 2026. He replied on 26, 27 and 28 Nov 2026 disagreeing (see the write-up) and gave permission to publish his statements",
+  "date": "2026-12-04",
+  "link": "https://doi.org/10.3390/geomatics4030017",
+  "doi": null,
+  "S": 2,
+  "R": 1,
+  "C": 1,
+  "basis": "The 100% attribution rests on a fit that cannot exclude greenhouse forcing or feedbacks, and the dismissal of accumulated heat conflicts with energy conservation (S2); paper in an MDPI journal, widely shared in sceptic circles (R1); reproduction of the paper's trends plus checks against the same CERES data and independent ocean heat content (C1)",
+  "sd": "2026-11-25"
+ },
+ {
   "row": 91,
   "area": "Code",
   "target": "ISIMIP3BASD v3.0.2 bias adjustment (plotting position)",

@@ -550,6 +550,15 @@
    "note": "Already addressed in print: Schwartz, Keeling, Meijer & Turnbull (2022), Health Physics 122:717–719, doi 10.1097/HP.0000000000001577, and further letters in the same issue. Not rerun."
   },
   {
+   "cite": "Nikolov & Zeller 2024, Geomatics",
+   "topic": "Albedo decrease and solar irradiance as the sole cause of warming since 2000",
+   "doi": "10.3390/geomatics4030017",
+   "side": "questioning",
+   "outcome": "flagged",
+   "checked": "2026-11-25",
+   "entry": "/entries/nikolov-zeller-2024-geomatics.html"
+  },
+  {
    "cite": "Koutsoyiannis et al. 2023, Sci",
    "topic": "Temperature–CO2 causality (“Hens and Eggs”)",
    "side": "questioning",
@@ -578,7 +587,7 @@
   {
    "side": "questioning",
    "outcome": "withauthors",
-   "count": 5
+   "count": 4
   },
   {
    "cite": "Sloughter, Nicholls, Tang, Kleinen, Zhang & Rogelj 2026, GMD",

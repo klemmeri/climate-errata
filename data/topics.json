@@ -1008,6 +1008,14 @@
   "paper:Fu, Xi, Xie, Zhou, Lin, Zhao, Wang & Chan 2025, Nature Climate Change": [
    "tc",
    "trend"
+  ],
+  "row:90": [
+   "warming",
+   "trend"
+  ],
+  "paper:Nikolov & Zeller 2024, Geomatics": [
+   "warming",
+   "trend"
   ]
  }
 }

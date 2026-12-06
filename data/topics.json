@@ -1020,6 +1020,37 @@
   "paper:Emerton, Nicolas, Lombardi & Di Napoli 2026, Nature Climate Change": [
    "extreme",
    "impacts"
+  ],
+  "paper:Müller et al. 2025, Nature Climate Change": [
+   "ocean",
+   "temp"
+  ],
+  "paper:Antonini et al. 2024, Communications Earth & Environment": [
+   "wind",
+   "tools/energy"
+  ],
+  "paper:Joseph, Terray, Sooraj & Masson 2026, Nature Communications": [
+   "precip",
+   "trend"
+  ],
+  "paper:Terzić & Vilibić 2026, Geophysical Research Letters": [
+   "ocean",
+   "trend"
+  ],
+  "paper:Carniel, Wille, Brunner, Francis & Fischer 2026, Science Advances": [
+   "extreme",
+   "tools/heat"
+  ],
+  "paper:Parsons, Shindell, Tigchelaar, Zhang & Spector 2021, Nature Communications": [
+   "impacts",
+   "tools/heat"
+  ],
+  "paper:Saeed, Schleussner & Ashfaq 2021, Geophysical Research Letters": [
+   "extreme",
+   "tools/heat"
+  ],
+  "dataset:Jones et al., National contributions to climate change (Scientific Data 2023), dataset v2025.1": [
+   "warming"
   ]
  }
 }

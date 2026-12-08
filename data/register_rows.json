@@ -94,7 +94,7 @@
   "target": "xclim SPI (Ouranos)",
   "found": "Default 3-parameter gamma fit collapses its location onto the sample minimum (SPI −8.21)",
   "verdict": "Real error",
-  "outcome": "Confirmed",
+  "outcome": "Fixed – released",
   "reported": "GitHub #2456",
   "date": "2026-11-04",
   "link": "https://github.com/Ouranosinc/xclim/issues/2456",
@@ -102,8 +102,15 @@
   "S": 2,
   "R": 1,
   "C": 1,
-  "basis": "SPI -8.21 outside physical range (S); xclim standard in climate services (R); no rerun (C)",
-  "sd": "2026-11-04"
+  "basis": "SPI -8.21 outside physical range (S); xclim standard in climate services (R); fixed, papers not rerun (C)",
+  "sd": "2026-11-04",
+  "fix": {
+   "date": "2026-11-23",
+   "fixed_in": "v1.0.1 (PR #2476, merged 19 Nov 2026): SPI now defaults to the two-parameter gamma (loc fixed at 0)",
+   "fixed_in_url": "https://github.com/Ouranosinc/xclim/releases/tag/v1.0.1",
+   "affected": "versions before v1.0.1 using the default 3-parameter gamma fit for SPI",
+   "scope": "Forward only. SPI values computed with earlier versions and the default fit are not corrected; rerun with v1.0.1 or later. Issue #2456 closed by the maintainers on 8 Dec 2026."
+  }
  },
  {
   "row": 7,

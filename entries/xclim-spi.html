@@ -11,16 +11,16 @@
 <main><div class="wrap">
 <p class="meta"><a href="/">← Register</a></p>
 <h1>xclim SPI (Ouranos)</h1>
-<div class="meta"><span class="pill st-acknowledged">Confirmed</span><span class="pill type">code</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: Medium</a></div>
+<div class="meta"><span class="pill st-fixed">Fixed – released</span><span class="pill type">code</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: Medium</a></div>
 <h2>What it is</h2>
 <p>xclim is a Python library from Ouranos (Montreal) for computing climate indices from model and observational data. Its SPI function converts rainfall totals into a standardized drought index.</p>
 <h2>Finding</h2>
 <p>Default 3-parameter gamma fit collapses its location onto the sample minimum (SPI −8.21)</p>
 <table class="facts">
 <tr><th>Verdict</th><td>Real error</td></tr>
-<tr><th>Significance</th><td><strong>Medium</strong> (Size 2 · Reach 1 · Consequence 1 = 4 of 6)<div class="meta" style="margin-top:4px">Basis: SPI -8.21 outside physical range (S); xclim standard in climate services (R); no rerun (C)</div></td></tr>
-<tr><th>Outcome</th><td>Confirmed</td></tr>
-
+<tr><th>Significance</th><td><strong>Medium</strong> (Size 2 · Reach 1 · Consequence 1 = 4 of 6)<div class="meta" style="margin-top:4px">Basis: SPI -8.21 outside physical range (S); xclim standard in climate services (R); fixed, papers not rerun (C)</div></td></tr>
+<tr><th>Outcome</th><td>Fixed – released</td></tr>
+<tr><th>Fixed on</th><td>2026-11-23</td></tr><tr><th>Fixed in</th><td><a href="https://github.com/Ouranosinc/xclim/releases/tag/v1.0.1">v1.0.1 (PR #2476, merged 19 Nov 2026): SPI now defaults to the two-parameter gamma (loc fixed at 0)</a></td></tr><tr><th>Affected versions</th><td>versions before v1.0.1 using the default 3-parameter gamma fit for SPI</td></tr><tr><th>Is the fix retroactive?</th><td>Forward only. SPI values computed with earlier versions and the default fit are not corrected; rerun with v1.0.1 or later. Issue #2456 closed by the maintainers on 8 Dec 2026.</td></tr>
 <tr><th>Where reported</th><td>GitHub #2456<br><a href="https://github.com/Ouranosinc/xclim/issues/2456">https://github.com/Ouranosinc/xclim/issues/2456</a></td></tr>
 <tr><th>Date</th><td>2026-11-04</td></tr>
 </table>

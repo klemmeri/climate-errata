@@ -1051,6 +1051,18 @@
   ],
   "dataset:Jones et al., National contributions to climate change (Scientific Data 2023), dataset v2025.1": [
    "warming"
+  ],
+  "row:96": [
+   "precip",
+   "land"
+  ],
+  "code:icclim 7.3.3 and 7.5.1 (climate indices, CERFACS)": [
+   "tools/indices"
+  ],
+  "paper:Kalashnikov, Abatzoglou & Swain 2026, Weather and Climate Extremes": [
+   "precip",
+   "extreme",
+   "trend"
   ]
  }
 }

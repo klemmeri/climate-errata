@@ -1,0 +1,34 @@
+<h2>Summary</h2>
+<p>From January 2020, GPCC's monthly analysis shows rainfall over Zambia, southern DR Congo and eastern Angola at about half its normal level. The drop starts in the month a new set of stations enters the analysis, and it is much smaller in months when those stations are missing. The 2020/21 season in fact brought a record maize harvest. GPCC has confirmed the decline and the jump in station numbers and is checking the stations.</p>
+
+<h2>What we found</h2>
+<ul>
+<li>In a 12-cell box over Zambia (11–16°S, 23–31°E; about 0.9 million km²) GPCC's gauge count jumps from 1–2 to 20–37 per 2.5° cell in January 2020.</li>
+<li>GPCC/ERA5 annual ratio: 0.85–0.98 every year 2008–2018 → 0.52 (2020), 0.37 (2021), 0.44, 0.46, 0.50 (2024). GPCC annual totals are 400–660 mm against ERA5's 1,070–1,300 mm; the local climatology is about 1,100–1,300 mm.</li>
+<li>Rainfall follows the stations, not the weather (wet season, November–March; gauges are box totals):</li>
+</ul>
+<table class="data">
+<tr><th>Months</th><th>Gauges in box</th><th>GPCC (mm/month)</th><th>ERA5 (mm/month)</th><th>Ratio</th></tr>
+<tr><td>Before 2020</td><td>15</td><td>187</td><td>206</td><td>0.90</td></tr>
+<tr><td>2020 on, new stations present</td><td>24</td><td>93</td><td>205</td><td><b>0.46</b></td></tr>
+<tr><td>2020 on, new stations missing</td><td>5</td><td>158</td><td>210</td><td>0.75</td></tr>
+</table>
+<ul>
+<li>The same drop appears against CPC Unified (a separate gauge analysis) and NCEP R1 (a reanalysis). All three references track GPCC closely before 2020, so a shared bias in them cannot produce a step in January 2020.</li>
+<li>A global scan finds one contiguous cluster of 32 cells (2.5°, about 2.4 million km²) in south-central Africa where GPCC falls by more than 30% against both CPC Unified and NCEP R1 in 2021–24.</li>
+<li>Zambia's 2020/21 season produced a record maize harvest (<a href="https://www.bloomberg.com/news/articles/2021-05-05/record-zambian-corn-harvest-may-not-be-good-news-for-bondholders">Bloomberg, 5 May 2021</a>; <a href="https://www.fas.usda.gov/data/zambia-high-corn-production-leads-excess-supplies-zambia">USDA Foreign Agricultural Service</a>), which is hard to reconcile with rainfall at half of normal.</li>
+<li>The drop is already in GPCC's former Monitoring Product from January 2020, so the stations entered through the near-real-time stream and were kept in the v2025 reprocessing.</li>
+<li>A possible cause (not verified): the new stations' monthly totals may be incomplete, for example summed from reports carrying only one of two daily precipitation groups. A ratio near 0.5 would fit.</li>
+</ul>
+
+<h2>Who is affected</h2>
+<p>Any drought, SPI, hydrology or rainfall-trend analysis for south-central Africa after 2019 that uses GPCC.</p>
+
+<h2>Response</h2>
+<p>Reported to GPCC (Deutscher Wetterdienst) on 20 November 2026. GPCC replied on 1 December 2026 that it sees the decline and the jump in station numbers and will check the station data and metadata for the region. Improved data will be used in the next version of GPCC Monthly, and corrected station metadata in the near-real-time updates; the v2025 release itself will not change, because its DOI requires unchanged data.</p>
+
+<h2>What users can do</h2>
+<p>For this region after 2019, compare GPCC with ERA5, CHIRPS or CPC Unified, and check GPCC's gauge-count field: months with many more gauges in the box than before 2020 are the suspect ones. Use the next GPCC version when it appears.</p>
+
+<h2>Reproduce</h2>
+<p>GPCC Precipitation Analysis Monthly v2025 at 2.5° (DWD open data, variables precip and gauge), ERA5 monthly total precipitation, CPC Unified and NCEP R1 monthly. Scripts on request.</p>

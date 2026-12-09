@@ -1288,6 +1288,15 @@
    "outcome": "reviewed",
    "checked": "2026-12-06",
    "note": "The paper computes daily wet-bulb temperature with the Stull (2011) formula from daily maximum temperature and daily-mean relative humidity, which its Supporting Information notes is a data-driven simplification. We measured its size. At 15 hot-humid stations (NOAA hourly data, 2023–2024) the daily shortcut exceeded the true daily maximum wet-bulb temperature by 2.4 °C on average on humid-heat days; in ERA5 hourly data over South Asia (May–August 2011–2015, land below about 500 m) the difference on humid-heat days was 2.9 °C, about 0.3 °C of it from the formula and the rest from pairing maximum temperature with mean humidity. Our tests suggest exceedances of fixed thresholds such as 32 °C and 35 °C are substantially overstated by this method; comparisons between warming levels are less affected. The authors were not contacted."
+  },
+  {
+   "cite": "Kalashnikov, Abatzoglou & Swain 2026, Weather and Climate Extremes",
+   "topic": "Trends in hourly precipitation extremes in the western United States",
+   "doi": "10.1016/j.wace.2026.100915",
+   "side": "mainstream",
+   "outcome": "nomaterial",
+   "checked": "2026-11-17",
+   "note": "The paper uses NOAA's hourly precipitation data (HPD), which has a step at each gauge's switch to digital recording (register row 43). Coarsening each hour to whole tenths of an inch, as the paper does, removes that step at these stations (annual maximum 1-hour totals change by −2.0%, not significant, against +9.9% with cumulative rounding). Its 2000 start year sits near a dry minimum: with a fixed 2000 start the median increase is significant against a year-shuffle null (p = 0.013), but allowing any start year from 1990 to 2006 gives p = 0.067. The paper already treats the trend with caution."
   }
  ],
  "other_since": "early November 2026",
@@ -1642,6 +1651,13 @@
    "outcome": "nomaterial",
    "checked": "2026-12-01",
    "note": "GEV estimates agree across packages to 3–4 decimals; peaks-over-threshold fits handle missing data correctly; nonstationary GEV confidence intervals for a change in the 100-year level cover 0.88–0.96. One documented weakness: extRemes' default profile-likelihood interval for return levels (ci(..., method=\"proflik\") without xrange) gave a usable interval in only 2 of 180 simulated cases, usually failing visibly; setting xrange and nint fixes it (coverage 0.92–0.95). lmomco reports the GEV shape with the opposite sign (documented)."
+  },
+  {
+   "cite": "icclim 7.3.3 and 7.5.1 (climate indices, CERFACS)",
+   "topic": "ETCCDI indices WSDI, TX90p, R95pTOT and Rx5day: definitions, bootstrap and packaging",
+   "outcome": "nomaterial",
+   "checked": "2026-12-09",
+   "note": "With xclim 0.62, icclim 7.3.3 applies the Zhang et al. (2005) bootstrap for WSDI and TX90p (no base-period jump in 16 station series), and R95pTOT and monthly Rx5day match the ETCCDI definitions. One packaging problem in November 2026: icclim 7.3.3 required xclim with no upper version bound, and a fresh install pulled xclim 1.0, which removed a module icclim used, so WSDI and CSDI stopped with an import error (no wrong numbers). icclim 7.5.1 with xclim 1.0.1 runs WSDI without error (checked 9 Dec 2026)."
   }
  ]
 }

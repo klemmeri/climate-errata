@@ -75,7 +75,9 @@
    "10.5676/dwd_gpcc/monthly_v2025_025",
    "10.5676/dwd_gpcc/monthly_v2025_050"
   ],
-  "entries": [],
+  "entries": [
+   "gpcc-precipitation-analysis-monthly-v2025-zambia"
+  ],
   "threads": 0,
   "url": "/datasets/gpcc.html"
  },

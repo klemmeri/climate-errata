@@ -1243,6 +1243,72 @@
   ]
  },
  {
+  "id": "quilcaille-et-al-2025-nature",
+  "title": "Quilcaille et al. 2025, Nature (carbon majors and heatwaves: per-emitter \"10,000 times more likely\" counts)",
+  "target": "Quilcaille et al. 2025, Nature (carbon majors and heatwaves: per-emitter \"10,000 times more likely\" counts)",
+  "type": "paper",
+  "status": "acknowledged",
+  "status_label": "Acknowledged",
+  "significance": "Medium",
+  "reported": "2026-11-24",
+  "updated": "2026-11-22",
+  "summary": "The paper's per-emitter measure (its equation 8) is an allocated increase in event probability divided by the event's preindustrial probability, not the ratio of probabilities with and without the emitter. When the preindustrial probability is zero or very small, small increases can exceed 10,000, so the \">10,000\" category on its own says little about the size of one emitter's contribution: for the 16 events counted for the smallest major, the lower end of the 95% interval stays above 10,000 for 2 and lies between 1.0 and 1.04 for 13. Separately, in the code (calc_probas) the zero-probability floor is applied after the probabilities are saved, so unfloored probabilities are stored. The author's preliminary check (ERA5 only) with the floor applied as intended: 8 of those 16 events remain above 10,000 (median 4,167), and 39 of 50 for Petrobras.",
+  "verdict": "Interpretation point (clarified by the author) and a code error (confirmed by the author)",
+  "about": "",
+  "fixed": "",
+  "target_doi": "",
+  "dois": [
+   "10.1038/s41586-025-09450-9"
+  ],
+  "topics": [
+   "extreme",
+   "warming"
+  ]
+ },
+ {
+  "id": "stefani-2026-atmosphere",
+  "title": "Stefani 2026, Atmosphere (solar and anthropogenic climate drivers: aa weight and CO2 sensitivity)",
+  "target": "Stefani 2026, Atmosphere (solar and anthropogenic climate drivers: aa weight and CO2 sensitivity)",
+  "type": "paper",
+  "status": "disputed",
+  "status_label": "Disputed",
+  "significance": "Medium",
+  "reported": "2026-11-27",
+  "updated": "2026-11-22",
+  "summary": "The paper fixes the weight of the geomagnetic aa index at about 0.04 K/nT, using regressions that end around 1990–2000, removes that term from HadSST4 and regresses the remainder on log2(CO2/280), which gives 1.1–1.4 K per doubling, at the low end of the IPCC TCR range. On synthetic sea surface temperatures from a two-layer climate model driven by the IPCC AR6 forcings, in which aa has no effect at all, the same recipe still finds an aa weight of 0.03–0.04 K/nT, because aa rose in the early 20th century at the same time as the early warming and the aerosol-era plateau; in those runs the paper's 1.26 K came from a model with a TCR of about 2.0–2.1 K. In our assessment the regression cannot separate a solar effect from the timing of other forcings, and the low CO2 sensitivity follows from the fixed aa weight.",
+  "verdict": "Method weakness (regression cannot separate a solar effect from the timing of other forcings)",
+  "about": "",
+  "fixed": "",
+  "target_doi": "",
+  "dois": [
+   "10.3390/atmos17030252"
+  ],
+  "topics": [
+   "warming",
+   "trend"
+  ]
+ },
+ {
+  "id": "regionmask-mask-3d-frac-approx",
+  "title": "regionmask mask_3D_frac_approx (fractional region masks)",
+  "target": "regionmask mask_3D_frac_approx (fractional region masks)",
+  "type": "code",
+  "status": "fixed",
+  "status_label": "Fixed – not yet released",
+  "significance": "Medium",
+  "reported": "2026-12-09",
+  "updated": "2026-11-22",
+  "summary": "When the 1-D longitude is not monotonic (for example after converting 0–360 to −180–180 without sortby, or after roll), mask_3D_frac_approx returns wrong fractions without any warning: the sub-sampling assumes a monotonic coordinate, so every longitude cell is sampled at nearly the same meridian. On a 1° grid with the AR6 land regions, 45 of 46 regions get zero area with drop=False; with the default drop=True six regions come back, smeared over whole latitude bands. The boolean masks handle the same grids correctly. Present since the function was added in v0.12.0 (2024).",
+  "verdict": "Real error",
+  "about": "",
+  "fixed": "2026-12-10",
+  "target_doi": "",
+  "dois": [],
+  "topics": [
+   "tools"
+  ]
+ },
+ {
   "id": "pyextremes-gaps",
   "title": "pyextremes: missing data biased return values low",
   "target": "pyextremes (Python extreme-value analysis library), v2.6.1",

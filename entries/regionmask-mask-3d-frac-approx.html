@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><link rel="canonical" href="https://climateerrata.org/entries/regionmask-mask-3d-frac-approx.html">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>regionmask mask_3D_frac_approx (fractional region masks) — Climate Errata</title>
+<meta name="description" content="When the 1-D longitude is not monotonic (for example after converting 0–360 to −180–180 without sortby, or after roll), mask_3D_frac_approx returns wr">
+<link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
+<body>
+<header class="site"><div class="banner"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><path d="M7 27 L13 22 L18 25 L24 15 L29 18 L34 10" fill="none" stroke="#7cc4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 31 L34 31" stroke="currentColor" stroke-opacity=".35" stroke-width="1.6"/><circle cx="24" cy="15" r="5.2" fill="none" stroke="#f4c26b" stroke-width="2.4"/><path d="M27.8 18.8 L31.5 22.5" stroke="#f4c26b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="bt"><span class="bn">Climate Errata</span><span class="tag">Independent, reproducible checks of weather, climate and environmental papers, datasets and code</span><span class="sub">Every finding is tested, sent to the authors or producers first, and recorded openly with code to check it<span class="by"> · Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, University of Oklahoma</span></span></span></a></div></div>
+<nav class="site"><div class="wrap"><a href="/">Register</a><a href="/topics/">Topics</a><a href="/checked.html">What we checked</a><a href="/recommendations.html">Method recommendations</a><a href="/predictions.html">Did it come true?</a><a href="/classics.html">Does it still hold?</a><a href="/records.html">How the record changed</a><a href="/datasets/">Datasets</a><a href="/search.html">Search</a><a href="/doi.html">Discuss a DOI</a><a href="/report.html">Write to us</a><a href="/about.html">How it works</a><a href="/policies.html">Policies</a><a href="/updates.html">Updates</a><a href="https://github.com/klemmeri/climate-errata/discussions">Discussions</a><a href="/subscribe.html">Subscribe</a></div></nav></header>
+
+<main><div class="wrap">
+<p class="meta"><a href="/">← Register</a></p>
+<h1>regionmask mask_3D_frac_approx (fractional region masks)</h1>
+<div class="meta"><span class="pill st-fixed">Fixed – not yet released</span><span class="pill type">code</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: Medium</a></div>
+
+<h2>Finding</h2>
+<p>When the 1-D longitude is not monotonic (for example after converting 0–360 to −180–180 without sortby, or after roll), mask_3D_frac_approx returns wrong fractions without any warning: the sub-sampling assumes a monotonic coordinate, so every longitude cell is sampled at nearly the same meridian. On a 1° grid with the AR6 land regions, 45 of 46 regions get zero area with drop=False; with the default drop=True six regions come back, smeared over whole latitude bands. The boolean masks handle the same grids correctly. Present since the function was added in v0.12.0 (2024).</p>
+<table class="facts">
+<tr><th>Verdict</th><td>Real error</td></tr>
+<tr><th>Significance</th><td><strong>Medium</strong> (Size 2 · Reach 1 · Consequence 1 = 4 of 6)<div class="meta" style="margin-top:4px">Basis: Region fractions wrong by up to 100% with no warning (S2); regionmask is widely used for regional averages, but the bug needs an unsorted or rolled longitude and the fractional function (R1); no published result has been rerun (C1)</div></td></tr>
+<tr><th>Outcome</th><td>Fixed – not yet released</td></tr>
+<tr><th>Fixed on</th><td>2026-12-10</td></tr><tr><th>Fixed in</th><td><a href="https://github.com/regionmask/regionmask/pull/686">PR #686 (merged 10 Dec 2026); not yet in a release (latest release 0.13.0)</a></td></tr><tr><th>Affected versions</th><td>v0.12.0 and later, up to and including 0.13.0</td></tr><tr><th>Is the fix retroactive?</th><td>Forward only. Fractional masks computed on unsorted or rolled longitude with earlier versions are not corrected; sort the longitude (ds.sortby(&quot;lon&quot;)) or use the next release.</td></tr>
+<tr><th>Where reported</th><td>GitHub #684, 9 Dec 2026. The maintainer confirmed it on 10 Dec 2026 and fixed it in PR #686<br><a href="https://github.com/regionmask/regionmask/issues/684">https://github.com/regionmask/regionmask/issues/684</a></td></tr>
+<tr><th>Date</th><td>2026-12-10</td></tr>
+</table>
+<h2>What goes wrong</h2>
+<p><code>mask_3D_frac_approx</code> accepts a longitude that is equally spaced but has one wrap point, for example 0.5 … 179.5, −179.5 … −0.5. Such grids arise from the common conversion <code>ds.assign_coords(lon=((ds.lon + 180) % 360) - 180)</code> without the follow-up <code>.sortby("lon")</code>, or from <code>ds.roll(..., roll_coords=True)</code>. The sub-sampling helper assumes a monotonic coordinate and spreads about 3,600 sub-samples between 0.05 and −0.05, so every longitude cell is sampled at nearly the same meridian.</p>
+<h2>Size</h2>
+<ul>
+<li>1° global grid, AR6 land regions: with <code>drop=False</code>, 45 of 46 regions get an area error of −100% (all fractions zero).</li>
+<li>With the default <code>drop=True</code>, only the six regions that cross 0°E come back, each smeared over whole latitude bands; the summed fraction is 34,054 grid cells against about 15,000 expected. No warning is raised.</li>
+<li>Example: the cos-weighted mean of a field equal to longitude over West and Central Europe comes out as 0.05 instead of 20.2.</li>
+<li>The boolean <code>mask</code> and <code>mask_3D</code> give correct results on the same grids, so users get no hint. Monotonic grids, ascending or descending, are handled correctly.</li>
+</ul>
+<h2>Fix and workaround</h2>
+<p>The maintainer confirmed the issue on 10 December 2026 and fixed it in PR #686. Until a release includes the fix, sort the longitude first (<code>ds.sortby("lon")</code>).</p>
+<h2>Reproduce</h2>
+<pre><code>import numpy as np, xarray as xr, regionmask
+ar6 = regionmask.defined_regions.ar6
+ds = xr.Dataset(coords={"lon": np.arange(0.5, 360, 1.), "lat": np.arange(-89.5, 90, 1.)})
+dsu = ds.assign_coords(lon=((ds.lon + 180) % 360) - 180)   # no sortby
+ar6.land.mask_3D(dsu)               # correct
+ar6.land.mask_3D_frac_approx(dsu)   # wrong, no warning</code></pre>
+<p>Tested with regionmask 0.13.0 and the main branch at 95757c0 (30 Nov 2026).</p>
+
+<section id="affected" data-entry="regionmask-mask-3d-frac-approx"></section><script src="/assets/affected.js" defer></script>
+<section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=regionmask%20mask_3D_frac_approx%20%28fractional%20region%20masks%29">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>
+<section class="comments"><h2>Discussion</h2><p class="meta" style="display:block">Questions and discussion are welcome: ask other readers, the authors or the maintainer. Authors and developers are especially welcome to reply. Comments use GitHub Discussions (sign in with GitHub). No GitHub account? <a href="/report.html">Write to us</a>.</p>
+<div class="policy"><b>Found a new error?</b> Please tell the authors or data producers first, or <a href="/report.html">report it to us privately</a>. New error claims posted here may be hidden until the responsible party has been contacted. <a href="/about.html#posting">Posting policy</a></div>
+
+<script src="https://giscus.app/client.js" data-repo="klemmeri/climate-errata" data-repo-id="R_kgDOV30cyQ" data-category="Announcements" data-category-id="DIC_kwDOV30cyc4DLu90" data-mapping="pathname" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="preferred_color_scheme" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script></section>
+</div></main>
+<footer class="site"><div class="wrap">Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, School of Meteorology, University of Oklahoma. Content CC BY 4.0; code MIT. Corrections to our own entries are made openly and dated. · <a href="/policies.html">Policies and privacy</a> · <a href="/updates.html">Site updates</a> · <a href="/stats.html">Site statistics</a> · <a href="/report.html">Write to us</a> · <a href="/subscribe.html">Monthly email update</a></div></footer>
+</body></html>

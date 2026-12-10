@@ -1065,5 +1065,63 @@
   "C": 1,
   "basis": "Rainfall about halved over roughly a million km² for five years (S2); GPCC is a core global gauge record but the problem is regional (R1, as for the E-OBS entries); looks like a real drought to users, but no published result has been rerun (C1)",
   "sd": "2026-11-20"
+ },
+ {
+  "row": 97,
+  "area": "Paper",
+  "target": "Quilcaille et al. 2025, Nature (carbon majors and heatwaves: per-emitter \"10,000 times more likely\" counts)",
+  "link": "https://doi.org/10.1038/s41586-025-09450-9",
+  "doi": null,
+  "found": "The paper's per-emitter measure (its equation 8) is an allocated increase in event probability divided by the event's preindustrial probability, not the ratio of probabilities with and without the emitter. When the preindustrial probability is zero or very small, small increases can exceed 10,000, so the \">10,000\" category on its own says little about the size of one emitter's contribution: for the 16 events counted for the smallest major, the lower end of the 95% interval stays above 10,000 for 2 and lies between 1.0 and 1.04 for 13. Separately, in the code (calc_probas) the zero-probability floor is applied after the probabilities are saved, so unfloored probabilities are stored. The author's preliminary check (ERA5 only) with the floor applied as intended: 8 of those 16 events remain above 10,000 (median 4,167), and 39 of 50 for Petrobras.",
+  "verdict": "Interpretation point (clarified by the author) and a code error (confirmed by the author)",
+  "outcome": "Acknowledged",
+  "reported": "Emails to the first author from 24 Nov 2026. He clarified the interpretation point, confirmed the code error on 2 Dec 2026, sent a preliminary check of its effect on 3 Dec 2026, and agreed this entry text on 9 Dec 2026",
+  "date": "2026-12-10",
+  "S": 1,
+  "R": 2,
+  "C": 1,
+  "basis": "Published numbers are not shown to be wrong; the per-emitter counts mean less than they appear, and about half of the smallest major's events fall below 10,000 once the floor is applied (S1); Nature paper with wide press coverage (R2); the author considers the conclusions unchanged and the full rerun has not been published (C1)",
+  "sd": "2026-11-24"
+ },
+ {
+  "row": 98,
+  "area": "Paper",
+  "target": "Stefani 2026, Atmosphere (solar and anthropogenic climate drivers: aa weight and CO2 sensitivity)",
+  "link": "https://doi.org/10.3390/atmos17030252",
+  "doi": null,
+  "found": "The paper fixes the weight of the geomagnetic aa index at about 0.04 K/nT, using regressions that end around 1990–2000, removes that term from HadSST4 and regresses the remainder on log2(CO2/280), which gives 1.1–1.4 K per doubling, at the low end of the IPCC TCR range. On synthetic sea surface temperatures from a two-layer climate model driven by the IPCC AR6 forcings, in which aa has no effect at all, the same recipe still finds an aa weight of 0.03–0.04 K/nT, because aa rose in the early 20th century at the same time as the early warming and the aerosol-era plateau; in those runs the paper's 1.26 K came from a model with a TCR of about 2.0–2.1 K. In our assessment the regression cannot separate a solar effect from the timing of other forcings, and the low CO2 sensitivity follows from the fixed aa weight.",
+  "verdict": "Method weakness (regression cannot separate a solar effect from the timing of other forcings)",
+  "outcome": "Disputed",
+  "reported": "Email to the author, 27 Nov 2026. He replied on 8 Dec 2026, agreed on 9 Dec 2026 to the summary sentence in the write-up, and sent his view, shown in full on this page",
+  "date": "2026-12-10",
+  "S": 2,
+  "R": 1,
+  "C": 1,
+  "basis": "The low CO2 sensitivity is reproduced by the recipe in model worlds with a TCR of about 2 K and no solar-aa effect (S2); MDPI journal paper, widely circulated in sceptic blogs (R1); tested on synthetic worlds with one model structure, not a rerun with independent forcing estimates (C1)",
+  "sd": "2026-11-27"
+ },
+ {
+  "row": 99,
+  "area": "Code",
+  "target": "regionmask mask_3D_frac_approx (fractional region masks)",
+  "link": "https://github.com/regionmask/regionmask/issues/684",
+  "doi": null,
+  "found": "When the 1-D longitude is not monotonic (for example after converting 0–360 to −180–180 without sortby, or after roll), mask_3D_frac_approx returns wrong fractions without any warning: the sub-sampling assumes a monotonic coordinate, so every longitude cell is sampled at nearly the same meridian. On a 1° grid with the AR6 land regions, 45 of 46 regions get zero area with drop=False; with the default drop=True six regions come back, smeared over whole latitude bands. The boolean masks handle the same grids correctly. Present since the function was added in v0.12.0 (2024).",
+  "verdict": "Real error",
+  "outcome": "Fixed – not yet released",
+  "reported": "GitHub #684, 9 Dec 2026. The maintainer confirmed it on 10 Dec 2026 and fixed it in PR #686",
+  "date": "2026-12-10",
+  "S": 2,
+  "R": 1,
+  "C": 1,
+  "basis": "Region fractions wrong by up to 100% with no warning (S2); regionmask is widely used for regional averages, but the bug needs an unsorted or rolled longitude and the fractional function (R1); no published result has been rerun (C1)",
+  "sd": "2026-12-09",
+  "fix": {
+   "date": "2026-12-10",
+   "fixed_in": "PR #686 (merged 10 Dec 2026); not yet in a release (latest release 0.13.0)",
+   "fixed_in_url": "https://github.com/regionmask/regionmask/pull/686",
+   "affected": "v0.12.0 and later, up to and including 0.13.0",
+   "scope": "Forward only. Fractional masks computed on unsorted or rolled longitude with earlier versions are not corrected; sort the longitude (ds.sortby(\"lon\")) or use the next release."
+  }
  }
 ]

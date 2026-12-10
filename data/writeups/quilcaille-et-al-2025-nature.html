@@ -1,0 +1,15 @@
+<h2>Assessment</h2>
+<p>The per-emitter measure (equation 8) is an allocated increase in event probability divided by the event's preindustrial probability. It is not the ratio of probabilities with and without the emitter. When the preindustrial probability is zero or very small, small increases can exceed 10,000, so the "&gt;10,000" category on its own says little about the size of one emitter's contribution. In Supplementary Table 1, for the 16 events counted for the smallest major (Elgaugol), the lower end of the 95% interval stays above 10,000 for 2, is 313 for one, and lies between 1.0 and 1.04 for the other 13. The author clarified that the counts include events virtually impossible without climate change, where the counterfactual probability is near zero. This is a matter of interpretation, not an error. Such extreme events are more uncertain, which is why confidence intervals are assessed.</p>
+
+<h2>Code</h2>
+<p>In calc_probas the zero-probability floor (avoid_0) is applied after the probabilities are saved, so unfloored probabilities are stored. Confirmed by the author. A preliminary check by the author (ERA5 only) found that with the floor applied as intended, 8 of the 16 events counted for Elgaugol remain above 10,000, with a median per-event value of 4,167, and 39 of the 50 events counted for Petrobras remain above 10,000. The author expects little change for the largest emitters and considers that the overall conclusions of the article are unchanged.</p>
+
+<h2>What it does not change</h2>
+<p>The total climate-change attribution and the OSCAR temperature contributions.</p>
+
+<h2>Author's response (Y. Quilcaille, 2 December 2026)</h2>
+<blockquote><p>The probabilities are not single values. Each event uses 12 datasets with 1,000 bootstrap members each. For events virtually impossible without climate change, the preindustrial distributions are close to zero but include positive values, so the confidence intervals remain informative. That Elgaugol's 16 events are the same as those for all majors follows from Elgaugol being the smallest emitter. Attributing an event virtually impossible without climate change to specific emitters and with an upper bound in the probability distribution is an open challenge: Add-One-to-None assigns it to no one (or gives 0/0), and All-But-One assigns it to everyone, or almost depending on the confidence intervals resulting from sampling in uncertainties. Besides, if a simple proportional rule were used to solve the question of counterfactuals, it would still lead to the same conclusion, meaning that the conclusions of the article are not lessened. Nevertheless, the authors are working on more advanced ways to decompose such contributions.</p></blockquote>
+<p>The author agreed the text of this entry on 9 December 2026.</p>
+
+<h2>Reproduce</h2>
+<p>Supplementary Table 1 of the paper (41586_2025_9450_MOESM1_ESM.xlsx): Elgaugol rows 190–191, event columns from E in steps of 2, with the confidence interval in the next column. Code: the authors' archive on Zenodo (record 15569401, extend_attrib), function calc_probas.</p>

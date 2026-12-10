@@ -1,0 +1,19 @@
+<h2>What goes wrong</h2>
+<p><code>mask_3D_frac_approx</code> accepts a longitude that is equally spaced but has one wrap point, for example 0.5 … 179.5, −179.5 … −0.5. Such grids arise from the common conversion <code>ds.assign_coords(lon=((ds.lon + 180) % 360) - 180)</code> without the follow-up <code>.sortby("lon")</code>, or from <code>ds.roll(..., roll_coords=True)</code>. The sub-sampling helper assumes a monotonic coordinate and spreads about 3,600 sub-samples between 0.05 and −0.05, so every longitude cell is sampled at nearly the same meridian.</p>
+<h2>Size</h2>
+<ul>
+<li>1° global grid, AR6 land regions: with <code>drop=False</code>, 45 of 46 regions get an area error of −100% (all fractions zero).</li>
+<li>With the default <code>drop=True</code>, only the six regions that cross 0°E come back, each smeared over whole latitude bands; the summed fraction is 34,054 grid cells against about 15,000 expected. No warning is raised.</li>
+<li>Example: the cos-weighted mean of a field equal to longitude over West and Central Europe comes out as 0.05 instead of 20.2.</li>
+<li>The boolean <code>mask</code> and <code>mask_3D</code> give correct results on the same grids, so users get no hint. Monotonic grids, ascending or descending, are handled correctly.</li>
+</ul>
+<h2>Fix and workaround</h2>
+<p>The maintainer confirmed the issue on 10 December 2026 and fixed it in PR #686. Until a release includes the fix, sort the longitude first (<code>ds.sortby("lon")</code>).</p>
+<h2>Reproduce</h2>
+<pre><code>import numpy as np, xarray as xr, regionmask
+ar6 = regionmask.defined_regions.ar6
+ds = xr.Dataset(coords={"lon": np.arange(0.5, 360, 1.), "lat": np.arange(-89.5, 90, 1.)})
+dsu = ds.assign_coords(lon=((ds.lon + 180) % 360) - 180)   # no sortby
+ar6.land.mask_3D(dsu)               # correct
+ar6.land.mask_3D_frac_approx(dsu)   # wrong, no warning</code></pre>
+<p>Tested with regionmask 0.13.0 and the main branch at 95757c0 (30 Nov 2026).</p>

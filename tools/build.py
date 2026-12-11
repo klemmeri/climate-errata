@@ -249,7 +249,7 @@ for sd in SIDE:
     if ps:
         plis += f"<h3>{SIDE[sd]}</h3><ul>" + "".join(_li(p) for p in ps) + "</ul>"
 body = f"""<h1>What we checked</h1>
-<p class="lede">Every paper, dataset and piece of code we have checked, with the outcome, whether or not we found an error. What we choose to check, and why, is explained on the <a href="/about.html#selection">How it works</a> page.</p>
+<p class="lede">Papers, datasets and code we have checked, with the outcome, whether or not we found an error. Papers from the systematic screen that began in December 2026 are counted rather than listed when no material error is found. What we choose to check, and why, is explained on the <a href="/about.html#selection">How it works</a> page.</p>
 <p>For some papers we also compare the paper with its press release and the main news coverage, and note under <strong>How it was reported</strong> whether the headline claims matched what the paper\'s numbers support. We flag overstatement and understatement alike. This is a note on coverage, not a finding against the paper.</p>
 <p class="meta" style="display:block">When we find a possible error, the authors, data producers or developers hear about it first. Until they reply or three weeks pass, such items are counted here but not named; then they are added by name with a link to their register entry. <a href="#papers">Papers</a> · <a href="#datasets">Datasets</a> · <a href="#code">Code</a></p>
 <h2 id="papers">Papers</h2>

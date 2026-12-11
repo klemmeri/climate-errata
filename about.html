@@ -14,14 +14,29 @@
 <h2 id="selection">What we select for review, and where from</h2>
 <p>We review peer-reviewed research and the data and code it depends on:</p>
 <ul>
-<li><strong>Papers:</strong> the most-cited recent climate papers (currently 2024&ndash;2026) in <em>Nature</em>, <em>Science</em>, <em>Nature Climate Change</em>, <em>Nature Geoscience</em> and <em>PNAS</em>, taken in order from citation rankings in the open OpenAlex index. Alongside them we test widely cited peer-reviewed papers that question mainstream climate findings, roughly one per batch, with the same methods and the same standards. Papers that rely on a dataset with a known problem are also checked.</li>
+<li><strong>Papers:</strong> the most-cited climate papers published in 2024&ndash;2026, taken in rank order from a fixed list (see <a href="#screen">How the screen works</a> below). Alongside them we test widely cited peer-reviewed papers that question mainstream climate findings, roughly one per batch, with the same methods and the same standards, and papers that rely on a dataset or code with a known problem.</li>
 <li><strong>Datasets:</strong> widely used gridded and station products (for example GPCC, CPC, E-OBS, MERRA-2, HadSST, ICOADS), compared with independent references and station records.</li>
 <li><strong>Code:</strong> widely used open-source climate software, such as index, extreme-value and trend-test packages, and radiation and physics code, with priority given to recent changes.</li>
 </ul>
 <p>A paper is taken up only if it has something we can test: a statistical method, a data-processing step, or a result we can reproduce from published data or code. Opinion pieces, reviews and pure modeling papers with nothing to reproduce are skipped.</p>
 <p><strong>Out of scope:</strong> Substack and other newsletters, blogs, news and opinion articles, social media, press releases and preprints that have not been peer reviewed. We do not review people, only published work, and we do not choose papers because of who wrote them or what they conclude. Suggestions are welcome through <a href="/report.html">Write to us</a>; they are taken up under the same criteria.</p>
-<p>Many of the papers we check turn out to have no error. Those are not entries in the register, but every paper we check is listed, with its outcome, on <a href="/checked.html">What we checked</a>, which also lists the datasets and code we have checked; papers are split between those supporting and those questioning mainstream findings.</p>
-<h2>Contact first</h2>
+<p>Many of the papers we check turn out to have no error. Those are not entries in the register. Papers checked before December 2026 are listed one by one, with the outcome, on <a href="/checked.html">What we checked</a>, which also lists the datasets and code we have checked. Papers from the systematic screen that have no material error are counted but not listed by name; the totals for every outcome will be given in our methods report.</p>
+<h3 id="screen">How the screen works</h3>
+<p>Since 6 December 2026 we have worked through a fixed list rather than choosing papers one at a time. We built the list from the open OpenAlex index: climate papers published in 2024&ndash;2026, ranked by how often they have been cited, top 100 in each of two groups.</p>
+<ul>
+<li><strong>Group A:</strong> <em>Nature</em>, <em>Science</em>, <em>Nature Climate Change</em>, <em>Nature Geoscience</em>, <em>Nature Communications</em>, <em>Science Advances</em> and <em>PNAS</em>.</li>
+<li><strong>Group B:</strong> <em>Geophysical Research Letters</em>, <em>Journal of Climate</em>, <em>Environmental Research Letters</em>, <em>npj Climate and Atmospheric Science</em>, <em>Earth&rsquo;s Future</em>, <em>JGR Atmospheres</em>, <em>Communications Earth &amp; Environment</em>, <em>BAMS</em>, <em>Climate Dynamics</em>, <em>International Journal of Climatology</em>, <em>Hydrology and Earth System Sciences</em> and <em>Atmospheric Chemistry and Physics</em>.</li>
+</ul>
+<p>Only papers on the physical climate, weather, oceans, ice, water and climate-driven hazards are kept; solid-earth, pure ecology, economics and policy papers without a climate-data analysis, and reviews, are left out. The list was frozen on 6 December, so the papers were picked by citation rank before any were read, not by topic, author or conclusion. Papers we had already checked are skipped.</p>
+<p>Each paper then goes through the same steps:</p>
+<ol>
+<li><strong>Read.</strong> The full paper and supplement are read, and the datasets, code and formulas behind each main result are listed. Most papers stop here: the methods are sound, or the choices are stated and reasonable.</li>
+<li><strong>Test.</strong> Where a result looks open to a specific problem (a statistical test, a data step, units, a number that does not match its table or figure), we test it with the authors&rsquo; own data and code where they are public, or with independent data. Many concerns fail this test and are dropped.</li>
+<li><strong>Check again.</strong> A finding that survives is checked again from scratch by a separate AI session, and then by another whose job is to argue against it. A share of findings, picked at random, is also checked by a different AI system.</li>
+<li><strong>Decide and contact.</strong> Mark L. Morrissey reviews the finding and decides whether to send it. If he does, the authors hear from us first, as described under <a href="#contact">Contact first</a>.</li>
+</ol>
+<p>Papers we cannot read in full (for example behind a paywall with no open copy) are held until a copy can be obtained, not skipped silently.</p>
+<h2 id="contact">Contact first</h2>
 <p>Every finding is sent privately to the authors, data producers or developers before anything is posted. An entry appears here only after they reply or three weeks pass without a reply. Their response is recorded on the entry only with their permission; otherwise the entry gives our own assessment and says that they were contacted. See <a href="/policies.html#responses">Policies</a>.</p>
 <h2 id="fixes">Fixes we propose</h2>
 <p>We don't just report problems. Where we can, we propose a fix and send it with the report:</p>

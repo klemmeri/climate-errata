@@ -108,3 +108,8 @@ a.pill.sig,.pill.sig{font-size:14.5px;padding:3px 11px;border-color:var(--line)}
 .stat span{font-size:15px;color:var(--fg)}
 .entry .about{margin:8px 0 0;color:var(--fg)}
 .dispute{margin:8px 0 0;padding:8px 12px;border-left:4px solid var(--bad);background:var(--badbg);color:var(--fg);border-radius:4px}
+
+.howpick{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:14px 16px;margin:16px 0 4px}
+.howpick h2{font-size:19px;margin:0 0 8px}
+.howpick p{margin:0 0 8px;font-size:16px}
+.howpick p:last-child{margin-bottom:0}

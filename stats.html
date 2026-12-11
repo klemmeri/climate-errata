@@ -13,9 +13,9 @@
 <div id="total" class="stats"></div>
 <p class="meta" id="status">Loading counts…</p>
 <table class="stats-table" id="tbl" hidden>
-<thead><tr><th>Page</th><th style="text-align:right">Views</th><th style="text-align:right">Visitors</th></tr></thead>
+<thead><tr><th>Page</th><th style="text-align:right">Views</th></tr></thead>
 <tbody></tbody></table>
-<p class="meta" style="margin-top:20px">Visitors = distinct visitors per page, estimated by GoatCounter without cookies. A person who reads several pages counts once on each.</p>
+<p class="meta" style="margin-top:20px">Views, not people: one person who reads a page twice counts twice.</p>
 </div></main>
 <footer class="site"><div class="wrap">Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, School of Meteorology, University of Oklahoma. Content CC BY 4.0; code MIT. Corrections to our own entries are made openly and dated. · <a href="/policies.html">Policies and privacy</a> · <a href="/updates.html">Site updates</a> · <a href="/stats.html">Site statistics</a> · <a href="/report.html">Write to us</a> · <a href="/subscribe.html">Monthly email update</a></div></footer>
 <script>
@@ -44,7 +44,7 @@ async function main(){
   const shown=rows.filter(r=>r.v>0);
   const total=rows.reduce((a,r)=>a+r.v,0);
   document.getElementById('total').innerHTML=`<div class="stat"><b>${total.toLocaleString()}</b><span>page views</span></div><div class="stat"><b>${shown.length}</b><span>pages viewed</span></div>`;
-  document.querySelector('#tbl tbody').innerHTML=shown.map(r=>`<tr><td><a href="${esc(r.path)}">${esc(r.title)}</a></td><td style="text-align:right">${r.v.toLocaleString()}</td><td style="text-align:right">${r.u.toLocaleString()}</td></tr>`).join('');
+  document.querySelector('#tbl tbody').innerHTML=shown.map(r=>`<tr><td><a href="${esc(r.path)}">${esc(r.title)}</a></td><td style="text-align:right">${r.v.toLocaleString()}</td></tr>`).join('');
   document.getElementById('tbl').hidden=false;
   st.textContent=`${shown.length} of ${pages.length} pages have been viewed. Updated ${new Date().toLocaleString()}.`+(fail?` (${fail} pages could not be read.)`:'');
 }

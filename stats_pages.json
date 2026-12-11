@@ -81,7 +81,7 @@
 },
 {
 "path": "/entries/ali-et-al-2026-npj-cas.html",
-"title": "Ali et al. 2026, npj CAS (hurricane rainfall scaling)"
+"title": "Ali et al. 2026, npj CAS (hurricane rainfall scaling): Headline 21%/K not reproduced (12%)"
 },
 {
 "path": "/entries/asos-dew-point-sensor-swap.html",
@@ -89,7 +89,7 @@
 },
 {
 "path": "/entries/asos-wind-sensors.html",
-"title": "ASOS wind sensors (sonic swap 2005–09; commissioning)"
+"title": "ASOS wind sensors (sonic swap 2005–09; commissioning): US steps of −6.5% (sonic) and −9% (commissioning) remove most US 1988–2010 stilling"
 },
 {
 "path": "/entries/boers-2021-ncc.html",
@@ -105,7 +105,7 @@
 },
 {
 "path": "/entries/cdo-etccdi-operators.html",
-"title": "CDO etccdi operators"
+"title": "CDO etccdi operators: Same missing bootstrap"
 },
 {
 "path": "/entries/clean-checks-mauritsen-2025-nerem-2018.html",
@@ -117,27 +117,27 @@
 },
 {
 "path": "/entries/climada-er11-hurricane-wind-profile.html",
-"title": "CLIMADA (ETH) ER11 hurricane wind profile"
+"title": "CLIMADA (ETH) ER11 hurricane wind profile: Missing −½fr term + translation counted twice"
 },
 {
 "path": "/entries/climate-indices.html",
-"title": "climate_indices (SPI, Pearson III)"
+"title": "climate_indices (SPI, Pearson III): Zero-rain months counted twice in SPI"
 },
 {
 "path": "/entries/climdex-pcic-etccdi-indices.html",
-"title": "climdex.pcic ETCCDI indices (feeds HadEX3, CMIP6 index sets)"
+"title": "climdex.pcic ETCCDI indices (feeds HadEX3, CMIP6 index sets): WSDI/CSDI never got the Zhang et al"
 },
 {
 "path": "/entries/climpact.html",
-"title": "ClimPACT (WMO indices software)"
+"title": "ClimPACT (WMO indices software): Heatwave indices without bootstrap"
 },
 {
 "path": "/entries/climpred.html",
-"title": "climpred (decadal prediction verification)"
+"title": "climpred (decadal prediction verification): Uninitialized reference uses single-member skill, overstating the value of initialization"
 },
 {
 "path": "/entries/coare-air-sea-flux-algorithm.html",
-"title": "COARE air–sea flux algorithm (CMEPS, E3SM, NorESM)"
+"title": "COARE air–sea flux algorithm (CMEPS, E3SM, NorESM): Sign error in the COARE flux code"
 },
 {
 "path": "/entries/cru-ts-4-10-precipitation-australia.html",
@@ -153,7 +153,7 @@
 },
 {
 "path": "/entries/earthkit-meteo.html",
-"title": "earthkit-meteo (ECMWF)"
+"title": "earthkit-meteo (ECMWF): Default wet-bulb potential temperature up to ~1.2 K too low"
 },
 {
 "path": "/entries/eofs-xeofs.html",
@@ -161,11 +161,11 @@
 },
 {
 "path": "/entries/geocat-comp-gradient.html",
-"title": "GeoCAT-comp gradient()"
+"title": "GeoCAT-comp gradient(): Outputs in reverse of documented order"
 },
 {
 "path": "/entries/geocat-comp-seasonal-averages.html",
-"title": "GeoCAT-comp seasonal averages"
+"title": "GeoCAT-comp seasonal averages: Partial DJF seasons returned silently"
 },
 {
 "path": "/entries/global-warming-index-igcc-forcing-zelinka.html",
@@ -177,7 +177,7 @@
 },
 {
 "path": "/entries/hamed-rao-test-default.html",
-"title": "Hamed–Rao test default (pyMannKendall, modifiedmk)"
+"title": "Hamed–Rao test default (pyMannKendall, modifiedmk): About 2× the nominal false-positive rate on white noise"
 },
 {
 "path": "/entries/hugonnet-et-al-2021-nature.html",
@@ -185,15 +185,15 @@
 },
 {
 "path": "/entries/hydroeval-non-parametric-kge.html",
-"title": "hydroeval non-parametric KGE"
+"title": "hydroeval non-parametric KGE: Tied values (zero flows) ranked by time order, biasing KGE_NP for intermittent rivers"
 },
 {
 "path": "/entries/ibtracs-tropical-cyclone-archive.html",
-"title": "IBTrACS tropical cyclone archive"
+"title": "IBTrACS tropical cyclone archive: Provisional seasons run low with blank WMO winds"
 },
 {
 "path": "/entries/icoads-r3-1-marine-observations.html",
-"title": "ICOADS R3.1 marine observations"
+"title": "ICOADS R3.1 marine observations: ~295,000 position-error duplicates"
 },
 {
 "path": "/entries/isimip3basd-v3-0-2-bias-adjustment.html",
@@ -201,11 +201,11 @@
 },
 {
 "path": "/entries/jin-pu-2026-npj-cas.html",
-"title": "Jin & Pu 2026, npj CAS (warming acceleration)"
+"title": "Jin & Pu 2026, npj CAS (warming acceleration): CIs too narrow"
 },
 {
 "path": "/entries/kossin-et-al-2020-pnas.html",
-"title": "Kossin et al. 2020, PNAS (major-hurricane share; IPCC AR6)"
+"title": "Kossin et al. 2020, PNAS (major-hurricane share; IPCC AR6): Clustering understated"
 },
 {
 "path": "/entries/koutsoyiannis-et-al-2023-sci.html",
@@ -221,15 +221,15 @@
 },
 {
 "path": "/entries/martinvonk-spei.html",
-"title": "martinvonk/SPEI (Python)"
+"title": "martinvonk/SPEI (Python): prob_zero=True counts zeros twice, biasing SPI high"
 },
 {
 "path": "/entries/metpy-vorticity-divergence.html",
-"title": "MetPy vorticity/divergence"
+"title": "MetPy vorticity/divergence: Map-factor error grows toward the poles (~10,000× at pole rows)"
 },
 {
 "path": "/entries/modifiedmk-mmky.html",
-"title": "modifiedmk (R) mmky()"
+"title": "modifiedmk (R) mmky(): Same all-lags flaw since v1.1.0 (2018)"
 },
 {
 "path": "/entries/nasa-merra-2-corrected-precipitation-over.html",
@@ -237,7 +237,7 @@
 },
 {
 "path": "/entries/ncar-mmm-physics-kim-tofd-option.html",
-"title": "NCAR MMM-physics (WRF/MPAS) KIM TOFD option"
+"title": "NCAR MMM-physics (WRF/MPAS) KIM TOFD option: Friction velocity 28–41% high"
 },
 {
 "path": "/entries/nikolov-zeller-2024-geomatics.html",
@@ -245,7 +245,7 @@
 },
 {
 "path": "/entries/noaa-hourly-precipitation-dataset.html",
-"title": "NOAA hourly precipitation dataset (HPD)"
+"title": "NOAA hourly precipitation dataset (HPD): Step at the 2012 digital upgrade (~+9–10% in hourly maxima)"
 },
 {
 "path": "/entries/noaa-oisst-v2-1.html",
@@ -253,7 +253,7 @@
 },
 {
 "path": "/entries/pcmdi-metrics-package.html",
-"title": "PCMDI Metrics Package (CMIP benchmarking)"
+"title": "PCMDI Metrics Package (CMIP benchmarking): rms_xyt redefined in the xCDAT port"
 },
 {
 "path": "/entries/pyextremes-gaps.html",
@@ -261,7 +261,7 @@
 },
 {
 "path": "/entries/pymannkendall.html",
-"title": "pyMannKendall (Python)"
+"title": "pyMannKendall (Python): Yue–Wang test default rejects ~47% of pure-noise series at the 5% level"
 },
 {
 "path": "/entries/quilcaille-et-al-2025-nature.html",
@@ -269,7 +269,7 @@
 },
 {
 "path": "/entries/r-spei-package.html",
-"title": "R SPEI package (spi/spei)"
+"title": "R SPEI package (spi/spei): Zero-rain adjustment overwritten, so SPI returns −Inf (versions 1.8.0–1.8.1, 2022–26)"
 },
 {
 "path": "/entries/regionmask-mask-3d-frac-approx.html",
@@ -277,15 +277,15 @@
 },
 {
 "path": "/entries/rte-rrtmgp-radiation-code.html",
-"title": "RTE+RRTMGP radiation code (CESM3, E3SM, ICON)"
+"title": "RTE+RRTMGP radiation code (CESM3, E3SM, ICON): 6 interpolation/indexing bugs, all now fixed"
 },
 {
 "path": "/entries/rwwa.html",
-"title": "rwwa (World Weather Attribution R code)"
+"title": "rwwa (World Weather Attribution R code): Bootstrap refits silently switch optimizer and often fail for shift-scale fits"
 },
 {
 "path": "/entries/skyborn.html",
-"title": "Skyborn (optimal fingerprinting)"
+"title": "Skyborn (optimal fingerprinting): Model-uncertainty covariance keeps only the diagonal"
 },
 {
 "path": "/entries/stefani-2026-atmosphere.html",
@@ -293,7 +293,7 @@
 },
 {
 "path": "/entries/tcpypi.html",
-"title": "tcpyPI (hurricane potential intensity)"
+"title": "tcpyPI (hurricane potential intensity): Published fix never implemented"
 },
 {
 "path": "/entries/wang-tian-2025-j-hydrometeorology.html",
@@ -301,23 +301,23 @@
 },
 {
 "path": "/entries/wrf-python-updraft-helicity.html",
-"title": "wrf-python updraft helicity"
+"title": "wrf-python updraft helicity: Divides by the map factor instead of multiplying (bias 1/m²)"
 },
 {
 "path": "/entries/xcdat-seasonal-averages.html",
-"title": "xCDAT seasonal averages"
+"title": "xCDAT seasonal averages: Dropping incomplete seasons fails, or silently keeps partial DJF, for daily data"
 },
 {
 "path": "/entries/xclim-pet-and-heat-index.html",
-"title": "xclim PET (Thornthwaite) and heat index"
+"title": "xclim PET (Thornthwaite) and heat index: Heat index recomputed each year halves warming-driven PET increases"
 },
 {
 "path": "/entries/xclim-spi.html",
-"title": "xclim SPI (Ouranos)"
+"title": "xclim SPI (Ouranos): Default 3-parameter gamma fit collapses its location onto the sample minimum (SPI −8.21)"
 },
 {
 "path": "/entries/xesmf-conservative-regridding.html",
-"title": "xESMF conservative regridding"
+"title": "xESMF conservative regridding: Polar rows corrupted for pole-centered grids (ERA5, MERRA-2, JRA-55)"
 },
 {
 "path": "/entries/xsdba-xclim-sdba-qdm-bias-adjustment.html",

@@ -129,7 +129,13 @@ for r in rows:
     wf = ROOT / "data/writeups" / f"{sid}.html"
     writeup = (wf.read_text() if wf.exists() else
                '<p class="meta">A fuller write-up, with the evidence and reproduction code, will be added to this page. Questions and corrections are welcome below.</p>')
-    page = f"""{HEAD.replace('%TITLE%', e(r['target']) + ' — Climate Errata').replace('%DESC%', e(summary[:150]))}
+    _st = status_text(TYPE[r["area"]], label)
+    _d = f"{_st}. {summary}" if _st else summary
+    if len(_d) > 155:
+        _d = _d[:154].rsplit(" ", 1)[0].rstrip(",;:–— ") + "…"
+    _short = r["found"].split(";")[0].split(". ")[0].strip().rstrip(".")
+    _t = r["target"] if (r.get("verdict", "").startswith(("No error", "Already known")) or len(_short) > 90) else f"{r['target']}: {_short}"
+    page = f"""{HEAD.replace('%TITLE%', e(_t) + ' — Climate Errata').replace('%DESC%', e(_d))}
 <main><div class="wrap">
 <p class="meta"><a href="/">← Register</a></p>
 <h1>{e(r['target'])}</h1>
@@ -265,7 +271,7 @@ body = f"""<h1>What we checked</h1>
 <table class="facts">{HDR}{_row("Code", CO)}</table>
 {_section(CO, "Code")}"""
 (ROOT / "checked.html").write_text(
-    HEAD.replace("%TITLE%", "What we checked — Climate Errata").replace("%DESC%", "Every paper, dataset and piece of code checked, with the outcome, including those with no error.")
+    HEAD.replace("%TITLE%", "What we checked — Climate Errata").replace("%DESC%", "Papers, datasets and code checked, with the outcome, including those with no error.")
     + "\n<main><div class=\"wrap\">\n" + body + "\n</div></main>\n" + FOOT)
 print(len(DS), "datasets,", len(CO), "code lines on checked.html")
 

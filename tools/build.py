@@ -28,6 +28,27 @@ def status(r):
         return "reported", "Public comment"
     return "reported", "Reported (open)"
 
+PARTY = {"code": "developers", "dataset": "data producer", "paper": "authors"}
+
+def status_text(typ, label):
+    """Plain-English status shown on the site; status_label stays the short code used by filters and feeds."""
+    who = PARTY.get(typ, "authors")
+    m = re.match(r"Fixed and released \((.+)\)", label)
+    if m:
+        return f"Fixed by the {who} and released ({m.group(1)})"
+    return {
+        "Fixed – released": f"Fixed by the {who} and released",
+        "Fixed – not yet released": f"Fixed by the {who}, not yet in a release",
+        "Fixed – in the literature": "Corrected in the published literature",
+        "Acknowledged": f"Acknowledged by the {who}",
+        "Confirmed": f"Confirmed by the {who}",
+        "Resolved": f"Resolved with the {who}",
+        "Disputed": f"Disputed by the {who}",
+        "Reported (open)": f"Reported to the {who}, still open",
+        "Published (preprint)": "Published as a preprint",
+        "Public comment": "Posted as a public comment",
+    }.get(label, label)
+
 def sig(r):
     if r.get("S") is None:
         return "Not scored", None
@@ -87,7 +108,7 @@ for r in rows:
     cls, tot = sig(r)
     summary = r["found"]
     entries.append(dict(id=sid, title=r["target"], target=r["target"], type=TYPE[r["area"]], status=st,
-                        status_label=label, significance=cls, reported=r["sd"], updated="2026-11-22",
+                        status_label=label, status_text=status_text(TYPE[r["area"]], label), significance=cls, reported=r["sd"], updated="2026-11-22",
                         summary=summary, verdict=r.get("verdict", ""), about=ABOUT.get(str(r["row"]), ""), fixed=(r.get("fix") or {}).get("date", ""), target_doi=(r.get("target_doi") or "").lower(), dois=find_dois(r)))
     links = []
     if r.get("link"):
@@ -111,7 +132,7 @@ for r in rows:
 <main><div class="wrap">
 <p class="meta"><a href="/">← Register</a></p>
 <h1>{e(r['target'])}</h1>
-<div class="meta"><span class="pill st-{st}">{e(label)}</span><span class="pill type">{TYPE[r['area']]}</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: {cls}</a></div>
+<div class="meta"><span class="pill status st-{st}">{e(status_text(TYPE[r["area"]], label))}</span><span class="pill type">{TYPE[r['area']]}</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: {cls}</a></div>
 {('<h2>What it is</h2>' + chr(10) + '<p>' + e(ABOUT[str(r["row"])]) + '</p>') if str(r["row"]) in ABOUT else ''}
 <h2>Finding</h2>
 <p>{e(r['found'])}</p>
@@ -141,6 +162,8 @@ for ent, r in zip(entries, rows):
     ent["topics"] = TOP["tags"].get(f"row:{r['row']}", [])
 for c in CUSTOM:
     c["topics"] = TOP["tags"].get(f"custom:{c['id']}", [])
+for c in CUSTOM:
+    c["status_text"] = status_text(c.get("type", "paper"), c.get("status_label", ""))
 entries += CUSTOM
 json.dump(entries, open(ROOT / "entries.json", "w"), indent=1, ensure_ascii=False)
 print(len(entries), "entries")
@@ -253,7 +276,7 @@ items = []
 for ent in entries:
     items.append(dict(kind="entry", tags=ent.get("topics", []), html=(
         f'<article class="entry"><h3><a href="/entries/{e(ent["id"])}.html">{e(ent["title"])}</a></h3>'
-        f'<div class="meta"><span class="pill st-{e(ent["status"])}">{e(ent["status_label"])}</span><span class="pill type">{e(ent["type"])}</span>'
+        f'<div class="meta"><span class="pill status st-{e(ent["status"])}">{e(ent.get("status_text") or ent["status_label"])}</span><span class="pill type">{e(ent["type"])}</span>'
         f'<span class="pill sig">Significance: {e(ent["significance"])}</span><span>Reported {e(ent["reported"])}</span></div>'
         f'<p style="margin:6px 0 0">{e(ent["summary"])}</p></article>'),
         sigo={"High": 3, "Medium": 2, "Low": 1}.get(ent["significance"], 0), date=ent["reported"]))

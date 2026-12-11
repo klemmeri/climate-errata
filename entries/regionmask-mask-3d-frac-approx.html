@@ -11,7 +11,7 @@
 <main><div class="wrap">
 <p class="meta"><a href="/">← Register</a></p>
 <h1>regionmask mask_3D_frac_approx (fractional region masks)</h1>
-<div class="meta"><span class="pill st-fixed">Fixed – not yet released</span><span class="pill type">code</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: Medium</a></div>
+<div class="meta"><span class="pill status st-fixed">Fixed by the developers, not yet in a release</span><span class="pill type">code</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: Medium</a></div>
 
 <h2>Finding</h2>
 <p>When the 1-D longitude is not monotonic (for example after converting 0–360 to −180–180 without sortby, or after roll), mask_3D_frac_approx returns wrong fractions without any warning: the sub-sampling assumes a monotonic coordinate, so every longitude cell is sampled at nearly the same meridian. On a 1° grid with the AR6 land regions, 45 of 46 regions get zero area with drop=False; with the default drop=True six regions come back, smeared over whole latitude bands. The boolean masks handle the same grids correctly. Present since the function was added in v0.12.0 (2024).</p>

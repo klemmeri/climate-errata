@@ -99,3 +99,10 @@ details.chk[open] .arr{transform:rotate(90deg)}
 html{scroll-behavior:smooth;scroll-padding-top:16px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 nav.site a[href="/subscribe.html"]{color:var(--accent);font-weight:600}
+
+/* 11 Dec 2026: clearer status and significance (Mark) */
+.pill.status{font-size:15px;font-weight:700;padding:4px 12px;border:1px solid currentColor}
+a.pill.sig,.pill.sig{font-size:14.5px;padding:3px 11px;border-color:var(--line)}
+.signote{font-size:16px;line-height:1.5;color:var(--fg);margin:6px 0 16px}
+.signote a{font-weight:600}
+.stat span{font-size:15px;color:var(--fg)}

@@ -16,6 +16,7 @@
 <p>regionmask is a Python package that builds masks for geographic regions (countries, IPCC reference regions and similar) on model and observation grids, so values can be averaged region by region. Its mask_3D_frac_approx function gives the fraction of each grid cell that lies inside each region.</p>
 <h2>Finding</h2>
 <p>When the 1-D longitude is not monotonic (for example after converting 0–360 to −180–180 without sortby, or after roll), mask_3D_frac_approx returns wrong fractions without any warning: the sub-sampling assumes a monotonic coordinate, so every longitude cell is sampled at nearly the same meridian. On a 1° grid with the AR6 land regions, 45 of 46 regions get zero area with drop=False; with the default drop=True six regions come back, smeared over whole latitude bands. The boolean masks handle the same grids correctly. Present since the function was added in v0.12.0 (2024).</p>
+
 <table class="facts">
 <tr><th>Verdict</th><td>Real error</td></tr>
 <tr><th>Significance</th><td><strong>Medium</strong> (Size 2 · Reach 1 · Consequence 1 = 4 of 6)<div class="meta" style="margin-top:4px">Basis: Region fractions wrong by up to 100% with no warning (S2); regionmask is widely used for regional averages, but the bug needs an unsorted or rolled longitude and the fractional function (R1); no published result has been rerun (C1)</div></td></tr>

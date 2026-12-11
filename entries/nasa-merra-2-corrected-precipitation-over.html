@@ -16,6 +16,7 @@
 <p>MERRA-2 is NASA&#x27;s global atmospheric reanalysis. Its corrected precipitation (PRECTOTCORR), which drives the land surface, is adjusted toward NOAA&#x27;s CPC Unified daily gauge analysis over land.</p>
 <h2>Finding</h2>
 <p>About a 20% dry step from 2016 in PRECTOTCORR over Australia, inherited from the CPC Unified gauge analysis (CPCU) that MERRA-2 uses to correct land precipitation. CPCU&#x27;s own gauge-count field shows Australia lost about 95% of its gauges in two steps (2007–08 and 2015–16, e.g. E Australia ~590 → 90). GPCP and GPCC do not show the step, and a gauge-independent reanalysis (NCEP R1) confirms it sits in CPCU.</p>
+
 <table class="facts">
 <tr><th>Verdict</th><td>Real error (input-data step)</td></tr>
 <tr><th>Significance</th><td><strong>High</strong> (Size 2 · Reach 2 · Consequence 1 = 5 of 6)<div class="meta" style="margin-top:4px">Basis: ~20% step in a continental precipitation series, larger than trend signals (S); MERRA-2 is a major reanalysis, PRECTOTCORR forces land and soil-moisture products (R); developers confirmed, no rerun of published work (C)</div></td></tr>

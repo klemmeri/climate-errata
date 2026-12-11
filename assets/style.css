@@ -107,3 +107,4 @@ a.pill.sig,.pill.sig{font-size:14.5px;padding:3px 11px;border-color:var(--line)}
 .signote a{font-weight:600}
 .stat span{font-size:15px;color:var(--fg)}
 .entry .about{margin:8px 0 0;color:var(--fg)}
+.dispute{margin:8px 0 0;padding:8px 12px;border-left:4px solid var(--bad);background:var(--badbg);color:var(--fg);border-radius:4px}

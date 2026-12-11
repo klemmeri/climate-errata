@@ -16,6 +16,7 @@
 <p>xESMF is a Python package for regridding (interpolating) climate data between grids. Conservative regridding is meant to preserve totals such as rainfall or energy.</p>
 <h2>Finding</h2>
 <p>Polar rows corrupted for pole-centered grids (ERA5, MERRA-2, JRA-55)</p>
+
 <table class="facts">
 <tr><th>Verdict</th><td>Real error</td></tr>
 <tr><th>Significance</th><td><strong>High</strong> (Size 2 · Reach 2 · Consequence 1 = 5 of 6)<div class="meta" style="margin-top:4px">Basis: Polar-row values 5-19% high (S, local); dominant Python regridder (R); fixed, no rerun (C); reconciled: S2, NCEP 2.5 deg case gives ~1,400 K (invalid)</div></td></tr>

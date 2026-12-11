@@ -9,6 +9,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 rows = json.load(open(ROOT / "data/register_rows.json"))
 CUSTOM = json.load(open(ROOT / "data/custom_entries.json"))
 ABOUT = json.load(open(ROOT / "data/about.json"))
+DISPUTES = json.load(open(ROOT / "data/disputes.json"))  # our own summary of what the responsible party disputes (permission on file)
 
 TYPE = {"Code": "code", "Observing data": "dataset", "Paper": "paper"}
 
@@ -109,7 +110,7 @@ for r in rows:
     summary = r["found"]
     entries.append(dict(id=sid, title=r["target"], target=r["target"], type=TYPE[r["area"]], status=st,
                         status_label=label, status_text=status_text(TYPE[r["area"]], label), significance=cls, reported=r["sd"], updated="2026-11-22",
-                        summary=summary, verdict=r.get("verdict", ""), about=ABOUT.get(str(r["row"]), ""), fixed=(r.get("fix") or {}).get("date", ""), target_doi=(r.get("target_doi") or "").lower(), dois=find_dois(r)))
+                        summary=summary, verdict=r.get("verdict", ""), about=ABOUT.get(str(r["row"]), ""), dispute=DISPUTES.get(str(r["row"]), ""), fixed=(r.get("fix") or {}).get("date", ""), target_doi=(r.get("target_doi") or "").lower(), dois=find_dois(r)))
     links = []
     if r.get("link"):
         links.append(f'<a href="{e(r["link"])}">{e(r["link"])}</a>')
@@ -136,6 +137,7 @@ for r in rows:
 {('<h2>What it is</h2>' + chr(10) + '<p>' + e(ABOUT[str(r["row"])]) + '</p>') if str(r["row"]) in ABOUT else ''}
 <h2>Finding</h2>
 <p>{e(r['found'])}</p>
+{('<h2>What the authors dispute</h2>' + chr(10) + '<p class="dispute">' + e(DISPUTES[str(r['row'])]) + ' <span class="meta">(Our summary of their position; their own words are below.)</span></p>') if str(r['row']) in DISPUTES else ''}
 <table class="facts">
 <tr><th>Verdict</th><td>{e(r['verdict'])}</td></tr>
 {scores}

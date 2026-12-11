@@ -16,6 +16,7 @@
 <p>climdex.pcic is the R package from the Pacific Climate Impacts Consortium that computes the 27 ETCCDI climate-extremes indices (hot days, warm spells, heavy rain and so on). Its output feeds the HadEX3 global extremes dataset and CMIP6 index sets.</p>
 <h2>Finding</h2>
 <p>WSDI/CSDI never got the Zhang et al. (2005) in-base bootstrap, leaving a spurious base-period step</p>
+
 <table class="facts">
 <tr><th>Verdict</th><td>Real error</td></tr>
 <tr><th>Significance</th><td><strong>Medium</strong> (Size 1 · Reach 2 · Consequence 1 = 4 of 6)<div class="meta" style="margin-top:4px">Basis: Spurious base-period step in WSDI/CSDI (S, local to base period); feeds HadEX3 and CMIP6 ETCCDI indices (R); fix proposed (PR #46), not yet merged (C)</div></td></tr>

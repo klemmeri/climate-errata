@@ -16,6 +16,7 @@
 <p>RTE+RRTMGP is the radiative-transfer code that computes how sunlight and infrared radiation are absorbed and emitted by gases, clouds and aerosols. It is the radiation scheme in several major climate models, including CESM3, E3SM and ICON.</p>
 <h2>Finding</h2>
 <p>6 interpolation/indexing bugs, all now fixed; the worst (#425, in every release since v1.0) is triggered when a key gas is zero or near zero: the gas keeps absorbing, so runs that remove a gas (for example CO2-removal experiments, or configurations that switch a gas off) understate its effect by 70–80%.</p>
+
 <table class="facts">
 <tr><th>Verdict</th><td>Real error</td></tr>
 <tr><th>Significance</th><td><strong>High</strong> (Size 2 · Reach 2 · Consequence 1 = 5 of 6)<div class="meta" style="margin-top:4px">Basis: CO2-removal effect understated 70-80% (S); in CESM3/E3SM/ICON (R); fixed but no published run redone (C)</div></td></tr>

@@ -41,7 +41,7 @@ function render(){
     <div class="meta"><span class="pill status st-${esc(e.status)}">${esc(e.status_text||e.status_label)}</span><span class="pill type">${esc(e.type)}</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: ${esc(e.significance)}</a><span>Reported ${esc(e.reported)}</span>${e.fixed?`<span>Fixed ${esc(e.fixed)}</span>`:''}</div>
     ${e.about?`<p class="about"><strong>What it is:</strong> ${esc(e.about)}</p>`:''}
     ${e.verdict?`<p style="margin:6px 0 0"><strong>Verdict:</strong> ${esc(e.verdict)}</p>`:''}
-    <p style="margin:6px 0 0"><strong>Finding:</strong> ${esc(e.summary)}</p></article>`).join(''):'<p class="meta">No entries match.</p>';
+    <p style="margin:6px 0 0"><strong>Finding:</strong> ${esc(e.summary)}</p>${e.dispute?`<p class="dispute"><strong>What the authors dispute:</strong> ${esc(e.dispute)}</p>`:''}</article>`).join(''):'<p class="meta">No entries match.</p>';
 }
 function stats(){const c=f=>all.filter(f).length;
   const items=[[all.length,'entries'],[c(e=>e.status==='fixed'&&!/not yet/i.test(e.status_label)),'fixed and released'],[c(e=>/not yet/i.test(e.status_label)),'fixed, not yet released'],[c(e=>e.status==='acknowledged'),'confirmed or acknowledged'],[c(e=>e.significance==='High'),'High significance'],[c(e=>e.significance==='Medium'),'Medium'],[c(e=>e.significance==='Low'),'Low'],[c(e=>e.status==='clean'||e.status==='known'),'clean or already known']];

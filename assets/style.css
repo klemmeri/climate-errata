@@ -106,3 +106,4 @@ a.pill.sig,.pill.sig{font-size:14.5px;padding:3px 11px;border-color:var(--line)}
 .signote{font-size:16px;line-height:1.5;color:var(--fg);margin:6px 0 16px}
 .signote a{font-weight:600}
 .stat span{font-size:15px;color:var(--fg)}
+.entry .about{margin:8px 0 0;color:var(--fg)}

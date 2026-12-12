@@ -343,7 +343,9 @@ def _activity_line():
     reg = _j.loads((ROOT / "data" / "register_rows.json").read_text())
     ck = _j.loads((ROOT / "data" / "checked.json").read_text())
     n = lambda xs: sum(int(x.get("count", 1)) for x in xs)
-    checks = n(ck["papers"]) + n(ck["datasets"]) + n(ck["code"]) + len(reg)
+    # 'flagged' items in checked.json are also register rows: count them once
+    both = sum(1 for k in ("papers", "datasets", "code") for x in ck[k] if x.get("outcome") == "flagged")
+    checks = n(ck["papers"]) + n(ck["datasets"]) + n(ck["code"]) + len(reg) - both
     ents = _j.loads((ROOT / "entries.json").read_text())
     probs = sum(1 for x in ents if x.get("status") not in ("clean", "known"))
     fixed = sum(1 for x in ents if x.get("status") == "fixed")

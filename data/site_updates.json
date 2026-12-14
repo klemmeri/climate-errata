@@ -2,6 +2,11 @@
  "_about": "Changes to the Climate Errata website itself (not errata). Newest first. Rendered to updates.html and site-updates.xml by tools/build.py.",
  "updates": [
   {
+   "date": "2026-12-14",
+   "title": "How the checks get done",
+   "text": "The home page now links a short essay on the editor's Substack, \"Apollo 11, this is Mission Control\" (published 15 December 2026), on how the checks are run: ChatGPT looks for possible errors, Claude reruns every number and reads the source code, and the editor decides what goes to authors and developers."
+  },
+  {
    "date": "2026-12-01",
    "title": "New page: How the record changed",
    "text": "A third page for interest shows how much the main temperature records changed between versions, and why: HadCRUT3 to HadCRUT5, NOAA's sea-surface record ERSST v3b to v6, and NOAA's land stations before and after adjustment. Each entry gives the producers' stated reasons, our basis, and a script that reproduces the numbers."

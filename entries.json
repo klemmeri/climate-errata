@@ -1431,6 +1431,28 @@
   ]
  },
  {
+  "id": "chen-et-al-2024-journal-of",
+  "title": "Chen et al. 2024, Journal of Climate (Arctic sea ice–ENSO link: the change in correlation was not tested against chance)",
+  "target": "Chen et al. 2024, Journal of Climate (Arctic sea ice–ENSO link: the change in correlation was not tested against chance)",
+  "type": "paper",
+  "status": "acknowledged",
+  "status_label": "Acknowledged",
+  "status_text": "Acknowledged by the authors",
+  "significance": "Medium",
+  "reported": "2026-12-12",
+  "updated": "2026-11-22",
+  "summary": "The paper reports that winter sea ice in the Greenland–Barents Sea was strongly linked to the following winter's ENSO before the late 1980s and after the late 2000s, and only weakly linked in between. The evidence is a set of 15-, 17- and 19-year running correlations (Fig. 4), each tested against zero, and a comparison of a high-correlation period (1958–88 and 2009–22, r = 0.67) with a low one (1989–2008, r = 0.23). We rebuilt both indices from HadISST and ERSSTv5 with the same 9-year high-pass filter. Our full-period correlation is 0.44 against the paper's 0.52, but the running correlations have the same shape. Taking the two periods as fixed, the difference between 0.67 and 0.23 gives p ≈ 0.045. The periods were picked from the running correlations, though. When we simulated a constant correlation, filtered it the same way and picked the low period the same way, a split as large as the published one turned up in roughly a quarter to a half of the runs.",
+  "verdict": "Statistical test missing (change in correlation not tested against chance)",
+  "about": "",
+  "dispute": "",
+  "fixed": "",
+  "target_doi": "",
+  "dois": [
+   "10.1175/jcli-d-23-0733.1"
+  ],
+  "topics": []
+ },
+ {
   "id": "pyextremes-gaps",
   "title": "pyextremes: missing data biased return values low",
   "target": "pyextremes (Python extreme-value analysis library), v2.6.1",

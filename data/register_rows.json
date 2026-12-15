@@ -1123,5 +1123,22 @@
    "affected": "v0.12.0 and later, up to and including 0.13.0",
    "scope": "Forward only. Fractional masks computed on unsorted or rolled longitude with earlier versions are not corrected; sort the longitude (ds.sortby(\"lon\")) or use the next release."
   }
+ },
+ {
+  "row": 100,
+  "area": "Paper",
+  "target": "Chen et al. 2024, Journal of Climate (Arctic sea ice–ENSO link: the change in correlation was not tested against chance)",
+  "link": "https://doi.org/10.1175/JCLI-D-23-0733.1",
+  "doi": null,
+  "found": "The paper reports that winter sea ice in the Greenland–Barents Sea was strongly linked to the following winter's ENSO before the late 1980s and after the late 2000s, and only weakly linked in between. The evidence is a set of 15-, 17- and 19-year running correlations (Fig. 4), each tested against zero, and a comparison of a high-correlation period (1958–88 and 2009–22, r = 0.67) with a low one (1989–2008, r = 0.23). We rebuilt both indices from HadISST and ERSSTv5 with the same 9-year high-pass filter. Our full-period correlation is 0.44 against the paper's 0.52, but the running correlations have the same shape. Taking the two periods as fixed, the difference between 0.67 and 0.23 gives p ≈ 0.045. The periods were picked from the running correlations, though. When we simulated a constant correlation, filtered it the same way and picked the low period the same way, a split as large as the published one turned up in roughly a quarter to a half of the runs.",
+  "verdict": "Statistical test missing (change in correlation not tested against chance)",
+  "outcome": "Acknowledged",
+  "reported": "Email to the corresponding author, 12 Dec 2026. Co-author Shangfeng Chen replied the same day, agreed on 13 Dec 2026 that the check be recorded as acknowledged by the authors, and approved this entry text on 14 Dec 2026",
+  "date": "2026-12-15",
+  "S": 1,
+  "R": 1,
+  "C": 1,
+  "basis": "The paper's central premise, a change in the link, is not shown to stand out from sampling variability, but the published numbers are not wrong (S1); J. Climate paper, specialist readership (R1); the mechanism analysis is untested here and the authors have not rerun the test (C1)",
+  "sd": "2026-12-12"
  }
 ]

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://climateerrata.org/about.html</loc><lastmod>2026-12-11</lastmod><priority>0.6</priority></url>
+  <url><loc>https://climateerrata.org/about.html</loc><lastmod>2026-12-15</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/check.html</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/checked.html</loc><lastmod>2026-12-15</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/classics.html</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
@@ -86,7 +86,8 @@
   <url><loc>https://climateerrata.org/entries/zeng-et-al-2019-ncc-monerie.html</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
   <url><loc>https://climateerrata.org/</loc><lastmod>2026-12-15</lastmod><priority>1.0</priority></url>
   <url><loc>https://climateerrata.org/known-problems.html</loc><lastmod>2026-12-15</lastmod><priority>0.6</priority></url>
-  <url><loc>https://climateerrata.org/policies.html</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
+  <url><loc>https://climateerrata.org/our-mistakes.html</loc><lastmod>2026-12-15</lastmod><priority>0.6</priority></url>
+  <url><loc>https://climateerrata.org/policies.html</loc><lastmod>2026-12-15</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/predictions.html</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/recommendations.html</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/records.html</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>

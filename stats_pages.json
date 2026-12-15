@@ -340,6 +340,10 @@
 "title": "Climate Errata — independent, reproducible checks of climate papers, datasets and code"
 },
 {
+"path": "/known-problems.html",
+"title": "How we handle the known problems"
+},
+{
 "path": "/policies.html",
 "title": "Policies and privacy"
 },

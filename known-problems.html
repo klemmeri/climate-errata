@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><link rel="canonical" href="https://climateerrata.org/known-problems.html">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How we handle the known problems — Climate Errata</title>
+<meta name="description" content="The main objections to using AI to check research for errors, and the rules Climate Errata follows for each: false positives, maintainers' time, black-box judgments, errors that don't matter, and bias.">
+<link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
+<body>
+<header class="site"><div class="banner"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><path d="M7 27 L13 22 L18 25 L24 15 L29 18 L34 10" fill="none" stroke="#7cc4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 31 L34 31" stroke="currentColor" stroke-opacity=".35" stroke-width="1.6"/><circle cx="24" cy="15" r="5.2" fill="none" stroke="#f4c26b" stroke-width="2.4"/><path d="M27.8 18.8 L31.5 22.5" stroke="#f4c26b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="bt"><span class="bn">Climate Errata</span><span class="tag">Independent, reproducible checks of weather, climate and environmental papers, datasets and code</span><span class="sub">Every finding is tested, sent to the authors or producers first, and recorded openly with code to check it<span class="by"> · Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, University of Oklahoma</span></span></span></a></div></div>
+<nav class="site"><div class="wrap"><a href="/">Register</a><a href="/topics/">Topics</a><a href="/checked.html">What we checked</a><a href="/recommendations.html">Method recommendations</a><a href="/predictions.html">Did it come true?</a><a href="/classics.html">Does it still hold?</a><a href="/records.html">How the record changed</a><a href="/datasets/">Datasets</a><a href="/search.html">Search</a><a href="/doi.html">Discuss a DOI</a><a href="/report.html">Write to us</a><a href="/about.html">How it works</a><a href="/policies.html">Policies</a><a href="/updates.html">Updates</a><a href="https://github.com/klemmeri/climate-errata/discussions">Discussions</a><a href="/subscribe.html">Subscribe</a></div></nav></header>
+<main><div class="wrap">
+<h1>How we handle the known problems</h1>
+<p class="lede">Using AI to check research for errors raises fair objections. A 2025 article by science journalist Nicola Jones for FQxI, <a href="https://qspace.fqxi.org/articles/280/the-ai-paper-proofers">&ldquo;The AI Paper Proofers&rdquo;</a>, lays out the main ones. Here is how this project deals with each.</p>
+
+<p><strong>False positives.</strong> AI tools flag many things that turn out not to be errors. Here, AI only suggests leads. Each lead is checked again under fixed rules before anything is reported, and I review every report myself. The code and data that reproduce a finding are linked from its entry wherever possible, so anyone can check it.</p>
+
+<p><strong>Wasting maintainers&rsquo; time.</strong> A flood of automated reports can bury the real ones. We write to authors and developers only about findings we have tested ourselves and rated Medium or High on our <a href="/about.html#significance">significance scale</a>. They hear from us before anything is made public.</p>
+
+<p><strong>Black-box judgments.</strong> A report has to show the error in the code or the numbers, not just say the AI thinks something is wrong.</p>
+
+<p><strong>Errors that don&rsquo;t matter.</strong> We focus on code and datasets that climate research depends on. Developers have acknowledged and corrected errors we found in <a href="/entries/rte-rrtmgp-radiation-code.html">RTE+RRTMGP</a>, radiation code used in the CESM3, E3SM and ICON climate models. NASA has confirmed a problem we flagged in how gauge data enter <a href="/entries/nasa-merra-2-corrected-precipitation-over.html">MERRA-2 precipitation over Australia</a>.</p>
+
+<p><strong>Bias.</strong> We don&rsquo;t choose what to check by who wrote it or where they work. Papers come from a fixed list of the most-cited climate papers, ranked and frozen before any of them was read. Datasets and software are chosen because they are widely used. <a href="/about.html#selection">How we choose what to check</a>.</p>
+
+<p>Each entry in the <a href="/">register</a> shows its current status.</p>
+</div></main>
+<footer class="site"><div class="wrap">Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, School of Meteorology, University of Oklahoma. Content CC BY 4.0; code MIT. Corrections to our own entries are made openly and dated. · <a href="/policies.html">Policies and privacy</a> · <a href="/updates.html">Site updates</a> · <a href="/stats.html">Site statistics</a> · <a href="/report.html">Write to us</a> · <a href="/subscribe.html">Monthly email update</a></div></footer>
+</body></html>

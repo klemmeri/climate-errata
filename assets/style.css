@@ -113,3 +113,5 @@ a.pill.sig,.pill.sig{font-size:14.5px;padding:3px 11px;border-color:var(--line)}
 .howpick h2{font-size:19px;margin:0 0 8px}
 .howpick p{margin:0 0 8px;font-size:16px}
 .howpick p:last-child{margin-bottom:0}
+
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}

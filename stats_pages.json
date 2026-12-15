@@ -260,6 +260,10 @@
 "title": "PCMDI Metrics Package (CMIP benchmarking): rms_xyt redefined in the xCDAT port"
 },
 {
+"path": "/entries/purevjav-et-al-2025-science.html",
+"title": "Purevjav et al. 2025, Science (Mongolian rangelands: the decadal herd-size estimate picked up lagged NDVI; the corrected estimate is near zero and imprecise): The paper predicts June herd size in a first stage that includes the previous year's NDVI"
+},
+{
 "path": "/entries/pyextremes-gaps.html",
 "title": "pyextremes: missing data biased return values low"
 },

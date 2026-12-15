@@ -1140,5 +1140,22 @@
   "C": 1,
   "basis": "The paper's central premise, a change in the link, is not shown to stand out from sampling variability, but the published numbers are not wrong (S1); J. Climate paper, specialist readership (R1); the mechanism analysis is untested here and the authors have not rerun the test (C1)",
   "sd": "2026-12-12"
+ },
+ {
+  "row": 101,
+  "area": "Paper",
+  "target": "Purevjav et al. 2025, Science (Mongolian rangelands: the decadal herd-size estimate picked up lagged NDVI; the corrected estimate is near zero and imprecise)",
+  "link": "https://doi.org/10.1126/science.adn0005",
+  "doi": null,
+  "found": "The paper predicts June herd size in a first stage that includes the previous year's NDVI. The main second-stage regressions leave lagged NDVI out, so it works as an extra instrument. In the year-on-year regressions this makes little difference (Table S19, col. 6: −0.042 with the lag removed, −0.043 published). In the 10-year long differences it matters, because each five-year window of lagged NDVI shares four years with the window of the outcome. Table S37, col. 6 reports 0.036. Recomputed by the authors, the estimate is −0.007 (se 0.027) on the full sample with lagged NDVI removed from the first stage, −0.023 (0.026) on 7,074 soum-periods with the lag taken as the year before each window, and 0.006 (0.027) on 6,712 soum-periods with the lag taken as the five-year mean before each window, the specification in the correction requested from Science. We also noted that the Supplementary text calls the lagged-NDVI coefficient insignificant while giving p-values of 0.00–0.01. The authors found that those numbers are coefficient magnitudes, not p-values.",
+  "verdict": "Real error (lagged NDVI acting as an extra instrument in the decadal estimate), plus a standard-error error found by the authors; correction requested from Science",
+  "outcome": "Acknowledged",
+  "reported": "Email to the corresponding author, 25 Nov 2026. He replied on behalf of all authors on 13 Dec 2026, gave permission to publish the reply, asked Science for a correction (submitted 15 Dec 2026) and agreed this entry text on 15 Dec 2026",
+  "date": "2026-12-15",
+  "S": 1,
+  "R": 2,
+  "C": 2,
+  "basis": "The decadal herd-size estimate moves from 0.036 to between −0.023 and 0.006 and its standard error doubles, but the climate result stands (S1); Science paper (R2); the authors have asked Science to correct the paper, including the abstract wording and all second-stage standard errors (C2)",
+  "sd": "2026-11-25"
  }
 ]

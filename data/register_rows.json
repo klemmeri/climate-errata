@@ -1157,5 +1157,29 @@
   "C": 2,
   "basis": "The decadal herd-size estimate moves from 0.036 to between −0.023 and 0.006 and its standard error doubles, but the climate result stands (S1); Science paper (R2); the authors have asked Science to correct the paper, including the abstract wording and all second-stage standard errors (C2)",
   "sd": "2026-11-25"
+ },
+ {
+  "row": 102,
+  "area": "Code",
+  "target": "esd trend.coef and trend.err (trend per decade)",
+  "link": "https://github.com/metno/esd/issues/277",
+  "doi": null,
+  "found": "The trend functions assumed one value per year: they counted time steps and multiplied by 10, so for monthly or daily series the \"per decade\" trend was really per 10 time steps. For a series rising exactly 2.0 per decade, annual data gave 2.0 but monthly data gave 0.167 and daily data 0.0055. The error carried into trend(..., result = \"coef\") and into map(FUN = \"trend\") and map.station(FUN = \"trend\"), whose maps are labeled \"/decade\". The package's own documented example maps a monthly temperature trend.",
+  "verdict": "Real error",
+  "outcome": "Fixed (esd 1.11.34)",
+  "reported": "GitHub #277, 15 Dec 2026. The maintainer, Rasmus Benestad (MET Norway), fixed it on 16 Dec 2026 in commit 03e7451",
+  "date": "2026-12-16",
+  "S": 2,
+  "R": 1,
+  "C": 1,
+  "basis": "Monthly and daily trends wrong by a factor of 12 or about 365 (S2); esd is used mainly by MET Norway and collaborators, and only monthly or daily series are affected (R1); no published result has been rerun (C1)",
+  "sd": "2026-12-15",
+  "fix": {
+   "date": "2026-12-16",
+   "fixed_in": "Commit 03e7451, esd 1.11.34 on GitHub (esd is installed from GitHub; it has no newer tagged release)",
+   "fixed_in_url": "https://github.com/metno/esd/commit/03e74515570b689491532bad2f701bca69bc434d",
+   "affected": "Versions before 1.11.34",
+   "scope": "Forward only. Trends computed from monthly or daily series with earlier versions are not corrected; reinstall from GitHub. We tested 1.11.34: annual, monthly and daily series all give 2.0 per decade, and multi-column input works."
+  }
  }
 ]

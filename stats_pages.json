@@ -164,6 +164,10 @@
 "title": "eofs / xeofs (EOF analysis)"
 },
 {
+"path": "/entries/esd-trend-coef-and-trend-err.html",
+"title": "esd trend.coef and trend.err (trend per decade)"
+},
+{
 "path": "/entries/geocat-comp-gradient.html",
 "title": "GeoCAT-comp gradient(): Outputs in reverse of documented order"
 },

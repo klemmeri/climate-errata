@@ -1475,6 +1475,28 @@
   "topics": []
  },
  {
+  "id": "esd-trend-coef-and-trend-err",
+  "title": "esd trend.coef and trend.err (trend per decade)",
+  "target": "esd trend.coef and trend.err (trend per decade)",
+  "type": "code",
+  "status": "fixed",
+  "status_label": "Fixed (esd 1.11.34)",
+  "status_text": "Fixed (esd 1.11.34)",
+  "significance": "Medium",
+  "reported": "2026-12-15",
+  "updated": "2026-11-22",
+  "summary": "The trend functions assumed one value per year: they counted time steps and multiplied by 10, so for monthly or daily series the \"per decade\" trend was really per 10 time steps. For a series rising exactly 2.0 per decade, annual data gave 2.0 but monthly data gave 0.167 and daily data 0.0055. The error carried into trend(..., result = \"coef\") and into map(FUN = \"trend\") and map.station(FUN = \"trend\"), whose maps are labeled \"/decade\". The package's own documented example maps a monthly temperature trend.",
+  "verdict": "Real error",
+  "about": "esd is MET Norway's R package for empirical-statistical downscaling and climate analysis. Its trend functions give the linear trend of a station or gridded series.",
+  "dispute": "",
+  "fixed": "2026-12-16",
+  "target_doi": "",
+  "dois": [],
+  "topics": [
+   "tools"
+  ]
+ },
+ {
   "id": "pyextremes-gaps",
   "title": "pyextremes: missing data biased return values low",
   "target": "pyextremes (Python extreme-value analysis library), v2.6.1",

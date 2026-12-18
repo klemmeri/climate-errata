@@ -1519,6 +1519,28 @@
   ]
  },
  {
+  "id": "mpas-analysis-sea-ice-mean-thickness",
+  "title": "MPAS-Analysis sea-ice mean thickness and snow depth",
+  "target": "MPAS-Analysis sea-ice mean thickness and snow depth",
+  "type": "code",
+  "status": "fixed",
+  "status_label": "Fixed (PR #1170)",
+  "status_text": "Fixed (PR #1170)",
+  "significance": "Medium",
+  "reported": "2026-12-15",
+  "updated": "2026-11-22",
+  "summary": "In the sea-ice time series, the hemispheric \"mean thickness\" and \"mean snow depth\" were the hemisphere's total ice or snow volume divided by the area of the whole global mesh, not by the ice-covered area. That makes them about 25 times too small: for a typical Arctic March, 0.055 m instead of about 1.4 m. The plots and the cached time-series files carried the wrong values.",
+  "verdict": "Real error",
+  "about": "MPAS-Analysis is the analysis and plotting package for the ocean and sea-ice components of the E3SM climate model (MPAS-Ocean and MPAS-Seaice). Its sea-ice time series show hemispheric ice area, volume, mean thickness and snow depth.",
+  "dispute": "",
+  "fixed": "2026-12-17",
+  "target_doi": "",
+  "dois": [],
+  "topics": [
+   "tools"
+  ]
+ },
+ {
   "id": "pyextremes-gaps",
   "title": "pyextremes: missing data biased return values low",
   "target": "pyextremes (Python extreme-value analysis library), v2.6.1",

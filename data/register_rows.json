@@ -1205,5 +1205,29 @@
    "affected": "Versions before commit be6010e",
    "scope": "Forward only. Movement speeds and directions computed on lat/lon grids with earlier versions are not corrected. We read the new code: each feature's displacement is now converted with separate east and north grid-step vectors averaged over its pixels, which removes the bias; we did not run it."
   }
+ },
+ {
+  "row": 104,
+  "area": "Code",
+  "target": "MPAS-Analysis sea-ice mean thickness and snow depth",
+  "link": "https://github.com/MPAS-Dev/MPAS-Analysis/issues/1169",
+  "doi": null,
+  "found": "In the sea-ice time series, the hemispheric \"mean thickness\" and \"mean snow depth\" were the hemisphere's total ice or snow volume divided by the area of the whole global mesh, not by the ice-covered area. That makes them about 25 times too small: for a typical Arctic March, 0.055 m instead of about 1.4 m. The plots and the cached time-series files carried the wrong values.",
+  "verdict": "Real error",
+  "outcome": "Fixed (PR #1170)",
+  "reported": "GitHub #1169, 15 Dec 2026. The maintainer, Xylar Asay-Davis, fixed it on 17 Dec 2026 in pull request #1170 and closed the issue",
+  "date": "2026-12-17",
+  "S": 2,
+  "R": 1,
+  "C": 1,
+  "basis": "Values about 25 times too small (S2); MPAS-Analysis is the analysis package of the E3SM ocean and sea-ice components, used mainly by E3SM developers (R1); no published result has been rerun (C1)",
+  "sd": "2026-12-15",
+  "fix": {
+   "date": "2026-12-17",
+   "fixed_in": "Pull request #1170 (merge commit 5a47931) on the main branch",
+   "fixed_in_url": "https://github.com/MPAS-Dev/MPAS-Analysis/pull/1170",
+   "affected": "Versions before PR #1170",
+   "scope": "Forward, and old caches too. Mean thickness and snow depth are now total volume divided by total ice area (the CMIP6 definition of sea-ice thickness), using the same mask as the volumes. The values are recomputed from cached totals, so time-series cache files from earlier versions are corrected on the next run. Plots made before the fix are not. We read the change; we did not run it."
+  }
  }
 ]

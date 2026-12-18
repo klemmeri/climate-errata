@@ -196,6 +196,14 @@
 "title": "hydroeval non-parametric KGE: Tied values (zero flows) ranked by time order, biasing KGE_NP for intermittent rivers"
 },
 {
+"path": "/entries/hydrostats-crps-hersbach.html",
+"title": "Hydrostats crps_hersbach (ties between observation and ensemble members)"
+},
+{
+"path": "/entries/hydrostats-ens-brier-and-auroc.html",
+"title": "Hydrostats ens_brier and auroc (missing values)"
+},
+{
 "path": "/entries/ibtracs-tropical-cyclone-archive.html",
 "title": "IBTrACS tropical cyclone archive: Provisional seasons run low with blank WMO winds"
 },

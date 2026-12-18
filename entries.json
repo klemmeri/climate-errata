@@ -1541,6 +1541,50 @@
   ]
  },
  {
+  "id": "hydrostats-crps-hersbach",
+  "title": "Hydrostats crps_hersbach (ties between observation and ensemble members)",
+  "target": "Hydrostats crps_hersbach (ties between observation and ensemble members)",
+  "type": "code",
+  "status": "fixed",
+  "status_label": "Fixed (Hydrostats 2.0.1)",
+  "status_text": "Fixed (Hydrostats 2.0.1)",
+  "significance": "Medium",
+  "reported": "2026-12-12",
+  "updated": "2026-11-22",
+  "summary": "crps_hersbach used strict comparisons for the three interval rules, so when the observation equalled an ensemble member at either end of an interval none of the rules applied and that interval's contribution was lost. For an observation of 0 with members [0, 10] it returned a CRPS of 0 instead of 2.5, so this forecast scored better than [1, 1] (CRPS 1.0). Ties like this are common with precipitation, where the observation and several members are often exactly 0. The package's ens_crps function was correct.",
+  "verdict": "Real error",
+  "about": "Hydrostats is a Python package from Brigham Young University for checking hydrological and ensemble forecasts against observations, with dozens of error metrics and ensemble scores such as CRPS, the Brier score and ROC area.",
+  "dispute": "",
+  "fixed": "2026-12-18",
+  "target_doi": "",
+  "dois": [],
+  "topics": [
+   "tools"
+  ]
+ },
+ {
+  "id": "hydrostats-ens-brier-and-auroc",
+  "title": "Hydrostats ens_brier and auroc (missing values)",
+  "target": "Hydrostats ens_brier and auroc (missing values)",
+  "type": "code",
+  "status": "fixed",
+  "status_label": "Fixed (Hydrostats 2.0.1)",
+  "status_text": "Fixed (Hydrostats 2.0.1)",
+  "significance": "Medium",
+  "reported": "2026-12-12",
+  "updated": "2026-11-22",
+  "summary": "ens_brier and auroc converted observations and members to events before looking for missing values. Because NaN > threshold is False, a missing observation became a valid non-event and was kept; +inf became an event and -inf a non-event. The documentation says such rows are removed. In a synthetic test where the observation was missing in the 40 cases with the highest ensemble means (of 400), ens_brier gave 0.099 over all 400 rows, with no warning, against 0.035 on the 360 complete cases; auroc gave 0.88 against 0.97. With gaps spread evenly the difference is small.",
+  "verdict": "Real error",
+  "about": "Hydrostats is a Python package from Brigham Young University for checking hydrological and ensemble forecasts against observations, with dozens of error metrics and ensemble scores such as CRPS, the Brier score and ROC area.",
+  "dispute": "",
+  "fixed": "2026-12-18",
+  "target_doi": "",
+  "dois": [],
+  "topics": [
+   "tools"
+  ]
+ },
+ {
   "id": "pyextremes-gaps",
   "title": "pyextremes: missing data biased return values low",
   "target": "pyextremes (Python extreme-value analysis library), v2.6.1",

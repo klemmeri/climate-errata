@@ -1229,5 +1229,53 @@
    "affected": "Versions before PR #1170",
    "scope": "Forward, and old caches too. Mean thickness and snow depth are now total volume divided by total ice area (the CMIP6 definition of sea-ice thickness), using the same mask as the volumes. The values are recomputed from cached totals, so time-series cache files from earlier versions are corrected on the next run. Plots made before the fix are not. We read the change; we did not run it."
   }
+ },
+ {
+  "area": "Code",
+  "doi": null,
+  "verdict": "Real error",
+  "outcome": "Fixed (Hydrostats 2.0.1)",
+  "date": "2026-12-18",
+  "sd": "2026-12-12",
+  "row": 105,
+  "target": "Hydrostats crps_hersbach (ties between observation and ensemble members)",
+  "link": "https://github.com/BYU-Hydroinformatics/Hydrostats/issues/66",
+  "found": "crps_hersbach used strict comparisons for the three interval rules, so when the observation equalled an ensemble member at either end of an interval none of the rules applied and that interval's contribution was lost. For an observation of 0 with members [0, 10] it returned a CRPS of 0 instead of 2.5, so this forecast scored better than [1, 1] (CRPS 1.0). Ties like this are common with precipitation, where the observation and several members are often exactly 0. The package's ens_crps function was correct.",
+  "reported": "GitHub #66, 12 Dec 2026. The maintainer fixed it in pull request #69 and released it in Hydrostats 2.0.1 on PyPI on 18 Dec 2026",
+  "S": 2,
+  "R": 0,
+  "C": 1,
+  "basis": "Wrong score whenever the observation ties a member, enough to reverse a comparison (S2); the function is marked experimental and Hydrostats has moderate use (R0); no published result has been rerun (C1)",
+  "fix": {
+   "date": "2026-12-18",
+   "fixed_in": "Hydrostats 2.0.1 (commit 7de7101, PR #69)",
+   "fixed_in_url": "https://github.com/BYU-Hydroinformatics/Hydrostats/commit/7de7101",
+   "affected": "Versions before 2.0.1",
+   "scope": "Forward only; upgrade with pip install -U hydrostats. We read the fix: ties at either end of an interval now count, and a regression test checks seven cases against the empirical CRPS, including the ones in our report. We did not run it."
+  }
+ },
+ {
+  "area": "Code",
+  "doi": null,
+  "verdict": "Real error",
+  "outcome": "Fixed (Hydrostats 2.0.1)",
+  "date": "2026-12-18",
+  "sd": "2026-12-12",
+  "row": 106,
+  "target": "Hydrostats ens_brier and auroc (missing values)",
+  "link": "https://github.com/BYU-Hydroinformatics/Hydrostats/issues/67",
+  "found": "ens_brier and auroc converted observations and members to events before looking for missing values. Because NaN > threshold is False, a missing observation became a valid non-event and was kept; +inf became an event and -inf a non-event. The documentation says such rows are removed. In a synthetic test where the observation was missing in the 40 cases with the highest ensemble means (of 400), ens_brier gave 0.099 over all 400 rows, with no warning, against 0.035 on the 360 complete cases; auroc gave 0.88 against 0.97. With gaps spread evenly the difference is small.",
+  "reported": "GitHub #67, 12 Dec 2026. The maintainer fixed it in pull request #68 and released it in Hydrostats 2.0.1 on PyPI on 18 Dec 2026",
+  "S": 2,
+  "R": 0,
+  "C": 1,
+  "basis": "Invalid rows kept as valid cases, changing scores substantially when gaps fall in events (S2); Hydrostats has moderate use (R0); no published result has been rerun (C1)",
+  "fix": {
+   "date": "2026-12-18",
+   "fixed_in": "Hydrostats 2.0.1 (commit 7772f20, PR #68)",
+   "fixed_in_url": "https://github.com/BYU-Hydroinformatics/Hydrostats/commit/7772f20",
+   "affected": "Versions before 2.0.1 (the same order of operations is in 1.0.0)",
+   "scope": "Forward only; upgrade with pip install -U hydrostats. We read the fix: rows with NaN or infinite values are now removed before thresholding. We did not run it."
+  }
  }
 ]

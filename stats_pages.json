@@ -272,6 +272,10 @@
 "title": "pyextremes: missing data biased return values low"
 },
 {
+"path": "/entries/pyflextrkr-movement-speed-on-lat-lon.html",
+"title": "PyFLEXTRKR movement speed on lat/lon grids"
+},
+{
 "path": "/entries/pymannkendall.html",
 "title": "pyMannKendall (Python): Yue–Wang test default rejects ~47% of pure-noise series at the 5% level"
 },

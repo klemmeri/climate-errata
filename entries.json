@@ -1497,6 +1497,28 @@
   ]
  },
  {
+  "id": "pyflextrkr-movement-speed-on-lat-lon",
+  "title": "PyFLEXTRKR movement speed on lat/lon grids",
+  "target": "PyFLEXTRKR movement speed on lat/lon grids",
+  "type": "code",
+  "status": "fixed",
+  "status_label": "Fixed (PR #161)",
+  "status_text": "Fixed (PR #161)",
+  "significance": "Medium",
+  "reported": "2026-12-12",
+  "updated": "2026-11-22",
+  "summary": "Storm movement was converted from grid steps to kilometres with one pixel length for both the east-west and north-south directions (the square root of the mean pixel area, or a fixed pixel radius). On a regular lat/lon grid an east-west step is shorter than a north-south step by the cosine of latitude, so at mid-latitudes zonal speeds came out too high and meridional speeds too low. For 0.1° data at 40° the error was +14% in x and -12% in y (+32% and -24% at 55°); a system moving northeast at 40° came out about 7° too zonal. The tropics were almost unaffected.",
+  "verdict": "Real error",
+  "about": "PyFLEXTRKR is the PNNL storm tracker behind the global mesoscale convective system (MCS) databases. Besides finding and tracking storms, it reports how fast and in which direction each one moves.",
+  "dispute": "",
+  "fixed": "2026-12-17",
+  "target_doi": "",
+  "dois": [],
+  "topics": [
+   "tools"
+  ]
+ },
+ {
   "id": "pyextremes-gaps",
   "title": "pyextremes: missing data biased return values low",
   "target": "pyextremes (Python extreme-value analysis library), v2.6.1",

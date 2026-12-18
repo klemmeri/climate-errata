@@ -62,5 +62,6 @@
  "97": "This paper links heatwaves since 2000 to the emissions of the largest fossil-fuel and cement producers (the \"carbon majors\") and estimates how much each company's emissions made individual heatwaves more likely.",
  "98": "This paper fits global sea-surface temperature to a geomagnetic index of solar activity (the aa index) and to CO2, and concludes that the Sun explains part of past warming and that the climate's sensitivity to CO2 is at the low end of IPCC estimates.",
  "99": "regionmask is a Python package that builds masks for geographic regions (countries, IPCC reference regions and similar) on model and observation grids, so values can be averaged region by region. Its mask_3D_frac_approx function gives the fraction of each grid cell that lies inside each region.",
- "102": "esd is MET Norway's R package for empirical-statistical downscaling and climate analysis. Its trend functions give the linear trend of a station or gridded series."
+ "102": "esd is MET Norway's R package for empirical-statistical downscaling and climate analysis. Its trend functions give the linear trend of a station or gridded series.",
+ "103": "PyFLEXTRKR is the PNNL storm tracker behind the global mesoscale convective system (MCS) databases. Besides finding and tracking storms, it reports how fast and in which direction each one moves."
 }

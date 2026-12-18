@@ -1181,5 +1181,29 @@
    "affected": "Versions before 1.11.34",
    "scope": "Forward only. Trends computed from monthly or daily series with earlier versions are not corrected; reinstall from GitHub. We tested 1.11.34: annual, monthly and daily series all give 2.0 per decade, and multi-column input works."
   }
+ },
+ {
+  "row": 103,
+  "area": "Code",
+  "target": "PyFLEXTRKR movement speed on lat/lon grids",
+  "link": "https://github.com/FlexTRKR/PyFLEXTRKR/issues/155",
+  "doi": null,
+  "found": "Storm movement was converted from grid steps to kilometres with one pixel length for both the east-west and north-south directions (the square root of the mean pixel area, or a fixed pixel radius). On a regular lat/lon grid an east-west step is shorter than a north-south step by the cosine of latitude, so at mid-latitudes zonal speeds came out too high and meridional speeds too low. For 0.1° data at 40° the error was +14% in x and -12% in y (+32% and -24% at 55°); a system moving northeast at 40° came out about 7° too zonal. The tropics were almost unaffected.",
+  "verdict": "Real error",
+  "outcome": "Fixed (PR #161)",
+  "reported": "GitHub #155, 12 Dec 2026. The maintainer, Zhe Feng (PNNL), fixed it on 17 Dec 2026 in pull request #161 (commit be6010e) and closed the issue",
+  "date": "2026-12-17",
+  "S": 1,
+  "R": 2,
+  "C": 1,
+  "basis": "Systematic latitude-dependent bias of 10-30% in movement speed and direction at mid-latitudes, a secondary output (S1); PyFLEXTRKR is behind the global MCS databases and many storm-tracking studies (R2); no published result has been rerun (C1)",
+  "sd": "2026-12-12",
+  "fix": {
+   "date": "2026-12-17",
+   "fixed_in": "Commit be6010e (PR #161) on the main branch",
+   "fixed_in_url": "https://github.com/FlexTRKR/PyFLEXTRKR/commit/be6010e284cefa5eb88d24c2fae7c9deb66aa2e7",
+   "affected": "Versions before commit be6010e",
+   "scope": "Forward only. Movement speeds and directions computed on lat/lon grids with earlier versions are not corrected. We read the new code: each feature's displacement is now converted with separate east and north grid-step vectors averaged over its pixels, which removes the bias; we did not run it."
+  }
  }
 ]

@@ -67,5 +67,13 @@
  "104": "MPAS-Analysis is the analysis and plotting package for the ocean and sea-ice components of the E3SM climate model (MPAS-Ocean and MPAS-Seaice). Its sea-ice time series show hemispheric ice area, volume, mean thickness and snow depth.",
  "105": "Hydrostats is a Python package from Brigham Young University for checking hydrological and ensemble forecasts against observations, with dozens of error metrics and ensemble scores such as CRPS, the Brier score and ROC area.",
  "106": "Hydrostats is a Python package from Brigham Young University for checking hydrological and ensemble forecasts against observations, with dozens of error metrics and ensemble scores such as CRPS, the Brier score and ROC area.",
- "107": "satpy is an open-source Python library from the Pytroll community that reads and processes data from weather and Earth-observation satellites, including the sun and satellite viewing angles used in corrections and image products."
+ "107": "satpy is an open-source Python library from the Pytroll community that reads and processes data from weather and Earth-observation satellites, including the sun and satellite viewing angles used in corrections and image products.",
+ "108": "A Nature paper on 3,049 Northern Hemisphere catchments that asks how the timing of streamflow through the year responds as less of the precipitation falls as snow.",
+ "109": "netCDF4-python is the Python library from Unidata for reading and writing netCDF, the file format used for most climate and weather data.",
+ "110": "xhydro is an open-source Python package from the Ouranos consortium and partners in Quebec for hydrological modeling and analysis.",
+ "111": "pyrtlib is a Python package that simulates the microwave radiation seen by ground-based and satellite radiometers from atmospheric profiles.",
+ "112": "pygeogrids is a Python package from TU Wien for working with the grids used by satellite products such as soil moisture.",
+ "113": "pyTSEB is a Python package that estimates evaporation and heat fluxes from land-surface temperature with the two-source energy balance model.",
+ "114": "Meteostat is a free service and Python library that supplies historical weather station data, much of it from NOAA.",
+ "115": "xCDAT is a Python package, supported by the US Department of Energy, for averaging and regridding climate model output."
 }

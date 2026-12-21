@@ -577,7 +577,7 @@
   {
    "side": "mainstream",
    "outcome": "withauthors",
-   "count": 49
+   "count": 48
   },
   {
    "side": "mainstream",
@@ -1297,6 +1297,14 @@
    "outcome": "nomaterial",
    "checked": "2026-11-17",
    "note": "The paper uses NOAA's hourly precipitation data (HPD), which has a step at each gauge's switch to digital recording (register row 43). Coarsening each hour to whole tenths of an inch, as the paper does, removes that step at these stations (annual maximum 1-hour totals change by −2.0%, not significant, against +9.9% with cumulative rounding). Its 2000 start year sits near a dry minimum: with a fixed 2000 start the median increase is significant against a year-shuffle null (p = 0.013), but allowing any start year from 1990 to 2006 gives p = 0.067. The paper already treats the trend with caution."
+  },
+  {
+   "cite": "Han et al. 2024, Nature",
+   "topic": "Streamflow timing as snowfall declines",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-11-22",
+   "entry": "/entries/han-et-al-2024-nature.html"
   }
  ],
  "other_since": "early November 2026",

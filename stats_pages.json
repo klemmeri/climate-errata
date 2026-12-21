@@ -192,6 +192,10 @@
 "title": "Hamed–Rao test default (pyMannKendall, modifiedmk): About 2× the nominal false-positive rate on white noise"
 },
 {
+"path": "/entries/han-et-al-2024-nature.html",
+"title": "Han et al. 2024, Nature (streamflow timing and snow: the later streamflow in low-snow catchments comes mainly from precipitation timing, not from snow loss): A catchment's snowfall fraction changes for two reasons"
+},
+{
 "path": "/entries/hugonnet-et-al-2021-nature.html",
 "title": "Hugonnet et al. 2021, Nature (accelerated global glacier mass loss, 2000–2019)"
 },
@@ -244,6 +248,10 @@
 "title": "martinvonk/SPEI (Python): prob_zero=True counts zeros twice, biasing SPI high"
 },
 {
+"path": "/entries/meteostat-daily-data.html",
+"title": "Meteostat daily data (NOAA quality flags dropped): NOAA marks suspect values in its daily station archive (GHCN-Daily) with a quality flag"
+},
+{
 "path": "/entries/metpy-vorticity-divergence.html",
 "title": "MetPy vorticity/divergence: Map-factor error grows toward the poles (~10,000× at pole rows)"
 },
@@ -262,6 +270,10 @@
 {
 "path": "/entries/ncar-mmm-physics-kim-tofd-option.html",
 "title": "NCAR MMM-physics (WRF/MPAS) KIM TOFD option: Friction velocity 28–41% high"
+},
+{
+"path": "/entries/netcdf4-python-byte-variables-without-a.html",
+"title": "netCDF4-python byte variables without a fill value"
 },
 {
 "path": "/entries/nikolov-zeller-2024-geomatics.html",
@@ -292,8 +304,20 @@
 "title": "PyFLEXTRKR movement speed on lat/lon grids"
 },
 {
+"path": "/entries/pygeogrids-meridian-radius-of-curvature.html",
+"title": "pygeogrids meridian radius of curvature (EllM): GeodeticDatum.EllM returns the radius of curvature of the Earth along a meridian"
+},
+{
 "path": "/entries/pymannkendall.html",
 "title": "pyMannKendall (Python): Yue–Wang test default rejects ~47% of pure-noise series at the 5% level"
+},
+{
+"path": "/entries/pyrtlib-era5-reader-and-pressure-height.html",
+"title": "pyrtlib ERA5 reader and pressure-height conversion: Two errors"
+},
+{
+"path": "/entries/pytseb-sun-angles.html",
+"title": "pyTSEB sun angles (equation of time): calc_sun_angles works out where the sun is from the date, time and place"
 },
 {
 "path": "/entries/quilcaille-et-al-2025-nature.html",
@@ -340,6 +364,10 @@
 "title": "wrf-python updraft helicity: Divides by the map factor instead of multiplying (bias 1/m²)"
 },
 {
+"path": "/entries/xcdat-custom-seasons-that-cross-the.html",
+"title": "xCDAT custom seasons that cross the year end"
+},
+{
 "path": "/entries/xcdat-seasonal-averages.html",
 "title": "xCDAT seasonal averages: Dropping incomplete seasons fails, or silently keeps partial DJF, for daily data"
 },
@@ -354,6 +382,10 @@
 {
 "path": "/entries/xesmf-conservative-regridding.html",
 "title": "xESMF conservative regridding: Polar rows corrupted for pole-centered grids (ERA5, MERRA-2, JRA-55)"
+},
+{
+"path": "/entries/xhydro-high-flow-and-low-flow.html",
+"title": "xhydro high-flow and low-flow errors"
 },
 {
 "path": "/entries/xsdba-xclim-sdba-qdm-bias-adjustment.html",

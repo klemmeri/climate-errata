@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><link rel="canonical" href="https://climateerrata.org/entries/pytseb-sun-angles.html">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>pyTSEB sun angles (equation of time): calc_sun_angles works out where the sun is from the date, time and place — Climate Errata</title>
+<meta name="description" content="Fixed (pyTSEB 2.5.6). calc_sun_angles works out where the sun is from the date, time and place. Its correction for the equation of time (the difference…">
+<link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
+<body>
+<header class="site"><div class="banner"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><path d="M7 27 L13 22 L18 25 L24 15 L29 18 L34 10" fill="none" stroke="#7cc4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 31 L34 31" stroke="currentColor" stroke-opacity=".35" stroke-width="1.6"/><circle cx="24" cy="15" r="5.2" fill="none" stroke="#f4c26b" stroke-width="2.4"/><path d="M27.8 18.8 L31.5 22.5" stroke="#f4c26b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="bt"><span class="bn">Climate Errata</span><span class="tag">Independent, reproducible checks of weather, climate and environmental papers, datasets and code</span><span class="sub">Every finding is tested, sent to the authors or producers first, and recorded openly with code to check it<span class="by"> · Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, University of Oklahoma</span></span></span></a></div></div>
+<nav class="site"><div class="wrap"><a href="/">Register</a><a href="/topics/">Topics</a><a href="/checked.html">What we checked</a><a href="/recommendations.html">Method recommendations</a><a href="/predictions.html">Did it come true?</a><a href="/classics.html">Does it still hold?</a><a href="/records.html">How the record changed</a><a href="/datasets/">Datasets</a><a href="/search.html">Search</a><a href="/doi.html">Discuss a DOI</a><a href="/report.html">Write to us</a><a href="/about.html">How it works</a><a href="/policies.html">Policies</a><a href="/updates.html">Updates</a><a href="https://github.com/klemmeri/climate-errata/discussions">Discussions</a><a href="/subscribe.html">Subscribe</a></div></nav></header>
+
+<main><div class="wrap">
+<p class="meta"><a href="/">← Register</a></p>
+<h1>pyTSEB sun angles (equation of time)</h1>
+<div class="meta"><span class="pill status st-fixed">Fixed (pyTSEB 2.5.6)</span><span class="pill type">code</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: Medium</a></div>
+<h2>What it is</h2>
+<p>pyTSEB is a Python package that estimates evaporation and heat fluxes from land-surface temperature with the two-source energy balance model.</p>
+<h2>Finding</h2>
+<p>calc_sun_angles works out where the sun is from the date, time and place. Its correction for the equation of time (the difference between clock time and sun time over the year) used the sun&#x27;s declination where it needed the angle for the day of the year. The time was off by up to 18 minutes. At 40°N at 08 UTC, over every day of 2025, the sun&#x27;s zenith angle was wrong by 1.80° on average compared with a reference calculation. After the fix it is 0.29°. The function matters only when users don&#x27;t supply their own sun angles.</p>
+
+<table class="facts">
+<tr><th>Verdict</th><td>Real error</td></tr>
+<tr><th>Significance</th><td><strong>Medium</strong> (Size 1 · Reach 1 · Consequence 1 = 3 of 6)<div class="meta" style="margin-top:4px">Basis: Sun angle wrong by up to about 3° in our test; the effect on evaporation estimates was not tested (S1); a standard package for this type of energy-balance model (R1, est.); fixed by the developer, no published result has been rerun (C1)</div></td></tr>
+<tr><th>Outcome</th><td>Fixed (pyTSEB 2.5.6)</td></tr>
+<tr><th>Fixed on</th><td>2026-12-14</td></tr><tr><th>Fixed in</th><td><a href="https://github.com/hectornieto/pyTSEB/commit/ceff89d7d4d4be96e6559a320414645b310f3e90">pyTSEB 2.5.6 (commit ceff89d)</a></td></tr><tr><th>Affected versions</th><td>Version 2.5.5; earlier versions not checked</td></tr><tr><th>Is the fix retroactive?</th><td>Forward only. We ran the function from 2.5.5 and 2.5.6 against the solar position algorithm in pvlib.</td></tr>
+<tr><th>Where reported</th><td>GitHub #71, 13 Dec 2026. The maintainer, Héctor Nieto, fixed it on 14 Dec 2026<br><a href="https://github.com/hectornieto/pyTSEB/issues/71">https://github.com/hectornieto/pyTSEB/issues/71</a></td></tr>
+<tr><th>Date</th><td>2026-12-21</td></tr>
+</table>
+<p class="meta">A fuller write-up, with the evidence and reproduction code, will be added to this page. Questions and corrections are welcome below.</p>
+<section id="affected" data-entry="pytseb-sun-angles"></section><script src="/assets/affected.js" defer></script>
+<section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=pyTSEB%20sun%20angles%20%28equation%20of%20time%29">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>
+<section class="comments"><h2>Discussion</h2><p class="meta" style="display:block">Questions and discussion are welcome: ask other readers, the authors or the maintainer. Authors and developers are especially welcome to reply. Comments use GitHub Discussions (sign in with GitHub). No GitHub account? <a href="/report.html">Write to us</a>.</p>
+<div class="policy"><b>Found a new error?</b> Please tell the authors or data producers first, or <a href="/report.html">report it to us privately</a>. New error claims posted here may be hidden until the responsible party has been contacted. <a href="/about.html#posting">Posting policy</a></div>
+
+<script src="https://giscus.app/client.js" data-repo="klemmeri/climate-errata" data-repo-id="R_kgDOV30cyQ" data-category="Announcements" data-category-id="DIC_kwDOV30cyc4DLu90" data-mapping="pathname" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="preferred_color_scheme" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script></section>
+</div></main>
+<footer class="site"><div class="wrap">Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, School of Meteorology, University of Oklahoma. Content CC BY 4.0; code MIT. Corrections to our own entries are made openly and dated. · <a href="/policies.html">Policies and privacy</a> · <a href="/updates.html">Site updates</a> · <a href="/stats.html">Site statistics</a> · <a href="/report.html">Write to us</a> · <a href="/subscribe.html">Monthly email update</a></div></footer>
+</body></html>

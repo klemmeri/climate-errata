@@ -66,5 +66,6 @@
  "103": "PyFLEXTRKR is the PNNL storm tracker behind the global mesoscale convective system (MCS) databases. Besides finding and tracking storms, it reports how fast and in which direction each one moves.",
  "104": "MPAS-Analysis is the analysis and plotting package for the ocean and sea-ice components of the E3SM climate model (MPAS-Ocean and MPAS-Seaice). Its sea-ice time series show hemispheric ice area, volume, mean thickness and snow depth.",
  "105": "Hydrostats is a Python package from Brigham Young University for checking hydrological and ensemble forecasts against observations, with dozens of error metrics and ensemble scores such as CRPS, the Brier score and ROC area.",
- "106": "Hydrostats is a Python package from Brigham Young University for checking hydrological and ensemble forecasts against observations, with dozens of error metrics and ensemble scores such as CRPS, the Brier score and ROC area."
+ "106": "Hydrostats is a Python package from Brigham Young University for checking hydrological and ensemble forecasts against observations, with dozens of error metrics and ensemble scores such as CRPS, the Brier score and ROC area.",
+ "107": "satpy is an open-source Python library from the Pytroll community that reads and processes data from weather and Earth-observation satellites, including the sun and satellite viewing angles used in corrections and image products."
 }

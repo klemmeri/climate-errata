@@ -1277,5 +1277,29 @@
    "affected": "Versions before 2.0.1 (the same order of operations is in 1.0.0)",
    "scope": "Forward only; upgrade with pip install -U hydrostats. We read the fix: rows with NaN or infinite values are now removed before thresholding. We did not run it."
   }
+ },
+ {
+  "row": 107,
+  "area": "Code",
+  "target": "satpy compute_relative_azimuth (unsigned integer angles)",
+  "link": "https://github.com/pytroll/satpy/issues/3591",
+  "doi": null,
+  "found": "compute_relative_azimuth subtracts the two azimuth angles before wrapping the result into range. With unsigned integer inputs the subtraction wraps around instead of going negative, so the function returns values above 180° that should not occur. In a uint16 test, 64,620 of 129,600 angle pairs came out wrong; int16 and float32 inputs were correct. We found no satpy reader that supplies integer angles, so no real product is known to be affected. The Rayleigh-correction path takes the angles modulo 360 first and is not touched.",
+  "verdict": "Real error",
+  "outcome": "Fixed (PR #3592)",
+  "reported": "GitHub #3591, 13 Dec 2026. The maintainer, David Hoese, reviewed it on 18 Dec 2026; pull request #3592 was merged and the issue closed on 21 Dec 2026",
+  "date": "2026-12-21",
+  "S": 1,
+  "R": 2,
+  "C": 0,
+  "basis": "Wrong values only for unsigned or small integer angle inputs, which no reader is known to supply (S1); satpy is widely used for satellite imagery (R2); no published result is known to be affected (C0)",
+  "sd": "2026-12-13",
+  "fix": {
+   "date": "2026-12-21",
+   "fixed_in": "Pull request #3592 (merge commit fe3c838) on the main branch",
+   "fixed_in_url": "https://github.com/pytroll/satpy/pull/3592",
+   "affected": "Versions before PR #3592, for unsigned or small signed integer angle inputs only",
+   "scope": "Forward only. The inputs are now cast to a floating-point type (at least float32) before the subtraction, and a new test covers uint8 to uint64 and int8 to int64, with and without xarray, in both argument orders. We read the change; we did not run it."
+  }
  }
 ]

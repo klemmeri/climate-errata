@@ -1585,6 +1585,28 @@
   ]
  },
  {
+  "id": "satpy-compute-relative-azimuth",
+  "title": "satpy compute_relative_azimuth (unsigned integer angles)",
+  "target": "satpy compute_relative_azimuth (unsigned integer angles)",
+  "type": "code",
+  "status": "fixed",
+  "status_label": "Fixed (PR #3592)",
+  "status_text": "Fixed (PR #3592)",
+  "significance": "Medium",
+  "reported": "2026-12-13",
+  "updated": "2026-11-22",
+  "summary": "compute_relative_azimuth subtracts the two azimuth angles before wrapping the result into range. With unsigned integer inputs the subtraction wraps around instead of going negative, so the function returns values above 180° that should not occur. In a uint16 test, 64,620 of 129,600 angle pairs came out wrong; int16 and float32 inputs were correct. We found no satpy reader that supplies integer angles, so no real product is known to be affected. The Rayleigh-correction path takes the angles modulo 360 first and is not touched.",
+  "verdict": "Real error",
+  "about": "satpy is an open-source Python library from the Pytroll community that reads and processes data from weather and Earth-observation satellites, including the sun and satellite viewing angles used in corrections and image products.",
+  "dispute": "",
+  "fixed": "2026-12-21",
+  "target_doi": "",
+  "dois": [],
+  "topics": [
+   "tools"
+  ]
+ },
+ {
   "id": "pyextremes-gaps",
   "title": "pyextremes: missing data biased return values low",
   "target": "pyextremes (Python extreme-value analysis library), v2.6.1",

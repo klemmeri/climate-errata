@@ -316,6 +316,10 @@
 "title": "rwwa (World Weather Attribution R code): Bootstrap refits silently switch optimizer and often fail for shift-scale fits"
 },
 {
+"path": "/entries/satpy-compute-relative-azimuth.html",
+"title": "satpy compute_relative_azimuth (unsigned integer angles)"
+},
+{
 "path": "/entries/skyborn.html",
 "title": "Skyborn (optimal fingerprinting): Model-uncertainty covariance keeps only the diagonal"
 },

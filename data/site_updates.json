@@ -2,6 +2,11 @@
  "_about": "Changes to the Climate Errata website itself (not errata). Newest first. Rendered to updates.html and site-updates.xml by tools/build.py.",
  "updates": [
   {
+   "date": "2026-12-21",
+   "title": "New report: Checking the Checkers",
+   "text": "The About page now lists a third report on Zenodo. It tests how often blinded AI reviewers find the known error in 48 withdrawn arXiv papers (83 of 136 scored reviews), reports the blinding failures that occurred, and gives no false-alarm rate. The planned 50-paper confirmatory test was not run, so the results are descriptive."
+  },
+  {
    "date": "2026-12-14",
    "title": "How the checks get done",
    "text": "The home page now links a short essay on the editor's Substack, \"Apollo 11, this is Mission Control\" (published 15 December 2026), on how the checks are run: ChatGPT looks for possible errors, Claude reruns every number and reads the source code, and the editor decides what goes to authors and developers."

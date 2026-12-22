@@ -1,0 +1,26 @@
+<h2>Maintainer's response</h2>
+<p>The maintainer has not responded. We wrote on 24 November 2026 and had no reply by 21 December. If he replies, we will add his response here.</p>
+
+<h2>What it does not change</h2>
+<p>Results are right when the two sets are the same size, which is common in attribution studies. The Koopman and delta intervals in the same function are not affected. The risk ratio itself is right in every case.</p>
+
+<h2>How we checked</h2>
+<p>The formula is in <code>restricted_mle()</code>, inside <code>calc_riskRatio_lrt_binom()</code> in version 0.3.1. It finds the most likely pair of probabilities for a given risk ratio, but without using the sample sizes. We wrote the general version and compared the two on 21 December 2026.</p>
+<table class="data">
+<tr><th>Counts</th><th>90% interval from the package</th><th>Correct 90% interval</th></tr>
+<tr><td>30 of 100 and 10 of 100</td><td>1.78 to 5.44</td><td>1.78 to 5.44</td></tr>
+<tr><td>120 of 400 and 10 of 100</td><td>2.02 to 4.89</td><td>1.88 to 5.25</td></tr>
+<tr><td>200 of 1,000 and 20 of 100</td><td>0.83 to 1.23</td><td>0.72 to 1.45</td></tr>
+</table>
+<p>We then simulated 4,000 pairs of samples for each case below, with a true risk ratio of 2, and counted how often the 90% interval contained it.</p>
+<table class="data">
+<tr><th>Sample sizes</th><th>Package</th><th>Correct formula</th></tr>
+<tr><td>100 and 100</td><td>89%</td><td>89%</td></tr>
+<tr><td>400 and 100</td><td>83%</td><td>90%</td></tr>
+<tr><td>100 and 400</td><td>84%</td><td>90%</td></tr>
+<tr><td>50 and 500</td><td>69%</td><td>89%</td></tr>
+<tr><td>1,000 and 100</td><td>69%</td><td>91%</td></tr>
+</table>
+
+<h2>What users can do</h2>
+<p>When the two sets differ in size, use <code>ciType = "koopman"</code> until this is fixed. The fix is to replace the quadratic with N p² − [r (n<sub>A</sub> + y<sub>N</sub>) + y<sub>A</sub> + n<sub>N</sub>] p + r (y<sub>A</sub> + y<sub>N</sub>) = 0, where n are the sample sizes, y the counts, N their total size and r the risk ratio.</p>

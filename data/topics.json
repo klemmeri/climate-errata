@@ -1177,6 +1177,23 @@
   "row:130": [
    "ocean",
    "trend"
+  ],
+  "row:131": [
+   "tools/evt",
+   "extreme"
+  ],
+  "row:132": [
+   "tools/drought",
+   "tools/indices",
+   "precip"
+  ],
+  "row:133": [
+   "tools/trend",
+   "temp"
+  ],
+  "row:134": [
+   "tools/evt",
+   "extreme"
   ]
  }
 }

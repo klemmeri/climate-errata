@@ -1,0 +1,27 @@
+<h2>Developers' response</h2>
+<p>The developers have not responded. We wrote to one of the package's authors on 24 November 2026, asked him to pass it on to the maintainer, and had no reply by 21 December. If they reply, we will add their response here.</p>
+
+<h2>What it does not change</h2>
+<p>The one-month index is not affected, because a missing month stays missing. Gridded data sets with no gaps are not affected by the first problem. Records with no missing months are fine.</p>
+
+<h2>How we checked</h2>
+<p><b>Missing months.</b> <code>SPEI_function()</code> and <code>SPEI_Aggregate_data()</code> add up months with <code>colSums(..., na.rm = TRUE)</code>, which skips missing values. We made 200 synthetic stations with 40 years of monthly rain and a dry season, removed months at random, and ran CDT's own functions. The table shows how often the index was at or below −1.5 in periods that contain a gap. We reran it on 21 December 2026 with the current code (commit d3ba595).</p>
+<table class="data">
+<tr><th>Months missing</th><th>3-month index, CDT</th><th>3-month index, complete data</th><th>6-month index, CDT</th><th>6-month index, complete data</th></tr>
+<tr><td>2%</td><td>18%</td><td>5%</td><td>13%</td><td>6%</td></tr>
+<tr><td>5%</td><td>16%</td><td>6%</td><td>13%</td><td>6%</td></tr>
+<tr><td>10%</td><td>14%</td><td>6%</td><td>11%</td><td>6%</td></tr>
+</table>
+<p>If the latest month has not arrived yet, the index for the current period will also come out too dry.</p>
+<p><b>Bootstrap.</b> Counting days above the 90th percentile gives slightly too few inside the reference period, because those years helped set the limit. The method of Zhang et al. (2005) fixes this by leaving each year out in turn and averaging the counts. CDT averages the limits instead, which gives almost the same limits as before. We followed CDT's steps in our own script with made-up daily temperatures that have no trend.</p>
+<table class="data">
+<tr><th>Share of days above the 90th percentile</th><th></th></tr>
+<tr><td>Inside the reference period, no bootstrap</td><td>9.95%</td></tr>
+<tr><td>Inside the reference period, CDT's bootstrap</td><td>9.89%</td></tr>
+<tr><td>Inside the reference period, Zhang's method</td><td>10.79%</td></tr>
+<tr><td>After the reference period</td><td>10.60%</td></tr>
+</table>
+<p>The sampling error is about 0.2 points. CDT's bootstrap leaves a jump of about 0.7 points at the end of the reference period. It is small, but it adds to any trend measured across it.</p>
+
+<h2>What users can do</h2>
+<p>Before computing an index over several months, check for missing months and set the index to missing for any period that contains one.</p>

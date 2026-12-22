@@ -116,6 +116,10 @@
 "title": "CDO etccdi operators: Same missing bootstrap"
 },
 {
+"path": "/entries/cdt-drought-index-with-missing-months.html",
+"title": "CDT drought index with missing months, and its percentile bootstrap: CDT has two problems"
+},
+{
 "path": "/entries/chen-et-al-2024-journal-of.html",
 "title": "Chen et al. 2024, Journal of Climate (Arctic sea ice–ENSO link: the change in correlation was not tested against chance)"
 },
@@ -142,6 +146,10 @@
 {
 "path": "/entries/climdex-pcic-etccdi-indices.html",
 "title": "climdex.pcic ETCCDI indices (feeds HadEX3, CMIP6 index sets): WSDI/CSDI never got the Zhang et al"
+},
+{
+"path": "/entries/climextremes-risk-ratios-from-two-samples.html",
+"title": "climextRemes risk ratios from two samples of different size"
 },
 {
 "path": "/entries/climpact.html",
@@ -376,8 +384,16 @@
 "title": "regionmask mask_3D_frac_approx (fractional region masks)"
 },
 {
+"path": "/entries/rhtests-break-detection-with-a-reference.html",
+"title": "RHtests break detection with a reference station"
+},
+{
 "path": "/entries/rte-rrtmgp-radiation-code.html",
 "title": "RTE+RRTMGP radiation code (CESM3, E3SM, ICON): 6 interpolation/indexing bugs, all now fixed"
+},
+{
+"path": "/entries/rwwa-projected-change-in-intensity.html",
+"title": "rwwa projected change in intensity"
 },
 {
 "path": "/entries/rwwa.html",

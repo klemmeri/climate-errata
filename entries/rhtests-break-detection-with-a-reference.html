@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><link rel="canonical" href="https://climateerrata.org/entries/rhtests-break-detection-with-a-reference.html">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RHtests break detection with a reference station — Climate Errata</title>
+<meta name="description" content="Reported to the developers, still open. RHtests looks for sudden shifts in station records that come from changes in instruments or location. The manual…">
+<link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
+<body>
+<header class="site"><div class="banner"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><path d="M7 27 L13 22 L18 25 L24 15 L29 18 L34 10" fill="none" stroke="#7cc4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 31 L34 31" stroke="currentColor" stroke-opacity=".35" stroke-width="1.6"/><circle cx="24" cy="15" r="5.2" fill="none" stroke="#f4c26b" stroke-width="2.4"/><path d="M27.8 18.8 L31.5 22.5" stroke="#f4c26b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="bt"><span class="bn">Climate Errata</span><span class="tag">Independent, reproducible checks of weather, climate and environmental papers, datasets and code</span><span class="sub">Every finding is tested, sent to the authors or producers first, and recorded openly with code to check it<span class="by"> · Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, University of Oklahoma</span></span></span></a></div></div>
+<nav class="site"><div class="wrap"><a href="/">Register</a><a href="/topics/">Topics</a><a href="/checked.html">What we checked</a><a href="/recommendations.html">Method recommendations</a><a href="/predictions.html">Did it come true?</a><a href="/classics.html">Does it still hold?</a><a href="/records.html">How the record changed</a><a href="/datasets/">Datasets</a><a href="/search.html">Search</a><a href="/doi.html">Discuss a DOI</a><a href="/report.html">Write to us</a><a href="/about.html">How it works</a><a href="/policies.html">Policies</a><a href="/updates.html">Updates</a><a href="https://github.com/klemmeri/climate-errata/discussions">Discussions</a><a href="/subscribe.html">Subscribe</a></div></nav></header>
+
+<main><div class="wrap">
+<p class="meta"><a href="/">← Register</a></p>
+<h1>RHtests break detection with a reference station</h1>
+<div class="meta"><span class="pill status st-reported">Reported to the developers, still open</span><span class="pill type">code</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: Medium</a></div>
+<h2>What it is</h2>
+<p>RHtests is a package from Environment and Climate Change Canada for finding and correcting artificial shifts in climate station records.</p>
+<h2>Finding</h2>
+<p>RHtests looks for sudden shifts in station records that come from changes in instruments or location. The manual recommends comparing the station with a neighbor. In that mode it reports too many false breaks when the difference between the two stations carries over from month to month, as it does in real data. In records with no breaks at all, it should raise a false alarm 5% of the time. At a carry-over typical of real station pairs (0.3), it did so in about 9% of monthly records. At 0.5 it was 14 to 18%, and at 0.7 it was 25 to 34%.</p>
+
+<table class="facts">
+<tr><th>Verdict</th><td>Real error (false alarm rate above the stated 5%)</td></tr>
+<tr><th>Significance</th><td><strong>Medium</strong> (Size 1 · Reach 2 · Consequence 1 = 4 of 6)<div class="meta" style="margin-top:4px">Basis: False alarms about twice the stated rate in typical monthly data, more in other cases (S1); standard tool for checking station records, taught in international workshops (R2); shown with synthetic data, and the manual asks users to confirm each break with station history (C1)</div></td></tr>
+<tr><th>Outcome</th><td>Reported – no response (3 weeks)</td></tr>
+
+<tr><th>Where reported</th><td>Email to the maintainers and the author of the method, 24 Nov 2026, with test scripts. No reply by 21 Dec 2026<br><a href="https://github.com/ECCC-ECAR/RHtests">https://github.com/ECCC-ECAR/RHtests</a></td></tr>
+<tr><th>Date</th><td>2026-12-21</td></tr>
+</table>
+<h2>Maintainers' response</h2>
+<p>The maintainers have not responded. We wrote to them and to the author of the method on 24 November 2026 and had no reply by 21 December. If they reply, we will add their response here.</p>
+
+<h2>What it does not change</h2>
+<p>The mode without a reference station (<code>FindU</code>) is not affected on monthly data: its false alarm rate was between 2 and 5% in our tests. The statistical tables in the package are also fine. The manual tells users to check each break against the station's history before correcting it, which will catch some of the false ones.</p>
+
+<h2>How we checked</h2>
+<p>We ran <code>FindU.wRef</code> from the version of 1 March 2019, still the current one, on made-up pairs of stations. Each pair shares a regional climate signal and has its own noise. Neither station has a break. The monthly records cover 60 years. We ran the tests in November and again on 21 December 2026 with 300 to 400 new records per case. Where the two gave different numbers, the table shows both.</p>
+<table class="data">
+<tr><th>Carry-over from one value to the next</th><th>Monthly records with a false break</th><th>Annual records with a false break</th></tr>
+<tr><td>0</td><td>5 to 6%</td><td>10 to 13%</td></tr>
+<tr><td>0.3 (monthly) or 0.35 (annual)</td><td>9%</td><td>14 to 20%</td></tr>
+<tr><td>0.5</td><td>14 to 18%</td><td>24%</td></tr>
+<tr><td>0.7</td><td>25 to 34%</td><td></td></tr>
+</table>
+<p>To see what is typical, we looked at 2,303 pairs of neighboring stations in the GHCN monthly temperature data. The median carry-over of the difference between them was 0.32 for monthly values and 0.36 for annual ones.</p>
+<p><b>Cause.</b> The first pass looks for candidate breaks as if there were no carry-over, and accepts dozens of false ones. The package then estimates the carry-over after removing all of them, and gets a value that is far too low: about 0.22 when the true value was 0.5 or 0.7. The final tests use that low value.</p>
+
+<h2>What would fix it</h2>
+<p>We changed one line so that the carry-over is estimated before the candidate breaks are removed. False alarms then fell to between 2.5 and 4.7%. For monthly data the chance of finding a real break did not drop. For annual data it did drop, so the maintainers may prefer a better estimate.</p>
+
+<h2>What users can do</h2>
+<p>Accept a break only when the station history supports it, and be most careful with annual data.</p>
+
+<section id="affected" data-entry="rhtests-break-detection-with-a-reference"></section><script src="/assets/affected.js" defer></script>
+<section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=RHtests%20break%20detection%20with%20a%20reference%20station">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>
+<section class="comments"><h2>Discussion</h2><p class="meta" style="display:block">Questions and discussion are welcome: ask other readers, the authors or the maintainer. Authors and developers are especially welcome to reply. Comments use GitHub Discussions (sign in with GitHub). No GitHub account? <a href="/report.html">Write to us</a>.</p>
+<div class="policy"><b>Found a new error?</b> Please tell the authors or data producers first, or <a href="/report.html">report it to us privately</a>. New error claims posted here may be hidden until the responsible party has been contacted. <a href="/about.html#posting">Posting policy</a></div>
+
+<script src="https://giscus.app/client.js" data-repo="klemmeri/climate-errata" data-repo-id="R_kgDOV30cyQ" data-category="Announcements" data-category-id="DIC_kwDOV30cyc4DLu90" data-mapping="pathname" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="preferred_color_scheme" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script></section>
+</div></main>
+<footer class="site"><div class="wrap">Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, School of Meteorology, University of Oklahoma. Content CC BY 4.0; code MIT. Corrections to our own entries are made openly and dated. · <a href="/policies.html">Policies and privacy</a> · <a href="/updates.html">Site updates</a> · <a href="/stats.html">Site statistics</a> · <a href="/report.html">Write to us</a> · <a href="/subscribe.html">Monthly email update</a></div></footer>
+</body></html>

@@ -90,5 +90,9 @@
  "127": "A Science Advances paper that says dust storms increase heavy rainfall around the world, using satellite data and model runs.",
  "128": "A paper that estimates how much restoring lost wetlands around the world would change greenhouse gas emissions and warming by 2100.",
  "129": "A paper that asks whether extreme heat and heavy rain are happening closer together in time as the climate warms.",
- "130": "A paper that looks at how fast the North Sea is warming and how marine heatwaves there have changed since 1982."
+ "130": "A paper that looks at how fast the North Sea is warming and how marine heatwaves there have changed since 1982.",
+ "131": "climextRemes is an R package written by researchers at UC Berkeley and Lawrence Berkeley National Laboratory for estimating how climate change has altered the chance of extreme events.",
+ "132": "CDT, the Climate Data Tools, is an R package from the International Research Institute for Climate and Society at Columbia University. National weather services use it to check, combine and analyze their station data.",
+ "133": "RHtests is a package from Environment and Climate Change Canada for finding and correcting artificial shifts in climate station records.",
+ "134": "rwwa is World Weather Attribution's R code for studies of how climate change affected a particular extreme event."
 }

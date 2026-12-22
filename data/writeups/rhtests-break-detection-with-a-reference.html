@@ -1,0 +1,23 @@
+<h2>Maintainers' response</h2>
+<p>The maintainers have not responded. We wrote to them and to the author of the method on 24 November 2026 and had no reply by 21 December. If they reply, we will add their response here.</p>
+
+<h2>What it does not change</h2>
+<p>The mode without a reference station (<code>FindU</code>) is not affected on monthly data: its false alarm rate was between 2 and 5% in our tests. The statistical tables in the package are also fine. The manual tells users to check each break against the station's history before correcting it, which will catch some of the false ones.</p>
+
+<h2>How we checked</h2>
+<p>We ran <code>FindU.wRef</code> from the version of 1 March 2019, still the current one, on made-up pairs of stations. Each pair shares a regional climate signal and has its own noise. Neither station has a break. The monthly records cover 60 years. We ran the tests in November and again on 21 December 2026 with 300 to 400 new records per case. Where the two gave different numbers, the table shows both.</p>
+<table class="data">
+<tr><th>Carry-over from one value to the next</th><th>Monthly records with a false break</th><th>Annual records with a false break</th></tr>
+<tr><td>0</td><td>5 to 6%</td><td>10 to 13%</td></tr>
+<tr><td>0.3 (monthly) or 0.35 (annual)</td><td>9%</td><td>14 to 20%</td></tr>
+<tr><td>0.5</td><td>14 to 18%</td><td>24%</td></tr>
+<tr><td>0.7</td><td>25 to 34%</td><td></td></tr>
+</table>
+<p>To see what is typical, we looked at 2,303 pairs of neighboring stations in the GHCN monthly temperature data. The median carry-over of the difference between them was 0.32 for monthly values and 0.36 for annual ones.</p>
+<p><b>Cause.</b> The first pass looks for candidate breaks as if there were no carry-over, and accepts dozens of false ones. The package then estimates the carry-over after removing all of them, and gets a value that is far too low: about 0.22 when the true value was 0.5 or 0.7. The final tests use that low value.</p>
+
+<h2>What would fix it</h2>
+<p>We changed one line so that the carry-over is estimated before the candidate breaks are removed. False alarms then fell to between 2.5 and 4.7%. For monthly data the chance of finding a real break did not drop. For annual data it did drop, so the maintainers may prefer a better estimate.</p>
+
+<h2>What users can do</h2>
+<p>Accept a break only when the station history supports it, and be most careful with annual data.</p>

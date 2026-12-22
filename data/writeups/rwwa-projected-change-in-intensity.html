@@ -1,0 +1,18 @@
+<h2>Developers' response</h2>
+<p>No comment on the issue yet, as of 21 December 2026. The developers fixed an earlier problem that we reported in this package within about two weeks.</p>
+
+<h2>What it does not change</h2>
+<p>The main attribution results, which compare today with the past, are not affected. Neither are the projected changes in probability or the projected changes in absolute units, such as millimeters.</p>
+
+<h2>How we checked</h2>
+<p><code>cmodel_results()</code> first works out the change from the future to today and then reverses the sign. That works for a difference but not for a percentage, because the baseline changes as well. We fitted the model to made-up data and compared the result with a direct calculation. We reran it on 21 December 2026 with the current code (commit 6e21321).</p>
+<table class="data">
+<tr><th>Projected change in intensity, test case</th><th></th></tr>
+<tr><td>Reported by the package</td><td>14.2%</td></tr>
+<tr><td>Relative to today's climate, as intended</td><td>16.6%</td></tr>
+<tr><td>Relative to the future climate</td><td>14.2%</td></tr>
+</table>
+<p>When several models are combined, the error carries through to the combined projection. In November we found this output used in seven of the group's study notebooks. The changes we could read there were mostly under 15%, so the error would usually be between 0.1 and 2 percentage points.</p>
+
+<h2>What users can do</h2>
+<p>Convert a reported value x, in percent, with 100 × x / (100 − x). For example, 9.1 becomes 10.</p>

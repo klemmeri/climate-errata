@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head><link rel="canonical" href="https://climateerrata.org/entries/climextremes-risk-ratios-from-two-samples.html">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>climextRemes risk ratios from two samples of different size — Climate Errata</title>
+<meta name="description" content="Reported to the developers, still open. The package estimates how much more likely an event has become by comparing counts from two sets of model runs.…">
+<link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
+<body>
+<header class="site"><div class="banner"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><path d="M7 27 L13 22 L18 25 L24 15 L29 18 L34 10" fill="none" stroke="#7cc4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 31 L34 31" stroke="currentColor" stroke-opacity=".35" stroke-width="1.6"/><circle cx="24" cy="15" r="5.2" fill="none" stroke="#f4c26b" stroke-width="2.4"/><path d="M27.8 18.8 L31.5 22.5" stroke="#f4c26b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="bt"><span class="bn">Climate Errata</span><span class="tag">Independent, reproducible checks of weather, climate and environmental papers, datasets and code</span><span class="sub">Every finding is tested, sent to the authors or producers first, and recorded openly with code to check it<span class="by"> · Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, University of Oklahoma</span></span></span></a></div></div>
+<nav class="site"><div class="wrap"><a href="/">Register</a><a href="/topics/">Topics</a><a href="/checked.html">What we checked</a><a href="/recommendations.html">Method recommendations</a><a href="/predictions.html">Did it come true?</a><a href="/classics.html">Does it still hold?</a><a href="/records.html">How the record changed</a><a href="/datasets/">Datasets</a><a href="/search.html">Search</a><a href="/doi.html">Discuss a DOI</a><a href="/report.html">Write to us</a><a href="/about.html">How it works</a><a href="/policies.html">Policies</a><a href="/updates.html">Updates</a><a href="https://github.com/klemmeri/climate-errata/discussions">Discussions</a><a href="/subscribe.html">Subscribe</a></div></nav></header>
+
+<main><div class="wrap">
+<p class="meta"><a href="/">← Register</a></p>
+<h1>climextRemes risk ratios from two samples of different size</h1>
+<div class="meta"><span class="pill status st-reported">Reported to the developers, still open</span><span class="pill type">code</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: Medium</a></div>
+<h2>What it is</h2>
+<p>climextRemes is an R package written by researchers at UC Berkeley and Lawrence Berkeley National Laboratory for estimating how climate change has altered the chance of extreme events.</p>
+<h2>Finding</h2>
+<p>The package estimates how much more likely an event has become by comparing counts from two sets of model runs. One of its ways to give the uncertainty, the likelihood ratio interval for counts, uses a formula that holds only when both sets are the same size. The function accepts sets of different sizes and gives no warning. The interval then comes out too narrow. With 1,000 runs in one set and 100 in the other, a 90% interval contained the true value 69% of the time. With 400 and 100 it was 83%.</p>
+
+<table class="facts">
+<tr><th>Verdict</th><td>Real error (interval too narrow when sample sizes differ)</td></tr>
+<tr><th>Significance</th><td><strong>Medium</strong> (Size 2 · Reach 0 · Consequence 1 = 3 of 6)<div class="meta" style="margin-top:4px">Basis: The interval can be close to half its proper width (S2); a specialist package, and one option within it; we found no published study that used it with unequal sizes (R0); shown in tests, no published result known to change (C1)</div></td></tr>
+<tr><th>Outcome</th><td>Reported – no response (3 weeks)</td></tr>
+
+<tr><th>Where reported</th><td>Email to the maintainer, 24 Nov 2026, with test scripts. No reply by 21 Dec 2026<br><a href="https://github.com/cran/climextRemes">https://github.com/cran/climextRemes</a></td></tr>
+<tr><th>Date</th><td>2026-12-21</td></tr>
+</table>
+<h2>Maintainer's response</h2>
+<p>The maintainer has not responded. We wrote on 24 November 2026 and had no reply by 21 December. If he replies, we will add his response here.</p>
+
+<h2>What it does not change</h2>
+<p>Results are right when the two sets are the same size, which is common in attribution studies. The Koopman and delta intervals in the same function are not affected. The risk ratio itself is right in every case.</p>
+
+<h2>How we checked</h2>
+<p>The formula is in <code>restricted_mle()</code>, inside <code>calc_riskRatio_lrt_binom()</code> in version 0.3.1. It finds the most likely pair of probabilities for a given risk ratio, but without using the sample sizes. We wrote the general version and compared the two on 21 December 2026.</p>
+<table class="data">
+<tr><th>Counts</th><th>90% interval from the package</th><th>Correct 90% interval</th></tr>
+<tr><td>30 of 100 and 10 of 100</td><td>1.78 to 5.44</td><td>1.78 to 5.44</td></tr>
+<tr><td>120 of 400 and 10 of 100</td><td>2.02 to 4.89</td><td>1.88 to 5.25</td></tr>
+<tr><td>200 of 1,000 and 20 of 100</td><td>0.83 to 1.23</td><td>0.72 to 1.45</td></tr>
+</table>
+<p>We then simulated 4,000 pairs of samples for each case below, with a true risk ratio of 2, and counted how often the 90% interval contained it.</p>
+<table class="data">
+<tr><th>Sample sizes</th><th>Package</th><th>Correct formula</th></tr>
+<tr><td>100 and 100</td><td>89%</td><td>89%</td></tr>
+<tr><td>400 and 100</td><td>83%</td><td>90%</td></tr>
+<tr><td>100 and 400</td><td>84%</td><td>90%</td></tr>
+<tr><td>50 and 500</td><td>69%</td><td>89%</td></tr>
+<tr><td>1,000 and 100</td><td>69%</td><td>91%</td></tr>
+</table>
+
+<h2>What users can do</h2>
+<p>When the two sets differ in size, use <code>ciType = "koopman"</code> until this is fixed. The fix is to replace the quadratic with N p² − [r (n<sub>A</sub> + y<sub>N</sub>) + y<sub>A</sub> + n<sub>N</sub>] p + r (y<sub>A</sub> + y<sub>N</sub>) = 0, where n are the sample sizes, y the counts, N their total size and r the risk ratio.</p>
+
+<section id="affected" data-entry="climextremes-risk-ratios-from-two-samples"></section><script src="/assets/affected.js" defer></script>
+<section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=climextRemes%20risk%20ratios%20from%20two%20samples%20of%20different%20size">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>
+<section class="comments"><h2>Discussion</h2><p class="meta" style="display:block">Questions and discussion are welcome: ask other readers, the authors or the maintainer. Authors and developers are especially welcome to reply. Comments use GitHub Discussions (sign in with GitHub). No GitHub account? <a href="/report.html">Write to us</a>.</p>
+<div class="policy"><b>Found a new error?</b> Please tell the authors or data producers first, or <a href="/report.html">report it to us privately</a>. New error claims posted here may be hidden until the responsible party has been contacted. <a href="/about.html#posting">Posting policy</a></div>
+
+<script src="https://giscus.app/client.js" data-repo="klemmeri/climate-errata" data-repo-id="R_kgDOV30cyQ" data-category="Announcements" data-category-id="DIC_kwDOV30cyc4DLu90" data-mapping="pathname" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="preferred_color_scheme" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script></section>
+</div></main>
+<footer class="site"><div class="wrap">Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, School of Meteorology, University of Oklahoma. Content CC BY 4.0; code MIT. Corrections to our own entries are made openly and dated. · <a href="/policies.html">Policies and privacy</a> · <a href="/updates.html">Site updates</a> · <a href="/stats.html">Site statistics</a> · <a href="/report.html">Write to us</a> · <a href="/subscribe.html">Monthly email update</a></div></footer>
+</body></html>

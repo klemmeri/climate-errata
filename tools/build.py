@@ -27,6 +27,8 @@ def status(r):
         return "reported", "Published (preprint)"
     if o == "Public comment":
         return "reported", "Public comment"
+    if o.startswith("Reported – no response"):
+        return "reported", "Reported – no response"
     return "reported", "Reported (open)"
 
 PARTY = {"code": "developers", "dataset": "data producer", "paper": "authors"}
@@ -46,6 +48,7 @@ def status_text(typ, label):
         "Resolved": f"Resolved with the {who}",
         "Disputed": f"Disputed by the {who}",
         "Reported (open)": f"Reported to the {who}, still open",
+        "Reported – no response": f"Reported to the {who}, no reply after 3 weeks",
         "Published (preprint)": "Published as a preprint",
         "Public comment": "Posted as a public comment",
     }.get(label, label)

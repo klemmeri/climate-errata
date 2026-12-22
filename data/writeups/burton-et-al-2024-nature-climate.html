@@ -1,0 +1,20 @@
+<h2>Authors' response</h2>
+<p>The authors have not responded. We wrote to two of the lead authors on 22 November 2026 and had no reply by 21 December. If they reply, we will add their response here.</p>
+
+<h2>What it does not change</h2>
+<p>The trend itself, 0.22% per year, reproduces. Six of the seven models, carrying about 91% of the weight, show an increase. The paper's main figure, that climate change raised burned area by 15.8% (13.1 to 18.7) in 2003–2019, is calculated in a way that does include the spread between models.</p>
+
+<h2>How we checked</h2>
+<p>We used the monthly burned area for each model, with and without climate change, and the 1,000 sets of model weights in the authors' code repository (<a href="https://github.com/vub-hydr/global-burned-area-increasingly-explained-by-climate-change">GitHub</a>). We smoothed over 20 years as the paper does and fitted trends for 1980–2019. We reran everything on 21 December 2026.</p>
+<table class="data">
+<tr><th>Fire model</th><th>Trend (% per year)</th></tr>
+<tr><td>CLASSIC</td><td>0.06</td></tr>
+<tr><td>JULES</td><td>0.13</td></tr>
+<tr><td>LPJ-GUESS-SIMFIRE-BLAZE</td><td>0.26</td></tr>
+<tr><td>LPJ-GUESS-SPITFIRE</td><td>−0.13</td></tr>
+<tr><td>ORCHIDEE-MICT-SPITFIRE</td><td>0.56</td></tr>
+<tr><td>SSiB4</td><td>0.44</td></tr>
+<tr><td>VISIT</td><td>0.25</td></tr>
+</table>
+<p>The paper's code fits one line through all seven models together and repeats this 1,000 times with slightly different weights and added noise. The range is the spread of those 1,000 lines. To count the disagreement between models, we drew seven models at random, with replacement and in proportion to their weights, and averaged their trends, 20,000 times. The middle 95% ran from 0.08 to 0.36.</p>
+<p>The regional trends in the paper's Table S1 appear to be calculated the same way. We did not redo them.</p>

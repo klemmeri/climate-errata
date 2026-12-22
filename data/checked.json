@@ -577,7 +577,7 @@
   {
    "side": "mainstream",
    "outcome": "withauthors",
-   "count": 48
+   "count": 44
   },
   {
    "side": "mainstream",
@@ -587,7 +587,7 @@
   {
    "side": "questioning",
    "outcome": "withauthors",
-   "count": 4
+   "count": 3
   },
   {
    "cite": "Sloughter, Nicholls, Tang, Kleinen, Zhang & Rogelj 2026, GMD",
@@ -1305,6 +1305,46 @@
    "outcome": "flagged",
    "checked": "2026-11-22",
    "entry": "/entries/han-et-al-2024-nature.html"
+  },
+  {
+   "cite": "Kornhuber et al. 2024, PNAS",
+   "topic": "Regional heatwave hotspots compared with climate models",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-12-21",
+   "entry": "/entries/kornhuber-et-al-2024-pnas.html"
+  },
+  {
+   "cite": "Chen et al. 2025, Science",
+   "topic": "Trend in the global area of multiyear droughts",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-12-21",
+   "entry": "/entries/chen-et-al-2025-science.html"
+  },
+  {
+   "cite": "Ohlert et al. 2025, Science",
+   "topic": "Loss of plant growth as extreme drought continues for several years",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-12-21",
+   "entry": "/entries/ohlert-et-al-2025-science.html"
+  },
+  {
+   "cite": "Scafetta 2024, Geoscience Frontiers",
+   "topic": "Scaling down projected warming using satellite temperatures",
+   "side": "questioning",
+   "outcome": "flagged",
+   "checked": "2026-12-21",
+   "entry": "/entries/scafetta-2024-geoscience-frontiers.html"
+  },
+  {
+   "cite": "Burton et al. 2024, Nature Climate Change",
+   "topic": "Trend in climate change's contribution to global burned area",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-12-21",
+   "entry": "/entries/burton-et-al-2024-nature-climate.html"
   }
  ],
  "other_since": "early November 2026",

@@ -75,5 +75,10 @@
  "112": "pygeogrids is a Python package from TU Wien for working with the grids used by satellite products such as soil moisture.",
  "113": "pyTSEB is a Python package that estimates evaporation and heat fluxes from land-surface temperature with the two-source energy balance model.",
  "114": "Meteostat is a free service and Python library that supplies historical weather station data, much of it from NOAA.",
- "115": "xCDAT is a Python package, supported by the US Department of Energy, for averaging and regridding climate model output."
+ "115": "xCDAT is a Python package, supported by the US Department of Energy, for averaging and regridding climate model output.",
+ "116": "A PNAS paper that finds regions where the hottest days are warming much faster than moderately hot days, and asks whether climate models reproduce them.",
+ "117": "A Science paper that maps droughts lasting two years or more around the world from 1980 to 2018 and tracks their area and their effect on vegetation.",
+ "118": "A Science paper from the International Drought Experiment, which cut rainfall at 74 grassland and shrubland sites on six continents and measured plant growth for up to four years.",
+ "119": "A paper that uses climate models with low sensitivity to argue that warming this century will be moderate, and offers a still lower range if surface temperature records are biased warm.",
+ "120": "A Nature Climate Change paper that uses seven fire models, run with and without climate change, to estimate how much climate change has altered the area burned worldwide."
 }

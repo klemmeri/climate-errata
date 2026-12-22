@@ -104,6 +104,10 @@
 "title": "Boulton, Lenton & Boers 2022 NCC (Amazon resilience)"
 },
 {
+"path": "/entries/burton-et-al-2024-nature-climate.html",
+"title": "Burton et al. 2024, Nature Climate Change (burned area: the error range on the trend leaves out the disagreement between fire models)"
+},
+{
 "path": "/entries/cannon-2025-nat-clim-change.html",
 "title": "Cannon 2025, Nat Clim Change (twelve months at 1.5 °C and the long-term threshold)"
 },
@@ -114,6 +118,10 @@
 {
 "path": "/entries/chen-et-al-2024-journal-of.html",
 "title": "Chen et al. 2024, Journal of Climate (Arctic sea ice–ENSO link: the change in correlation was not tested against chance)"
+},
+{
+"path": "/entries/chen-et-al-2025-science.html",
+"title": "Chen et al. 2025, Science (multiyear droughts: the trend in drought area is not significant once the overlap between years is counted)"
 },
 {
 "path": "/entries/clean-checks-mauritsen-2025-nerem-2018.html",
@@ -228,6 +236,10 @@
 "title": "Jin & Pu 2026, npj CAS (warming acceleration): CIs too narrow"
 },
 {
+"path": "/entries/kornhuber-et-al-2024-pnas.html",
+"title": "Kornhuber et al. 2024, PNAS (heatwave hotspots: the regions were picked by their observed trend, then compared with models that were not picked the same way)"
+},
+{
 "path": "/entries/kossin-et-al-2020-pnas.html",
 "title": "Kossin et al. 2020, PNAS (major-hurricane share; IPCC AR6): Clustering understated"
 },
@@ -288,6 +300,10 @@
 "title": "NOAA OISST v2.1"
 },
 {
+"path": "/entries/ohlert-et-al-2025-science.html",
+"title": "Ohlert et al. 2025, Science (drought duration: the plots with the longest droughts were also in the driest years)"
+},
+{
 "path": "/entries/pcmdi-metrics-package.html",
 "title": "PCMDI Metrics Package (CMIP benchmarking): rms_xyt redefined in the xCDAT port"
 },
@@ -342,6 +358,10 @@
 {
 "path": "/entries/satpy-compute-relative-azimuth.html",
 "title": "satpy compute_relative_azimuth (unsigned integer angles)"
+},
+{
+"path": "/entries/scafetta-2024-geoscience-frontiers.html",
+"title": "Scafetta 2024, Geoscience Frontiers (a 30% cut in projected warming: half of the satellite gap it relies on is over the ocean)"
 },
 {
 "path": "/entries/skyborn.html",

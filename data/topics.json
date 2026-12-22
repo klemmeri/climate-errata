@@ -1121,6 +1121,26 @@
   ],
   "row:115": [
    "tools/other"
+  ],
+  "row:116": [
+   "extreme",
+   "warming"
+  ],
+  "row:117": [
+   "trend",
+   "land"
+  ],
+  "row:118": [
+   "land",
+   "extreme"
+  ],
+  "row:119": [
+   "warming",
+   "temp"
+  ],
+  "row:120": [
+   "land",
+   "trend"
   ]
  }
 }

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><link rel="canonical" href="https://climateerrata.org/entries/kornhuber-et-al-2024-pnas.html">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kornhuber et al. 2024, PNAS (heatwave hotspots: the regions were picked by their observed trend, then compared with models that were not picked the same way) — Climate Errata</title>
+<meta name="description" content="Reported to the authors, still open. The paper reports that in several regions the hottest days have pulled away from the moderately hot days faster than…">
+<link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
+<body>
+<header class="site"><div class="banner"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><path d="M7 27 L13 22 L18 25 L24 15 L29 18 L34 10" fill="none" stroke="#7cc4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 31 L34 31" stroke="currentColor" stroke-opacity=".35" stroke-width="1.6"/><circle cx="24" cy="15" r="5.2" fill="none" stroke="#f4c26b" stroke-width="2.4"/><path d="M27.8 18.8 L31.5 22.5" stroke="#f4c26b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="bt"><span class="bn">Climate Errata</span><span class="tag">Independent, reproducible checks of weather, climate and environmental papers, datasets and code</span><span class="sub">Every finding is tested, sent to the authors or producers first, and recorded openly with code to check it<span class="by"> · Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, University of Oklahoma</span></span></span></a></div></div>
+<nav class="site"><div class="wrap"><a href="/">Register</a><a href="/topics/">Topics</a><a href="/checked.html">What we checked</a><a href="/recommendations.html">Method recommendations</a><a href="/predictions.html">Did it come true?</a><a href="/classics.html">Does it still hold?</a><a href="/records.html">How the record changed</a><a href="/datasets/">Datasets</a><a href="/search.html">Search</a><a href="/doi.html">Discuss a DOI</a><a href="/report.html">Write to us</a><a href="/about.html">How it works</a><a href="/policies.html">Policies</a><a href="/updates.html">Updates</a><a href="https://github.com/klemmeri/climate-errata/discussions">Discussions</a><a href="/subscribe.html">Subscribe</a></div></nav></header>
+
+<main><div class="wrap">
+<p class="meta"><a href="/">← Register</a></p>
+<h1>Kornhuber et al. 2024, PNAS (heatwave hotspots: the regions were picked by their observed trend, then compared with models that were not picked the same way)</h1>
+<div class="meta"><span class="pill status st-reported">Reported to the authors, still open</span><span class="pill type">paper</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: Medium</a></div>
+<h2>What it is</h2>
+<p>A PNAS paper that finds regions where the hottest days are warming much faster than moderately hot days, and asks whether climate models reproduce them.</p>
+<h2>Finding</h2>
+<p>The paper reports that in several regions the hottest days have pulled away from the moderately hot days faster than in any of 49 climate model runs. The regions were chosen because the ERA5 record shows a significant rise in that gap. The model runs were then compared over those same regions, without being picked by the same rule. That favors the observations even if the models are perfect. We simulated the case where the observations and all 49 runs come from the same distribution. With no underlying trend, a region picked this way lies above all 49 runs 57% of the time, against 2% for a region picked in advance. With an underlying trend of 0.5 or 1 standard deviation, the figure is 27% or 12%. Being outside the model range in a hotspot is therefore weak evidence that the models are missing something.</p>
+
+<table class="facts">
+<tr><th>Verdict</th><td>Method weakness (selection effect in the regional comparison)</td></tr>
+<tr><th>Significance</th><td><strong>Medium</strong> (Size 1 · Reach 2 · Consequence 1 = 4 of 6)<div class="meta" style="margin-top:4px">Basis: The regional comparison does not show what it is used to show, but the global comparison is separate and the observed trends stand (S1); about 100 citations and wide press coverage (R2); our test is a simulation, not a rerun with the paper&#x27;s 49 runs (C1)</div></td></tr>
+<tr><th>Outcome</th><td>Reported – no response (3 weeks)</td></tr>
+
+<tr><th>Where reported</th><td>Email to the corresponding author, 22 Nov 2026. No reply by 21 Dec 2026<br><a href="https://doi.org/10.1073/pnas.2411258121">https://doi.org/10.1073/pnas.2411258121</a></td></tr>
+<tr><th>Date</th><td>2026-12-21</td></tr>
+</table>
+<h2>Authors' response</h2>
+<p>The authors have not responded. We wrote to the corresponding author on 22 November 2026 and had no reply by 21 December. If they reply, we will add their response here.</p>
+
+<h2>What it does not change</h2>
+<p>The observed trends in the hotspots are not in question. The paper also compares the total land area with strong trends in the observations and the models, and finds about four times as much in the observations. That comparison does not pick regions, so this problem does not touch it. It does compare one record with a pool of runs, so it would help to see how much the area varies from run to run.</p>
+<p>The paper lists eight hotspots. If that is more than chance would give, it is evidence in itself, but we did not find a test of it in the paper.</p>
+
+<h2>How we checked</h2>
+<p>For each region we drew 50 trends from the same normal distribution, one standing for the observations and 49 for the model runs. We kept the regions where the observed trend was positive and significant (above 1.96 standard deviations), and counted how often it beat all 49 runs. We ran 400,000 regions for each case and repeated the calculation on 21 December 2026.</p>
+<table class="data">
+<tr><th>Underlying trend</th><th>Average rank among the runs</th><th>Above all 49 runs</th></tr>
+<tr><td>None</td><td>99%</td><td>57%</td></tr>
+<tr><td>0.5 standard deviations</td><td>96%</td><td>27%</td></tr>
+<tr><td>1 standard deviation</td><td>92%</td><td>12%</td></tr>
+<tr><td>Any, region picked in advance</td><td></td><td>2%</td></tr>
+</table>
+<p>The paper also asks that the trend be positive in JRA-55 and in all the reanalyses after 1980. This does not remove the effect, because those records describe the same weather as ERA5.</p>
+
+<h2>What would settle it</h2>
+<p>Treat each model run in turn as if it were the observations, pick its hotspots by the paper's rules, and see how often they fall outside the other 48.</p>
+
+<section id="affected" data-entry="kornhuber-et-al-2024-pnas"></section><script src="/assets/affected.js" defer></script>
+<section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=Kornhuber%20et%20al.%202024%2C%20PNAS%20%28heatwave%20hotspots%3A%20the%20regions%20were%20picked%20by%20their%20observed%20trend%2C%20then%20compared%20with%20models%20that%20were%20not%20picked%20the%20same%20way%29">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>
+<section class="comments"><h2>Discussion</h2><p class="meta" style="display:block">Questions and discussion are welcome: ask other readers, the authors or the maintainer. Authors and developers are especially welcome to reply. Comments use GitHub Discussions (sign in with GitHub). No GitHub account? <a href="/report.html">Write to us</a>.</p>
+<div class="policy"><b>Found a new error?</b> Please tell the authors or data producers first, or <a href="/report.html">report it to us privately</a>. New error claims posted here may be hidden until the responsible party has been contacted. <a href="/about.html#posting">Posting policy</a></div>
+
+<script src="https://giscus.app/client.js" data-repo="klemmeri/climate-errata" data-repo-id="R_kgDOV30cyQ" data-category="Announcements" data-category-id="DIC_kwDOV30cyc4DLu90" data-mapping="pathname" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="preferred_color_scheme" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script></section>
+</div></main>
+<footer class="site"><div class="wrap">Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, School of Meteorology, University of Oklahoma. Content CC BY 4.0; code MIT. Corrections to our own entries are made openly and dated. · <a href="/policies.html">Policies and privacy</a> · <a href="/updates.html">Site updates</a> · <a href="/stats.html">Site statistics</a> · <a href="/report.html">Write to us</a> · <a href="/subscribe.html">Monthly email update</a></div></footer>
+</body></html>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><link rel="canonical" href="https://climateerrata.org/entries/chen-et-al-2025-science.html">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chen et al. 2025, Science (multiyear droughts: the trend in drought area is not significant once the overlap between years is counted) — Climate Errata</title>
+<meta name="description" content="Reported to the authors, still open. The paper reports that the land area under multiyear drought grew by 49,279 ± 14,771 km² per year from 1980 to 2018.…">
+<link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
+<body>
+<header class="site"><div class="banner"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><path d="M7 27 L13 22 L18 25 L24 15 L29 18 L34 10" fill="none" stroke="#7cc4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 31 L34 31" stroke="currentColor" stroke-opacity=".35" stroke-width="1.6"/><circle cx="24" cy="15" r="5.2" fill="none" stroke="#f4c26b" stroke-width="2.4"/><path d="M27.8 18.8 L31.5 22.5" stroke="#f4c26b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="bt"><span class="bn">Climate Errata</span><span class="tag">Independent, reproducible checks of weather, climate and environmental papers, datasets and code</span><span class="sub">Every finding is tested, sent to the authors or producers first, and recorded openly with code to check it<span class="by"> · Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, University of Oklahoma</span></span></span></a></div></div>
+<nav class="site"><div class="wrap"><a href="/">Register</a><a href="/topics/">Topics</a><a href="/checked.html">What we checked</a><a href="/recommendations.html">Method recommendations</a><a href="/predictions.html">Did it come true?</a><a href="/classics.html">Does it still hold?</a><a href="/records.html">How the record changed</a><a href="/datasets/">Datasets</a><a href="/search.html">Search</a><a href="/doi.html">Discuss a DOI</a><a href="/report.html">Write to us</a><a href="/about.html">How it works</a><a href="/policies.html">Policies</a><a href="/updates.html">Updates</a><a href="https://github.com/klemmeri/climate-errata/discussions">Discussions</a><a href="/subscribe.html">Subscribe</a></div></nav></header>
+
+<main><div class="wrap">
+<p class="meta"><a href="/">← Register</a></p>
+<h1>Chen et al. 2025, Science (multiyear droughts: the trend in drought area is not significant once the overlap between years is counted)</h1>
+<div class="meta"><span class="pill status st-reported">Reported to the authors, still open</span><span class="pill type">paper</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: Medium</a></div>
+<h2>What it is</h2>
+<p>A Science paper that maps droughts lasting two years or more around the world from 1980 to 2018 and tracks their area and their effect on vegetation.</p>
+<h2>Finding</h2>
+<p>The paper reports that the land area under multiyear drought grew by 49,279 ± 14,771 km² per year from 1980 to 2018. We rebuilt the series from the authors&#x27; published maps and got 49,582 km² per year, so the trend itself reproduces. The ± is one standard error, and it assumes that each year is independent of the last. These droughts last two years or more by definition, so neighboring years share the same droughts: the correlation from one year to the next, after removing the trend, is 0.65. Allowing for that gives p between about 0.08 and 0.21, depending on the method, instead of 0.002. One long drought in central Africa supplies about a third of the trend.</p>
+
+<table class="facts">
+<tr><th>Verdict</th><td>Real error (uncertainty understated; the trend is not significant at 5%)</td></tr>
+<tr><th>Significance</th><td><strong>Medium</strong> (Size 1 · Reach 2 · Consequence 1 = 4 of 6)<div class="meta" style="margin-top:4px">Basis: The trend is unchanged but no longer passes the 5% test (S1); Science paper with wide press coverage (R2); we rebuilt the published series, but the authors have not commented (C1)</div></td></tr>
+<tr><th>Outcome</th><td>Reported – no response (3 weeks)</td></tr>
+
+<tr><th>Where reported</th><td>Email to the co-author named as contact, 22 Nov 2026. No reply by 21 Dec 2026<br><a href="https://doi.org/10.1126/science.ado4245">https://doi.org/10.1126/science.ado4245</a></td></tr>
+<tr><th>Date</th><td>2026-12-21</td></tr>
+</table>
+<h2>Authors' response</h2>
+<p>The authors have not responded. We wrote to the co-author named as the contact for the paper on 22 November 2026 and had no reply by 21 December. If they reply, we will add their response here.</p>
+
+<h2>What it does not change</h2>
+<p>The size and direction of the trend stand. A p-value of 0.08 to 0.21 does not show that drought area is steady. It means this 39-year series cannot settle the question by itself. We did not check the paper's findings that these droughts have become drier and hotter.</p>
+
+<h2>How we checked</h2>
+<p>We added up the yearly area of the 500 largest droughts from the authors' annual maps (CHELSA V2.1, 39 years) and fitted a straight line, as the paper does.</p>
+<table class="data">
+<tr><th>Calculation</th><th>Trend (km² per year)</th><th>p</th></tr>
+<tr><td>Years treated as independent, as in the paper</td><td>49,582 ± 14,851</td><td>0.002</td></tr>
+<tr><td>Year-to-year correlation allowed for, by simulation</td><td>49,582</td><td>0.08</td></tr>
+<tr><td>Year-to-year correlation allowed for, by effective sample size</td><td>49,582</td><td>0.21</td></tr>
+<tr><td>Without the central African drought of 2010–2018, years treated as independent</td><td>34,119 ± 14,304</td><td>0.02</td></tr>
+</table>
+<p>On 21 December 2026 we repeated the simulation with year-to-year correlations of 0.5, 0.65 and 0.75. The p-values were 0.07, 0.14 and 0.23.</p>
+
+<h2>A second question</h2>
+<p>To measure drought damage, the paper removes the long-term trend from the greenness record only where that trend is upward and significant. Downward trends are left in. That tends to make recent droughts look more damaging. We asked whether a version that treats both directions alike had been tried. We have not measured the size of this effect.</p>
+
+<section id="affected" data-entry="chen-et-al-2025-science"></section><script src="/assets/affected.js" defer></script>
+<section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=Chen%20et%20al.%202025%2C%20Science%20%28multiyear%20droughts%3A%20the%20trend%20in%20drought%20area%20is%20not%20significant%20once%20the%20overlap%20between%20years%20is%20counted%29">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>
+<section class="comments"><h2>Discussion</h2><p class="meta" style="display:block">Questions and discussion are welcome: ask other readers, the authors or the maintainer. Authors and developers are especially welcome to reply. Comments use GitHub Discussions (sign in with GitHub). No GitHub account? <a href="/report.html">Write to us</a>.</p>
+<div class="policy"><b>Found a new error?</b> Please tell the authors or data producers first, or <a href="/report.html">report it to us privately</a>. New error claims posted here may be hidden until the responsible party has been contacted. <a href="/about.html#posting">Posting policy</a></div>
+
+<script src="https://giscus.app/client.js" data-repo="klemmeri/climate-errata" data-repo-id="R_kgDOV30cyQ" data-category="Announcements" data-category-id="DIC_kwDOV30cyc4DLu90" data-mapping="pathname" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="preferred_color_scheme" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script></section>
+</div></main>
+<footer class="site"><div class="wrap">Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, School of Meteorology, University of Oklahoma. Content CC BY 4.0; code MIT. Corrections to our own entries are made openly and dated. · <a href="/policies.html">Policies and privacy</a> · <a href="/updates.html">Site updates</a> · <a href="/stats.html">Site statistics</a> · <a href="/report.html">Write to us</a> · <a href="/subscribe.html">Monthly email update</a></div></footer>
+</body></html>

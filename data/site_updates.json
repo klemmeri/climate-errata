@@ -2,6 +2,11 @@
  "_about": "Changes to the Climate Errata website itself (not errata). Newest first. Rendered to updates.html and site-updates.xml by tools/build.py.",
  "updates": [
   {
+   "date": "2026-12-22",
+   "title": "How we choose papers: description corrected",
+   "text": "The home page, How it works and the page on known problems said that since December 2026 we had worked only from a fixed list of the most-cited papers. We worked through that list from 6 to 10 December. Before and since, many papers were chosen one at a time, and those pages now say so. How it works also names the one preprint we have checked outside an author's request."
+  },
+  {
    "date": "2026-12-21",
    "title": "New page: An ocean that never warmed",
    "text": "A demonstration with random numbers. A 100 by 100 grid with no trend in it still gives about 500 points that pass a 5% trend test, and the dots gather into patches that look like regions of change. The page shows why a map of locally significant points needs a test of the whole field or false-discovery control, with the code to rerun it."

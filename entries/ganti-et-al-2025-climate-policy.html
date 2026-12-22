@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><link rel="canonical" href="https://climateerrata.org/entries/ganti-et-al-2025-climate-policy.html">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ganti et al. 2025, Climate Policy (fair shares of carbon removal: the per-person figures were divided by the population of the wrong years) — Climate Errata</title>
+<meta name="description" content="Reported to the authors, still open. The paper works out how much carbon dioxide each region would have to remove to do its fair share. Its abstract says…">
+<link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
+<body>
+<header class="site"><div class="banner"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><path d="M7 27 L13 22 L18 25 L24 15 L29 18 L34 10" fill="none" stroke="#7cc4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 31 L34 31" stroke="currentColor" stroke-opacity=".35" stroke-width="1.6"/><circle cx="24" cy="15" r="5.2" fill="none" stroke="#f4c26b" stroke-width="2.4"/><path d="M27.8 18.8 L31.5 22.5" stroke="#f4c26b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="bt"><span class="bn">Climate Errata</span><span class="tag">Independent, reproducible checks of weather, climate and environmental papers, datasets and code</span><span class="sub">Every finding is tested, sent to the authors or producers first, and recorded openly with code to check it<span class="by"> · Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, University of Oklahoma</span></span></span></a></div></div>
+<nav class="site"><div class="wrap"><a href="/">Register</a><a href="/topics/">Topics</a><a href="/checked.html">What we checked</a><a href="/recommendations.html">Method recommendations</a><a href="/predictions.html">Did it come true?</a><a href="/classics.html">Does it still hold?</a><a href="/records.html">How the record changed</a><a href="/datasets/">Datasets</a><a href="/search.html">Search</a><a href="/doi.html">Discuss a DOI</a><a href="/report.html">Write to us</a><a href="/about.html">How it works</a><a href="/policies.html">Policies</a><a href="/updates.html">Updates</a><a href="https://github.com/klemmeri/climate-errata/discussions">Discussions</a><a href="/subscribe.html">Subscribe</a></div></nav></header>
+
+<main><div class="wrap">
+<p class="meta"><a href="/">← Register</a></p>
+<h1>Ganti et al. 2025, Climate Policy (fair shares of carbon removal: the per-person figures were divided by the population of the wrong years)</h1>
+<div class="meta"><span class="pill status st-reported">Reported to the authors, still open</span><span class="pill type">paper</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: High</a></div>
+<h2>What it is</h2>
+<p>A Climate Policy paper that estimates how much extra carbon removal may be needed for 1.5°C if warming turns out stronger than expected, and how it could be shared fairly among regions.</p>
+<h2>Finding</h2>
+<p>The paper works out how much carbon dioxide each region would have to remove to do its fair share. Its abstract says that, in one pathway, North America&#x27;s share is 13 tonnes per person each year between 2020 and 2100. In the posted code, the population variable for 2020 to 2100 is filled with the years 1990 to 2050, the same as the line above it. The removals for 2020 to 2100 are then divided by a population total that is too small. With the population of 2020 to 2100 the figure is about 7.9 tonnes. In a second pathway, with deeper emission cuts, it goes from 5.3 to about 3.2 tonnes. For East Asia, 3.4 becomes 3.0 and 1.3 becomes 1.1. Regions with fast-growing populations are overstated the most: by our estimate, Africa&#x27;s per-person values are about 125% too high.</p>
+
+<table class="facts">
+<tr><th>Verdict</th><td>Real error (coding mistake; per-person values too high)</td></tr>
+<tr><th>Significance</th><td><strong>High</strong> (Size 2 · Reach 1 · Consequence 2 = 5 of 6)<div class="meta" style="margin-top:4px">Basis: North America&#x27;s per-person figure is 64% too high (S2); recent paper in a policy journal (R1); a number in the abstract changes when the years are corrected (C2)</div></td></tr>
+<tr><th>Outcome</th><td>Reported – no response (3 weeks)</td></tr>
+
+<tr><th>Where reported</th><td>Email to the corresponding author, 27 Nov 2026. No reply by 21 Dec 2026<br><a href="https://doi.org/10.1080/14693062.2025.2481138">https://doi.org/10.1080/14693062.2025.2481138</a></td></tr>
+<tr><th>Date</th><td>2026-12-21</td></tr>
+</table>
+<h2>Authors' response</h2>
+<p>The authors have not responded. We wrote to the corresponding author on 27 November 2026 and had no reply by 21 December. If they reply, we will add their response here.</p>
+
+<h2>What it does not change</h2>
+<p>Each region's total share in tonnes does not use this variable and is not affected. Neither is the paper's estimate of how much extra removal the world may need. North America still has the largest share per person of all ten regions, in all five pathways, and it is still more than halved in the pathway with deeper emission cuts.</p>
+
+<h2>How we checked</h2>
+<p>The two lines in <code>01_remainingcarbonbudget.R</code> that define <code>pop_19902050</code> and <code>pop_20202100</code> select the same years. The second is used for the per-person values in Figure 3. We rebuilt the population sums from Our World in Data history and the SSP2 projection, the sources the authors use. Our sums for 1990 to 2050 match their stored values to within 1%, so we used the same method for 2020 to 2100.</p>
+<table class="data">
+<tr><th>Region (countries we inferred by matching the authors' stored totals)</th><th>Population used, billion person-years</th><th>Population 2020 to 2100</th><th>Per-person values too high by</th></tr>
+<tr><td>North America (US)</td><td>20.3</td><td>33.5</td><td>64%</td></tr>
+<tr><td>South Asia (India)</td><td>83.1</td><td>135.6</td><td>63%</td></tr>
+<tr><td>Africa</td><td>64.7</td><td>146</td><td>about 125%</td></tr>
+<tr><td>Middle East</td><td>30.5</td><td>56.1</td><td>about 84%</td></tr>
+<tr><td>East Asia (mainly China)</td><td>81.4</td><td>92.9</td><td>14%</td></tr>
+<tr><td>Pacific OECD (Japan)</td><td>7.4</td><td>8.2</td><td>10%</td></tr>
+</table>
+<p>In the pathway behind the 13-tonne figure, North America's share per person is 3.8 times East Asia's. With the right years it is about 2.7 times.</p>
+
+<h2>What would settle it</h2>
+<p>Change 1990 and 2050 to 2020 and 2100 in the second line, then rerun both scripts and redraw Figure 3.</p>
+
+<section id="affected" data-entry="ganti-et-al-2025-climate-policy"></section><script src="/assets/affected.js" defer></script>
+<section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=Ganti%20et%20al.%202025%2C%20Climate%20Policy%20%28fair%20shares%20of%20carbon%20removal%3A%20the%20per-person%20figures%20were%20divided%20by%20the%20population%20of%20the%20wrong%20years%29">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>
+<section class="comments"><h2>Discussion</h2><p class="meta" style="display:block">Questions and discussion are welcome: ask other readers, the authors or the maintainer. Authors and developers are especially welcome to reply. Comments use GitHub Discussions (sign in with GitHub). No GitHub account? <a href="/report.html">Write to us</a>.</p>
+<div class="policy"><b>Found a new error?</b> Please tell the authors or data producers first, or <a href="/report.html">report it to us privately</a>. New error claims posted here may be hidden until the responsible party has been contacted. <a href="/about.html#posting">Posting policy</a></div>
+
+<script src="https://giscus.app/client.js" data-repo="klemmeri/climate-errata" data-repo-id="R_kgDOV30cyQ" data-category="Announcements" data-category-id="DIC_kwDOV30cyc4DLu90" data-mapping="pathname" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="preferred_color_scheme" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script></section>
+</div></main>
+<footer class="site"><div class="wrap">Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, School of Meteorology, University of Oklahoma. Content CC BY 4.0; code MIT. Corrections to our own entries are made openly and dated. · <a href="/policies.html">Policies and privacy</a> · <a href="/updates.html">Site updates</a> · <a href="/stats.html">Site statistics</a> · <a href="/report.html">Write to us</a> · <a href="/subscribe.html">Monthly email update</a></div></footer>
+</body></html>

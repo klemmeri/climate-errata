@@ -577,7 +577,7 @@
   {
    "side": "mainstream",
    "outcome": "withauthors",
-   "count": 44
+   "count": 39
   },
   {
    "side": "mainstream",
@@ -1345,6 +1345,46 @@
    "outcome": "flagged",
    "checked": "2026-12-21",
    "entry": "/entries/burton-et-al-2024-nature-climate.html"
+  },
+  {
+   "cite": "Gu et al. 2025, Nature Geoscience",
+   "topic": "Severity and recovery of flash droughts with extreme heat",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-12-21",
+   "entry": "/entries/gu-et-al-2025-nature-geoscience.html"
+  },
+  {
+   "cite": "Young & Hsiang 2024, Nature",
+   "topic": "Long-run deaths after US tropical cyclones",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-12-21",
+   "entry": "/entries/young-hsiang-2024-nature.html"
+  },
+  {
+   "cite": "Moore et al. 2024, PNAS",
+   "topic": "What drives differences in the social cost of carbon",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-12-21",
+   "entry": "/entries/moore-et-al-2024-pnas.html"
+  },
+  {
+   "cite": "Ganti et al. 2025, Climate Policy",
+   "topic": "Fair shares of carbon dioxide removal per person",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-12-21",
+   "entry": "/entries/ganti-et-al-2025-climate-policy.html"
+  },
+  {
+   "cite": "Merchant et al. 2025, Environmental Research Letters",
+   "topic": "Acceleration of sea surface warming",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-12-21",
+   "entry": "/entries/merchant-et-al-2025-environmental-research.html"
   }
  ],
  "other_since": "early November 2026",

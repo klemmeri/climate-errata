@@ -180,6 +180,10 @@
 "title": "esd trend.coef and trend.err (trend per decade)"
 },
 {
+"path": "/entries/ganti-et-al-2025-climate-policy.html",
+"title": "Ganti et al. 2025, Climate Policy (fair shares of carbon removal: the per-person figures were divided by the population of the wrong years)"
+},
+{
 "path": "/entries/geocat-comp-gradient.html",
 "title": "GeoCAT-comp gradient(): Outputs in reverse of documented order"
 },
@@ -194,6 +198,10 @@
 {
 "path": "/entries/gpcc-precipitation-analysis-monthly-v2025-zambia.html",
 "title": "GPCC Precipitation Analysis Monthly v2025: Zambia, southern DR Congo and eastern Angola from January 2020"
+},
+{
+"path": "/entries/gu-et-al-2025-nature-geoscience.html",
+"title": "Gu et al. 2025, Nature Geoscience (hot flash droughts look much worse mostly because they last longer, and the comparison cannot show that heat is the reason)"
 },
 {
 "path": "/entries/hamed-rao-test-default.html",
@@ -260,6 +268,10 @@
 "title": "martinvonk/SPEI (Python): prob_zero=True counts zeros twice, biasing SPI high"
 },
 {
+"path": "/entries/merchant-et-al-2025-environmental-research.html",
+"title": "Merchant et al. 2025, Environmental Research Letters (sea surface warming: a conversion to ocean area was applied upside down)"
+},
+{
 "path": "/entries/meteostat-daily-data.html",
 "title": "Meteostat daily data (NOAA quality flags dropped): NOAA marks suspect values in its daily station archive (GHCN-Daily) with a quality flag"
 },
@@ -270,6 +282,10 @@
 {
 "path": "/entries/modifiedmk-mmky.html",
 "title": "modifiedmk (R) mmky(): Same all-lags flaw since v1.1.0 (2018)"
+},
+{
+"path": "/entries/moore-et-al-2024-pnas.html",
+"title": "Moore et al. 2024, PNAS (social cost of carbon: the shares of variance depend on the order in which the factors were entered)"
 },
 {
 "path": "/entries/mpas-analysis-sea-ice-mean-thickness.html",
@@ -410,6 +426,10 @@
 {
 "path": "/entries/xsdba-xclim-sdba-qdm-bias-adjustment.html",
 "title": "xsdba / xclim.sdba QDM bias adjustment (Ouranos)"
+},
+{
+"path": "/entries/young-hsiang-2024-nature.html",
+"title": "Young & Hsiang 2024, Nature (deaths after US tropical cyclones: the uncertainty on the headline estimate is about three times too small)"
 },
 {
 "path": "/entries/zeng-et-al-2019-ncc-monerie.html",

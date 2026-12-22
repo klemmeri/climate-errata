@@ -1141,6 +1141,24 @@
   "row:120": [
    "land",
    "trend"
+  ],
+  "row:121": [
+   "extreme",
+   "land"
+  ],
+  "row:122": [
+   "tc",
+   "impacts"
+  ],
+  "row:123": [
+   "impacts"
+  ],
+  "row:124": [
+   "impacts"
+  ],
+  "row:125": [
+   "ocean",
+   "warming"
   ]
  }
 }

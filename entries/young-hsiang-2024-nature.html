@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><link rel="canonical" href="https://climateerrata.org/entries/young-hsiang-2024-nature.html">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Young &amp; Hsiang 2024, Nature (deaths after US tropical cyclones: the uncertainty on the headline estimate is about three times too small) — Climate Errata</title>
+<meta name="description" content="Reported to the authors, still open. The paper estimates that a tropical cyclone adds 5.37 (±1.8) deaths per 100,000 people, per m/s of wind speed, over…">
+<link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
+<body>
+<header class="site"><div class="banner"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><path d="M7 27 L13 22 L18 25 L24 15 L29 18 L34 10" fill="none" stroke="#7cc4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 31 L34 31" stroke="currentColor" stroke-opacity=".35" stroke-width="1.6"/><circle cx="24" cy="15" r="5.2" fill="none" stroke="#f4c26b" stroke-width="2.4"/><path d="M27.8 18.8 L31.5 22.5" stroke="#f4c26b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="bt"><span class="bn">Climate Errata</span><span class="tag">Independent, reproducible checks of weather, climate and environmental papers, datasets and code</span><span class="sub">Every finding is tested, sent to the authors or producers first, and recorded openly with code to check it<span class="by"> · Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, University of Oklahoma</span></span></span></a></div></div>
+<nav class="site"><div class="wrap"><a href="/">Register</a><a href="/topics/">Topics</a><a href="/checked.html">What we checked</a><a href="/recommendations.html">Method recommendations</a><a href="/predictions.html">Did it come true?</a><a href="/classics.html">Does it still hold?</a><a href="/records.html">How the record changed</a><a href="/datasets/">Datasets</a><a href="/search.html">Search</a><a href="/doi.html">Discuss a DOI</a><a href="/report.html">Write to us</a><a href="/about.html">How it works</a><a href="/policies.html">Policies</a><a href="/updates.html">Updates</a><a href="https://github.com/klemmeri/climate-errata/discussions">Discussions</a><a href="/subscribe.html">Subscribe</a></div></nav></header>
+
+<main><div class="wrap">
+<p class="meta"><a href="/">← Register</a></p>
+<h1>Young &amp; Hsiang 2024, Nature (deaths after US tropical cyclones: the uncertainty on the headline estimate is about three times too small)</h1>
+<div class="meta"><span class="pill status st-reported">Reported to the authors, still open</span><span class="pill type">paper</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: High</a></div>
+<h2>What it is</h2>
+<p>A Nature paper that estimates how many people die in the 14 years after a tropical cyclone hits a US state.</p>
+<h2>Finding</h2>
+<p>The paper estimates that a tropical cyclone adds 5.37 (±1.8) deaths per 100,000 people, per m/s of wind speed, over the following 172 months, with P = 0.0038. We reran the authors&#x27; data and got 5.35 with the same standard error, 1.8, and the same degrees of freedom. That standard error treats every state and month as independent. The authors say they checked this and found it reasonable. But the estimate adds up effects over 172 months in the same states, so even small links between one month&#x27;s errors and the next build up. Allowing for them within each state gives a standard error of 5.5, and the estimate can then no longer be told apart from zero. Shuffling the storms among states gives the same answer: about 26% of shuffles matched or beat the headline estimate at 172 months. The paper reports P &lt; 0.012 from its own shuffling tests. In the posted code, that kind of figure is an average of separate p-values for months 1 to 172, from a version of the model without lead terms.</p>
+
+<table class="facts">
+<tr><th>Verdict</th><td>Real error (uncertainty understated; the 172-month estimate is not significant once errors are grouped by state)</td></tr>
+<tr><th>Significance</th><td><strong>High</strong> (Size 1 · Reach 2 · Consequence 2 = 5 of 6)<div class="meta" style="margin-top:4px">Basis: The estimate is unchanged but no longer passes the 5% test with errors grouped by state or with shuffled storms (S1); Nature paper with very wide press coverage (R2); the published standard error and P value change in our rerun of the authors&#x27; data (C2)</div></td></tr>
+<tr><th>Outcome</th><td>Reported – no response (3 weeks)</td></tr>
+
+<tr><th>Where reported</th><td>Emails to the corresponding author, 23 Nov and 8 Dec 2026. No reply by 21 Dec 2026<br><a href="https://doi.org/10.1038/s41586-024-07945-5">https://doi.org/10.1038/s41586-024-07945-5</a></td></tr>
+<tr><th>Date</th><td>2026-12-21</td></tr>
+</table>
+<h2>Authors' response</h2>
+<p>The authors have not responded. We wrote to the corresponding author on 23 November and 8 December 2026 and had no reply by 21 December. If they reply, we will add their response here.</p>
+
+<h2>What it does not change</h2>
+<p>We reproduce the central estimate. A wider uncertainty does not show that storms have no long-run effect on deaths. It means these data cannot tell an effect of this size from zero at 172 months. The model without lead terms gives stronger evidence at shorter times: in our shuffles it passes the 5% test up to about month 140. The paper says its single-month tests pass for months before 150.</p>
+
+<h2>How we checked</h2>
+<p>We rebuilt the regression from the authors' posted data and code. The headline model has lead terms, which look at deaths before a storm arrives.</p>
+<table class="data">
+<tr><th>Deaths per 100,000 per m/s, after 172 months</th><th>Headline model</th><th>Model without leads</th></tr>
+<tr><td>Estimate</td><td>5.35</td><td>3.59</td></tr>
+<tr><td>Standard error, all state-months independent (as published)</td><td>1.8</td><td>0.7</td></tr>
+<tr><td>Standard error, grouped by month</td><td>2.4</td><td>1.0</td></tr>
+<tr><td>Standard error, allowing for links between states and over time (Driscoll-Kraay)</td><td>2.4 to 3.0</td><td>1.0 to 1.3</td></tr>
+<tr><td>Standard error, grouped by state</td><td>5.5</td><td>1.7</td></tr>
+<tr><td>Spread of estimates when storms are shuffled</td><td>4.7</td><td>2.3</td></tr>
+<tr><td>Share of shuffles at least as large as the estimate</td><td>26%</td><td>11%</td></tr>
+</table>
+<p>Not every method removes the result. Grouping errors by month gives 2.4, and the estimate would still pass the 5% test (P = 0.02). Driscoll-Kraay errors put it on the borderline. We checked which method to trust by applying each one to shuffled storms, where the true effect is zero. A sound 5% test should raise a false alarm about 5% of the time. The published method did so 58% of the time, grouping by month 57%, Driscoll-Kraay about 43%, and grouping by state 7%. There are only 36 states and Florida carries much of the weight, so we also ran a bootstrap made for small numbers of groups. It gave P = 0.38.</p>
+<p>The shuffle keeps each month's wind speeds but deals them out to states at random, with repeats allowed. It is one of the four shuffles in the authors' code. We ran it 500 times for each model, and 100 to 200 times for the false-alarm test. Swapping whole storm histories between states, another of the four, gave a similar result for the headline model (33% of 300 shuffles). The authors' shuffles used wind data back to 1851, which we did not have, and slightly different seasonal trend terms, so our figures will not match theirs exactly.</p>
+<p>The authors' code finds a two-sided p-value at each month from 1 to 172 and averages them. The paper describes something different: the chance that a shuffle beats the estimate at every month at once. It reports values from 0.0012 to 0.012 across its four shuffles. Averaging in the same way, we got 0.022 for the model without leads and 0.22 for the headline model. Neither the average nor the all-months figure tests the 172-month total.</p>
+
+<h2>What would settle it</h2>
+<p>Report the headline model with standard errors grouped by state, and the shuffling tests for that same model at 172 months.</p>
+
+<section id="affected" data-entry="young-hsiang-2024-nature"></section><script src="/assets/affected.js" defer></script>
+<section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=Young%20%26%20Hsiang%202024%2C%20Nature%20%28deaths%20after%20US%20tropical%20cyclones%3A%20the%20uncertainty%20on%20the%20headline%20estimate%20is%20about%20three%20times%20too%20small%29">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>
+<section class="comments"><h2>Discussion</h2><p class="meta" style="display:block">Questions and discussion are welcome: ask other readers, the authors or the maintainer. Authors and developers are especially welcome to reply. Comments use GitHub Discussions (sign in with GitHub). No GitHub account? <a href="/report.html">Write to us</a>.</p>
+<div class="policy"><b>Found a new error?</b> Please tell the authors or data producers first, or <a href="/report.html">report it to us privately</a>. New error claims posted here may be hidden until the responsible party has been contacted. <a href="/about.html#posting">Posting policy</a></div>
+
+<script src="https://giscus.app/client.js" data-repo="klemmeri/climate-errata" data-repo-id="R_kgDOV30cyQ" data-category="Announcements" data-category-id="DIC_kwDOV30cyc4DLu90" data-mapping="pathname" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="preferred_color_scheme" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script></section>
+</div></main>
+<footer class="site"><div class="wrap">Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, School of Meteorology, University of Oklahoma. Content CC BY 4.0; code MIT. Corrections to our own entries are made openly and dated. · <a href="/policies.html">Policies and privacy</a> · <a href="/updates.html">Site updates</a> · <a href="/stats.html">Site statistics</a> · <a href="/report.html">Write to us</a> · <a href="/subscribe.html">Monthly email update</a></div></footer>
+</body></html>

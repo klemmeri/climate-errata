@@ -1915,6 +1915,129 @@
   ]
  },
  {
+  "id": "gu-et-al-2025-nature-geoscience",
+  "title": "Gu et al. 2025, Nature Geoscience (hot flash droughts look much worse mostly because they last longer, and the comparison cannot show that heat is the reason)",
+  "target": "Gu et al. 2025, Nature Geoscience (hot flash droughts look much worse mostly because they last longer, and the comparison cannot show that heat is the reason)",
+  "type": "paper",
+  "status": "reported",
+  "status_label": "Reported (open)",
+  "status_text": "Reported to the authors, still open",
+  "significance": "High",
+  "reported": "2026-11-23",
+  "updated": "2026-11-22",
+  "summary": "The paper reports that flash droughts with extreme heat are 6.7 to 90.8% more severe, and take 8.3 to 114.3% longer to recover from, than flash droughts without it. A drought counts as hot if the five-day average of daily maximum temperature passes its 90th percentile at any time while it lasts, and severity is the soil moisture deficit added up over the whole event. A longer drought has more chances to contain a hot spell and more time to build up a deficit. Using the authors' own published grid data, we reproduced the severity range exactly. For recovery time we got 9.5 to 104%, close to the published range but not the same. The hot events were also longer in 79% of the grid cells that had both kinds of event, by 25% in the median cell. When we adjusted for the difference in average length, using a regression across cells, the 39% average difference in severity fell to about zero, and the 47% difference in recovery time fell to about 2%.",
+  "verdict": "Method weakness (longer events are more likely to be labelled hot, and event length was not held equal)",
+  "about": "A Nature Geoscience paper that compares flash droughts that come with extreme heat against those that do not, in severity and recovery time.",
+  "dispute": "",
+  "fixed": "",
+  "target_doi": "",
+  "dois": [
+   "10.1038/s41561-025-01719-y"
+  ],
+  "topics": [
+   "extreme",
+   "land"
+  ]
+ },
+ {
+  "id": "young-hsiang-2024-nature",
+  "title": "Young & Hsiang 2024, Nature (deaths after US tropical cyclones: the uncertainty on the headline estimate is about three times too small)",
+  "target": "Young & Hsiang 2024, Nature (deaths after US tropical cyclones: the uncertainty on the headline estimate is about three times too small)",
+  "type": "paper",
+  "status": "reported",
+  "status_label": "Reported (open)",
+  "status_text": "Reported to the authors, still open",
+  "significance": "High",
+  "reported": "2026-11-23",
+  "updated": "2026-11-22",
+  "summary": "The paper estimates that a tropical cyclone adds 5.37 (±1.8) deaths per 100,000 people, per m/s of wind speed, over the following 172 months, with P = 0.0038. We reran the authors' data and got 5.35 with the same standard error, 1.8, and the same degrees of freedom. That standard error treats every state and month as independent. The authors say they checked this and found it reasonable. But the estimate adds up effects over 172 months in the same states, so even small links between one month's errors and the next build up. Allowing for them within each state gives a standard error of 5.5, and the estimate can then no longer be told apart from zero. Shuffling the storms among states gives the same answer: about 26% of shuffles matched or beat the headline estimate at 172 months. The paper reports P < 0.012 from its own shuffling tests. In the posted code, that kind of figure is an average of separate p-values for months 1 to 172, from a version of the model without lead terms.",
+  "verdict": "Real error (uncertainty understated; the 172-month estimate is not significant once errors are grouped by state)",
+  "about": "A Nature paper that estimates how many people die in the 14 years after a tropical cyclone hits a US state.",
+  "dispute": "",
+  "fixed": "",
+  "target_doi": "",
+  "dois": [
+   "10.1038/s41586-024-07945-5"
+  ],
+  "topics": [
+   "tc",
+   "impacts"
+  ]
+ },
+ {
+  "id": "moore-et-al-2024-pnas",
+  "title": "Moore et al. 2024, PNAS (social cost of carbon: the shares of variance depend on the order in which the factors were entered)",
+  "target": "Moore et al. 2024, PNAS (social cost of carbon: the shares of variance depend on the order in which the factors were entered)",
+  "type": "paper",
+  "status": "reported",
+  "status_label": "Reported (open)",
+  "status_text": "Reported to the authors, still open",
+  "significance": "Medium",
+  "reported": "2026-11-26",
+  "updated": "2026-11-22",
+  "summary": "The paper combines 1,823 published estimates of the social cost of carbon and splits their variation among causes: 25% to discounting, 13% to growth damages, 7% to the Earth system and so on. It says this was done after controlling for differences between papers. The posted code enters the paper effects last, in an analysis that gives each factor credit in the order it is entered. So the other factors were credited first, with differences between papers still included. With the paper effects entered first, as the text describes, the share for discounting goes from 25% to 76%, growth damages from 13% to 1%, and the Earth system from 7% to 0.5%. Averaged over 300 random orders, discounting gets 47%.",
+  "verdict": "Real error (the code does not do what the text says; the shares depend on an arbitrary order)",
+  "about": "A PNAS paper that pulls together published estimates of the social cost of carbon and asks which modelling choices make them differ.",
+  "dispute": "",
+  "fixed": "",
+  "target_doi": "",
+  "dois": [
+   "10.1073/pnas.2410733121"
+  ],
+  "topics": [
+   "impacts"
+  ]
+ },
+ {
+  "id": "ganti-et-al-2025-climate-policy",
+  "title": "Ganti et al. 2025, Climate Policy (fair shares of carbon removal: the per-person figures were divided by the population of the wrong years)",
+  "target": "Ganti et al. 2025, Climate Policy (fair shares of carbon removal: the per-person figures were divided by the population of the wrong years)",
+  "type": "paper",
+  "status": "reported",
+  "status_label": "Reported (open)",
+  "status_text": "Reported to the authors, still open",
+  "significance": "High",
+  "reported": "2026-11-27",
+  "updated": "2026-11-22",
+  "summary": "The paper works out how much carbon dioxide each region would have to remove to do its fair share. Its abstract says that, in one pathway, North America's share is 13 tonnes per person each year between 2020 and 2100. In the posted code, the population variable for 2020 to 2100 is filled with the years 1990 to 2050, the same as the line above it. The removals for 2020 to 2100 are then divided by a population total that is too small. With the population of 2020 to 2100 the figure is about 7.9 tonnes. In a second pathway, with deeper emission cuts, it goes from 5.3 to about 3.2 tonnes. For East Asia, 3.4 becomes 3.0 and 1.3 becomes 1.1. Regions with fast-growing populations are overstated the most: by our estimate, Africa's per-person values are about 125% too high.",
+  "verdict": "Real error (coding mistake; per-person values too high)",
+  "about": "A Climate Policy paper that estimates how much extra carbon removal may be needed for 1.5°C if warming turns out stronger than expected, and how it could be shared fairly among regions.",
+  "dispute": "",
+  "fixed": "",
+  "target_doi": "",
+  "dois": [
+   "10.1080/14693062.2025.2481138"
+  ],
+  "topics": [
+   "impacts"
+  ]
+ },
+ {
+  "id": "merchant-et-al-2025-environmental-research",
+  "title": "Merchant et al. 2025, Environmental Research Letters (sea surface warming: a conversion to ocean area was applied upside down)",
+  "target": "Merchant et al. 2025, Environmental Research Letters (sea surface warming: a conversion to ocean area was applied upside down)",
+  "type": "paper",
+  "status": "reported",
+  "status_label": "Reported (open)",
+  "status_text": "Reported to the authors, still open",
+  "significance": "Medium",
+  "reported": "2026-11-27",
+  "updated": "2026-11-22",
+  "summary": "The paper finds that the sea surface warms by 0.17 K per decade for each W/m² of the Earth's energy imbalance. It then converts this to a rate per W/m² of ocean and gets 0.24. The ocean covers less than the whole globe but takes up 89% of the heat, so each square meter of ocean receives more than the global average. The rate per W/m² of ocean must therefore be smaller than 0.17, not larger. With the paper's own figures of 63% and 89%, it is 0.12. Two results that follow from it are also off by a factor of about two: the depth of ocean that warms with the surface is about 640 m, not 323 m, and the share of ocean heat needed to warm the mixed layer is about 14%, not 28%.",
+  "verdict": "Real error (conversion inverted)",
+  "about": "A paper that shows sea surface warming is speeding up and links the rate to the Earth's energy imbalance.",
+  "dispute": "",
+  "fixed": "",
+  "target_doi": "",
+  "dois": [
+   "10.1088/1748-9326/adaa8a"
+  ],
+  "topics": [
+   "ocean",
+   "warming"
+  ]
+ },
+ {
   "id": "pyextremes-gaps",
   "title": "pyextremes: missing data biased return values low",
   "target": "pyextremes (Python extreme-value analysis library), v2.6.1",

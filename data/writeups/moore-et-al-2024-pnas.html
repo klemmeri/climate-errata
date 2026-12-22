@@ -1,0 +1,20 @@
+<h2>Authors' response</h2>
+<p>The authors have not responded. We wrote to the corresponding author on 26 November 2026 and had no reply by 21 December. If they reply, we will add their response here.</p>
+
+<h2>What it does not change</h2>
+<p>The paper's dollar values for the social cost of carbon come from a separate calculation and are not affected. The survey of experts is not affected either.</p>
+
+<h2>How we checked</h2>
+<p>We reran the regression from the authors' posted code, which uses R's <code>anova</code> function. That function gives each factor the variation left over by the factors before it. We changed only the order. The shares below leave out the paper effects, as the published figure does.</p>
+<table class="data">
+<tr><th>Factor</th><th>Published order (papers last)</th><th>Papers first, as the text describes</th><th>Average of 300 orders</th></tr>
+<tr><td>Discounting</td><td>25.2%</td><td>75.7%</td><td>47.1%</td></tr>
+<tr><td>Growth damages</td><td>12.8%</td><td>0.8%</td><td>8.2%</td></tr>
+<tr><td>Earth system</td><td>7.1%</td><td>0.5%</td><td>2.2%</td></tr>
+<tr><td>Distributional weights</td><td>3.1%</td><td>0.1%</td><td>1.8%</td></tr>
+</table>
+<p>The published figure also does not show the paper effects themselves. They account for 62 to 70% of the variation that the regression explains, depending on the order.</p>
+<p>Putting the papers first is not free of problems. Many papers use a single model structure, so controlling for the paper removes most of what could be learned about that structure. That may be why the structural shares nearly vanish.</p>
+
+<h2>What would settle it</h2>
+<p>Give the range of each share over many orders, or an order-free average, and show how much belongs to the papers themselves.</p>

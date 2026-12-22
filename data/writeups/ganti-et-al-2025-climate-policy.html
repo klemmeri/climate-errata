@@ -1,0 +1,21 @@
+<h2>Authors' response</h2>
+<p>The authors have not responded. We wrote to the corresponding author on 27 November 2026 and had no reply by 21 December. If they reply, we will add their response here.</p>
+
+<h2>What it does not change</h2>
+<p>Each region's total share in tonnes does not use this variable and is not affected. Neither is the paper's estimate of how much extra removal the world may need. North America still has the largest share per person of all ten regions, in all five pathways, and it is still more than halved in the pathway with deeper emission cuts.</p>
+
+<h2>How we checked</h2>
+<p>The two lines in <code>01_remainingcarbonbudget.R</code> that define <code>pop_19902050</code> and <code>pop_20202100</code> select the same years. The second is used for the per-person values in Figure 3. We rebuilt the population sums from Our World in Data history and the SSP2 projection, the sources the authors use. Our sums for 1990 to 2050 match their stored values to within 1%, so we used the same method for 2020 to 2100.</p>
+<table class="data">
+<tr><th>Region (countries we inferred by matching the authors' stored totals)</th><th>Population used, billion person-years</th><th>Population 2020 to 2100</th><th>Per-person values too high by</th></tr>
+<tr><td>North America (US)</td><td>20.3</td><td>33.5</td><td>64%</td></tr>
+<tr><td>South Asia (India)</td><td>83.1</td><td>135.6</td><td>63%</td></tr>
+<tr><td>Africa</td><td>64.7</td><td>146</td><td>about 125%</td></tr>
+<tr><td>Middle East</td><td>30.5</td><td>56.1</td><td>about 84%</td></tr>
+<tr><td>East Asia (mainly China)</td><td>81.4</td><td>92.9</td><td>14%</td></tr>
+<tr><td>Pacific OECD (Japan)</td><td>7.4</td><td>8.2</td><td>10%</td></tr>
+</table>
+<p>In the pathway behind the 13-tonne figure, North America's share per person is 3.8 times East Asia's. With the right years it is about 2.7 times.</p>
+
+<h2>What would settle it</h2>
+<p>Change 1990 and 2050 to 2020 and 2100 in the second line, then rerun both scripts and redraw Figure 3.</p>

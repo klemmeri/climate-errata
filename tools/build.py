@@ -31,6 +31,10 @@ def status(r):
         return "reported", "Reported – no response"
     return "reported", "Reported (open)"
 
+def badge(st, label):
+    """Colour class of the status pill: silent cases get their own colour, everything else follows its status."""
+    return "noreply" if label == "Reported – no response" else st
+
 PARTY = {"code": "developers", "dataset": "data producer", "paper": "authors"}
 
 def status_text(typ, label):
@@ -112,7 +116,7 @@ for r in rows:
     cls, tot = sig(r)
     summary = r["found"]
     entries.append(dict(id=sid, title=r["target"], target=r["target"], type=TYPE[r["area"]], status=st,
-                        status_label=label, status_text=status_text(TYPE[r["area"]], label), significance=cls, reported=r["sd"], updated="2026-11-22",
+                        status_label=label, badge=badge(st, label), status_text=status_text(TYPE[r["area"]], label), significance=cls, reported=r["sd"], updated="2026-11-22",
                         summary=summary, verdict=r.get("verdict", ""), about=ABOUT.get(str(r["row"]), ""), dispute=DISPUTES.get(str(r["row"]), ""), fixed=(r.get("fix") or {}).get("date", ""), target_doi=(r.get("target_doi") or "").lower(), dois=find_dois(r)))
     links = []
     if r.get("link"):
@@ -142,7 +146,7 @@ for r in rows:
 <main><div class="wrap">
 <p class="meta"><a href="/">← Register</a></p>
 <h1>{e(r['target'])}</h1>
-<div class="meta"><span class="pill status st-{st}">{e(status_text(TYPE[r["area"]], label))}</span><span class="pill type">{TYPE[r['area']]}</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: {cls}</a></div>
+<div class="meta"><span class="pill status st-{badge(st, label)}">{e(status_text(TYPE[r["area"]], label))}</span><span class="pill type">{TYPE[r['area']]}</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: {cls}</a></div>
 {('<h2>What it is</h2>' + chr(10) + '<p>' + e(ABOUT[str(r["row"])]) + '</p>') if str(r["row"]) in ABOUT else ''}
 <h2>Finding</h2>
 <p>{e(r['found'])}</p>
@@ -287,7 +291,7 @@ items = []
 for ent in entries:
     items.append(dict(kind="entry", tags=ent.get("topics", []), html=(
         f'<article class="entry"><h3><a href="/entries/{e(ent["id"])}.html">{e(ent["title"])}</a></h3>'
-        f'<div class="meta"><span class="pill status st-{e(ent["status"])}">{e(ent.get("status_text") or ent["status_label"])}</span><span class="pill type">{e(ent["type"])}</span>'
+        f'<div class="meta"><span class="pill status st-{e(ent.get("badge") or ent["status"])}">{e(ent.get("status_text") or ent["status_label"])}</span><span class="pill type">{e(ent["type"])}</span>'
         f'<span class="pill sig">Significance: {e(ent["significance"])}</span><span>Reported {e(ent["reported"])}</span></div>'
         f'<p style="margin:6px 0 0">{e(ent["summary"])}</p></article>'),
         sigo={"High": 3, "Medium": 2, "Low": 1}.get(ent["significance"], 0), date=ent["reported"]))

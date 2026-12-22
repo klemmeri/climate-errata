@@ -35,6 +35,8 @@ h2{font-size:21px;margin:32px 0 10px}
 .st-acknowledged{color:var(--info);background:var(--infobg)}
 .st-reported{color:var(--warn);background:var(--warnbg)}
 .st-disputed{color:var(--bad);background:var(--badbg)}
+.st-noreply{color:#6a2fa3;background:#f0e6fa}
+@media (prefers-color-scheme:dark){.st-noreply{color:#cda7f5;background:#2f2140}}
 .type{color:var(--muted);border-color:var(--line)}
 .sig{color:var(--fg);border-color:var(--line)}
 table.facts{border-collapse:collapse;width:100%;margin:10px 0 18px;font-size:15.5px}

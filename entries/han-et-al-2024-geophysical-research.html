@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><link rel="canonical" href="https://climateerrata.org/entries/han-et-al-2024-geophysical-research.html">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Han et al. 2024, Geophysical Research Letters (lake resilience: the test finds a loss in about 4 of 10 lakes even when nothing has changed) — Climate Errata</title>
+<meta name="description" content="Reported to the authors, still open. The paper reports that 46.7% of 1,049 lakes around the world lost resilience significantly between 2000 and 2018…">
+<link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
+<body>
+<header class="site"><div class="banner"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><path d="M7 27 L13 22 L18 25 L24 15 L29 18 L34 10" fill="none" stroke="#7cc4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 31 L34 31" stroke="currentColor" stroke-opacity=".35" stroke-width="1.6"/><circle cx="24" cy="15" r="5.2" fill="none" stroke="#f4c26b" stroke-width="2.4"/><path d="M27.8 18.8 L31.5 22.5" stroke="#f4c26b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="bt"><span class="bn">Climate Errata</span><span class="tag">Independent, reproducible checks of weather, climate and environmental papers, datasets and code</span><span class="sub">Every finding is tested, sent to the authors or producers first, and recorded openly with code to check it<span class="by"> · Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, University of Oklahoma</span></span></span></a></div></div>
+<nav class="site"><div class="wrap"><a href="/">Register</a><a href="/topics/">Topics</a><a href="/checked.html">What we checked</a><a href="/recommendations.html">Method recommendations</a><a href="/predictions.html">Did it come true?</a><a href="/classics.html">Does it still hold?</a><a href="/records.html">How the record changed</a><a href="/datasets/">Datasets</a><a href="/search.html">Search</a><a href="/doi.html">Discuss a DOI</a><a href="/report.html">Write to us</a><a href="/about.html">How it works</a><a href="/policies.html">Policies</a><a href="/updates.html">Updates</a><a href="https://github.com/klemmeri/climate-errata/discussions">Discussions</a><a href="/subscribe.html">Subscribe</a></div></nav></header>
+
+<main><div class="wrap">
+<p class="meta"><a href="/">← Register</a></p>
+<h1>Han et al. 2024, Geophysical Research Letters (lake resilience: the test finds a loss in about 4 of 10 lakes even when nothing has changed)</h1>
+<div class="meta"><span class="pill status st-reported">Reported to the authors, still open</span><span class="pill type">paper</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: High</a></div>
+<h2>What it is</h2>
+<p>A paper that uses satellite measurements of water color to judge whether large lakes are losing their ability to recover from disturbance.</p>
+<h2>Finding</h2>
+<p>The paper reports that 46.7% of 1,049 lakes around the world lost resilience significantly between 2000 and 2018, and 23.5% gained. For each lake it computes four warning signs in a 60-month window that slides one month at a time, then runs a trend test on each. Neighboring windows share 59 of their 60 months, but the trend test assumes that every value is independent. We ran the same steps, as we read them, on made-up lakes whose resilience never changes. The method called 37 to 40% of them a significant loss and 35 to 38% a significant gain. The paper&#x27;s results for the two halves of the record (35% loss and 36% gain, then 39% and 28%) are not far from what unchanging lakes give, though the 28% is lower. The 46.7% cannot be read as the share of lakes that lost resilience.</p>
+
+<table class="facts">
+<tr><th>Verdict</th><td>Method error (trend test applied to overlapping windows; unchanging lakes are often called significant)</td></tr>
+<tr><th>Significance</th><td><strong>High</strong> (Size 2 · Reach 2 · Consequence 1 = 5 of 6)<div class="meta" style="margin-top:4px">Basis: As we read the rule, the method calls about three quarters of unchanging lakes a significant change, so the headline share is not a valid count (S2); press release from the journal&#x27;s publisher and wide news coverage (R2); we tested the method on simulated lakes, because the posted archive holds code but not the monthly lake data (C1)</div></td></tr>
+<tr><th>Outcome</th><td>Reported – no response (3 weeks)</td></tr>
+
+<tr><th>Where reported</th><td>Email to the corresponding author, 28 Nov 2026. No reply by 21 Dec 2026<br><a href="https://doi.org/10.1029/2024GL109298">https://doi.org/10.1029/2024GL109298</a></td></tr>
+<tr><th>Date</th><td>2026-12-21</td></tr>
+</table>
+<h2>Authors' response</h2>
+<p>The authors have not responded. We wrote to the corresponding author on 28 November 2026 and had no reply by 21 December. If they reply, we will add their response here.</p>
+
+<h2>What it does not change</h2>
+<p>Lakes may well be losing resilience. Over the full record the paper finds twice as many losses as gains. Unchanging lakes that vary independently of each other do not give a split that lopsided. Lakes that share the same climate swings sometimes can: when we let 30% of the random month-to-month variation be common to all lakes, a gap that large appeared in 10 to 20% of our simulated sets. So there may be a real decline in some lakes, but this method cannot say how many or which ones. We did not check the paper's link between resilience and population.</p>
+
+<h2>How we checked</h2>
+<p>We followed the posted code (Zenodo 10730380) for removing the season and for the spread, the month-to-month correlation, the skewness and the kurtosis in 60-month windows. The trend test and the loss-or-gain rule are not in the posted code, so we took them from the paper: a Mann-Kendall test on each, and a loss or a gain when at least two agree. The paper says conflicting trends count as no change and gives two against two as an example. We read that to mean a lake is dropped only when two disagree with the other two.</p>
+<p>The simulated lakes have a seasonal cycle and month-to-month memory, and nothing about them changes over time. We ran 4,000 lakes for each case.</p>
+<table class="data">
+<tr><th></th><th>Loss</th><th>Gain</th></tr>
+<tr><td>Paper, 2000 to 2018</td><td>46.7%</td><td>23.5%</td></tr>
+<tr><td>Unchanging lakes, same length</td><td>40%</td><td>36 to 38%</td></tr>
+<tr><td>Paper, 2000 to 2009</td><td>35.1%</td><td>36.4%</td></tr>
+<tr><td>Unchanging lakes, same length</td><td>39%</td><td>35 to 37%</td></tr>
+<tr><td>Paper, 2010 to 2018</td><td>39.1%</td><td>28.3%</td></tr>
+<tr><td>Unchanging lakes, same length</td><td>37 to 39%</td><td>35 to 37%</td></tr>
+</table>
+<p>If a single significant trend in the opposite direction were enough to cancel a result, the false rates would be lower, about 10 to 25% for loss and about the same for gain. The paper's shares would then be well above what unchanging lakes give, but the test would still raise far too many false alarms.</p>
+<p>The ranges in the table cover weak, moderate and strong month-to-month memory. The step in the posted code that should remove the season does not do so, because its sine and cosine terms are always 0 and 1 at whole-month steps. Removing the season properly gives nearly the same false alarm rates, so that is a separate problem.</p>
+
+<h2>What would settle it</h2>
+<p>Compare each lake's trends with those from many simulated lakes that have the same memory, the same shared climate swings and no change, and count only the lakes that stand out.</p>
+
+<section id="affected" data-entry="han-et-al-2024-geophysical-research"></section><script src="/assets/affected.js" defer></script>
+<section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=Han%20et%20al.%202024%2C%20Geophysical%20Research%20Letters%20%28lake%20resilience%3A%20the%20test%20finds%20a%20loss%20in%20about%204%20of%2010%20lakes%20even%20when%20nothing%20has%20changed%29">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>
+<section class="comments"><h2>Discussion</h2><p class="meta" style="display:block">Questions and discussion are welcome: ask other readers, the authors or the maintainer. Authors and developers are especially welcome to reply. Comments use GitHub Discussions (sign in with GitHub). No GitHub account? <a href="/report.html">Write to us</a>.</p>
+<div class="policy"><b>Found a new error?</b> Please tell the authors or data producers first, or <a href="/report.html">report it to us privately</a>. New error claims posted here may be hidden until the responsible party has been contacted. <a href="/about.html#posting">Posting policy</a></div>
+
+<script src="https://giscus.app/client.js" data-repo="klemmeri/climate-errata" data-repo-id="R_kgDOV30cyQ" data-category="Announcements" data-category-id="DIC_kwDOV30cyc4DLu90" data-mapping="pathname" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="preferred_color_scheme" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script></section>
+</div></main>
+<footer class="site"><div class="wrap">Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, School of Meteorology, University of Oklahoma. Content CC BY 4.0; code MIT. Corrections to our own entries are made openly and dated. · <a href="/policies.html">Policies and privacy</a> · <a href="/updates.html">Site updates</a> · <a href="/stats.html">Site statistics</a> · <a href="/report.html">Write to us</a> · <a href="/subscribe.html">Monthly email update</a></div></footer>
+</body></html>

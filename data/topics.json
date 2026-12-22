@@ -1159,6 +1159,24 @@
   "row:125": [
    "ocean",
    "warming"
+  ],
+  "row:126": [
+   "trend",
+   "impacts"
+  ],
+  "row:127": [
+   "precip"
+  ],
+  "row:128": [
+   "impacts"
+  ],
+  "row:129": [
+   "extreme",
+   "precip"
+  ],
+  "row:130": [
+   "ocean",
+   "trend"
   ]
  }
 }

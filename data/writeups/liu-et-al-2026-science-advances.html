@@ -1,0 +1,19 @@
+<h2>Authors' response</h2>
+<p>The authors have not responded. We wrote to the corresponding author and to the author of the code on 27 November 2026 and had no reply by 21 December. If they reply, we will add their response here.</p>
+
+<h2>What it does not change</h2>
+<p>The paper also compares rainfall in the seven days after dust storms with dust-free periods, and runs a weather model with and without dust. Those parts do not use this test, and we did not check them. Dust can affect clouds and rain, and our check does not say otherwise.</p>
+
+<h2>How we checked</h2>
+<p>We read the code posted with the paper (Zenodo 19312677). The second script takes the maximum over the map at each time. The third draws one grid cell at random from the 10-degree box around that maximum, 1,000 times. The fourth counts how often each falls in each range and calls the result significant if the count from the maxima lies outside the middle 95% of the random draws.</p>
+<p>We then ran those steps on simulated daily rain over 50°S to 50°N, with the same distribution everywhere and areas chosen at random.</p>
+<table class="data">
+<tr><th>Area that meets the condition</th><th>Maxima above 50 mm</th><th>Maxima of 10 to 30 mm</th><th>Ranges called significant</th></tr>
+<tr><td>30% of the map</td><td>100%</td><td>0%</td><td>6 of 6</td></tr>
+<tr><td>1% of the map</td><td>49%</td><td>0%</td><td>6 of 6</td></tr>
+<tr><td>0.05% of the map</td><td>4%</td><td>67%</td><td>6 of 6</td></tr>
+</table>
+<p>The paper reports that rain gets lighter as pollution increases. Heavily polluted areas are small, so this method would show that pattern even if pollution had no effect. We do not know the size of each area in the paper, so we cannot say how much of the pattern this explains. The posted scripts also do not say what time step the rain values cover.</p>
+
+<h2>What would settle it</h2>
+<p>Compare all rain values, not only the largest, for places and seasons that are alike with and without dust, and give the size of the area in each group.</p>

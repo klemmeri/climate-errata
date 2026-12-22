@@ -2038,6 +2038,129 @@
   ]
  },
  {
+  "id": "han-et-al-2024-geophysical-research",
+  "title": "Han et al. 2024, Geophysical Research Letters (lake resilience: the test finds a loss in about 4 of 10 lakes even when nothing has changed)",
+  "target": "Han et al. 2024, Geophysical Research Letters (lake resilience: the test finds a loss in about 4 of 10 lakes even when nothing has changed)",
+  "type": "paper",
+  "status": "reported",
+  "status_label": "Reported (open)",
+  "status_text": "Reported to the authors, still open",
+  "significance": "High",
+  "reported": "2026-11-28",
+  "updated": "2026-11-22",
+  "summary": "The paper reports that 46.7% of 1,049 lakes around the world lost resilience significantly between 2000 and 2018, and 23.5% gained. For each lake it computes four warning signs in a 60-month window that slides one month at a time, then runs a trend test on each. Neighboring windows share 59 of their 60 months, but the trend test assumes that every value is independent. We ran the same steps, as we read them, on made-up lakes whose resilience never changes. The method called 37 to 40% of them a significant loss and 35 to 38% a significant gain. The paper's results for the two halves of the record (35% loss and 36% gain, then 39% and 28%) are not far from what unchanging lakes give, though the 28% is lower. The 46.7% cannot be read as the share of lakes that lost resilience.",
+  "verdict": "Method error (trend test applied to overlapping windows; unchanging lakes are often called significant)",
+  "about": "A paper that uses satellite measurements of water color to judge whether large lakes are losing their ability to recover from disturbance.",
+  "dispute": "",
+  "fixed": "",
+  "target_doi": "",
+  "dois": [
+   "10.1029/2024gl109298"
+  ],
+  "topics": [
+   "trend",
+   "impacts"
+  ]
+ },
+ {
+  "id": "liu-et-al-2026-science-advances",
+  "title": "Liu et al. 2026, Science Advances (dust and rainfall: the heaviest rain on the map is tested against rain at random places)",
+  "target": "Liu et al. 2026, Science Advances (dust and rainfall: the heaviest rain on the map is tested against rain at random places)",
+  "type": "paper",
+  "status": "reported",
+  "status_label": "Reported (open)",
+  "status_text": "Reported to the authors, still open",
+  "significance": "Medium",
+  "reported": "2026-11-27",
+  "updated": "2026-11-22",
+  "summary": "The paper says that where there is man-made pollution, dust reduces light rain and increases heavy rain. This rests on Fig. 7, which compares how often rain falls in six ranges with and without dust. In the posted code, the rain value used at each time is the largest value anywhere in the area that meets the condition. The significance test then compares that maximum with rain at one random spot nearby. The largest value will almost always beat a random one, with or without dust. The maximum also depends on how big the area is: a larger area contains heavier extremes. We gave every place on the map the same rainfall, with no dust effect at all. All six ranges came out significant, and a small area showed lighter rain than a large one.",
+  "verdict": "Method error (a maximum is compared with random single values; area size is not accounted for)",
+  "about": "A Science Advances paper that says dust storms increase heavy rainfall around the world, using satellite data and model runs.",
+  "dispute": "",
+  "fixed": "",
+  "target_doi": "",
+  "dois": [
+   "10.1126/sciadv.adw6864"
+  ],
+  "topics": [
+   "precip"
+  ]
+ },
+ {
+  "id": "wagner-et-al-2026-earth-s",
+  "title": "Wagner et al. 2026, Earth's Future (wetland restoration: the abstract gives half of the benefit over protection)",
+  "target": "Wagner et al. 2026, Earth's Future (wetland restoration: the abstract gives half of the benefit over protection)",
+  "type": "paper",
+  "status": "reported",
+  "status_label": "Reported (open)",
+  "status_text": "Reported to the authors, still open",
+  "significance": "High",
+  "reported": "2026-11-27",
+  "updated": "2026-11-22",
+  "summary": "The abstract says that restoring wetlands cuts net greenhouse gas emissions by up to 0.5 billion tonnes of CO2-equivalent a year relative to protection alone. In the authors' posted code, that number is the change from the 2010s to the 2090s under restoration, not the difference from protection. Under protection alone, emissions rise by about 0.6 billion tonnes by the 2090s in the 2°C scenario. With restoration they fall by about 0.5. The difference between the two is 1.0 billion tonnes, about twice the figure in the abstract. In the 4°C scenario, emissions rise by about 0.9 under protection and fall by about 0.1 under restoration, so the difference is again about 1.0. The abstract therefore understates how much restoration cuts emissions compared with protection. The paper's temperature results are not affected.",
+  "verdict": "Real error (wrong baseline in the abstract; the benefit is understated)",
+  "about": "A paper that estimates how much restoring lost wetlands around the world would change greenhouse gas emissions and warming by 2100.",
+  "dispute": "",
+  "fixed": "",
+  "target_doi": "",
+  "dois": [
+   "10.1029/2026ef008632"
+  ],
+  "topics": [
+   "impacts"
+  ]
+ },
+ {
+  "id": "tang-et-al-2025-geophysical-research",
+  "title": "Tang et al. 2025, Geophysical Research Letters (heat and heavy rain: more hot days raise the synchrony score even when heat and rain are unrelated)",
+  "target": "Tang et al. 2025, Geophysical Research Letters (heat and heavy rain: more hot days raise the synchrony score even when heat and rain are unrelated)",
+  "type": "paper",
+  "status": "reported",
+  "status_label": "Reported (open)",
+  "status_text": "Reported to the authors, still open",
+  "significance": "Medium",
+  "reported": "2026-11-28",
+  "updated": "2026-11-22",
+  "summary": "The paper reports that extreme heat and heavy rain have become more synchronized: a score rose by 34% from 1979 to 2023 and could rise by 87% by 2100. The score counts heat and rain events that fall within a few days of each other. Heat events are days above a fixed limit from 1981 to 2010, so they become more common as the climate warms. More events mean more matches by chance. We tested this at 91 weather stations by pairing each year's heat with the rain of other years, which breaks any real link. The score still rose by 28% when each country counts equally, against 33% for the real pairing, and the difference is well within the noise. When each station counts equally, the shuffled score rose more than the real one.",
+  "verdict": "Method weakness (no comparison with chance)",
+  "about": "A paper that asks whether extreme heat and heavy rain are happening closer together in time as the climate warms.",
+  "dispute": "",
+  "fixed": "",
+  "target_doi": "",
+  "dois": [
+   "10.1029/2024gl113021"
+  ],
+  "topics": [
+   "extreme",
+   "precip"
+  ]
+ },
+ {
+  "id": "mohamed-et-al-2025-ocean-science",
+  "title": "Mohamed et al. 2025, Ocean Science (North Sea warming: the \"doubled\" rate after 2013 depends on starting in a cold year)",
+  "target": "Mohamed et al. 2025, Ocean Science (North Sea warming: the \"doubled\" rate after 2013 depends on starting in a cold year)",
+  "type": "paper",
+  "status": "reported",
+  "status_label": "Reported (open)",
+  "status_text": "Reported to the authors, still open",
+  "significance": "Medium",
+  "reported": "2026-11-29",
+  "updated": "2026-11-22",
+  "summary": "The abstract says that North Sea warming has doubled, from 0.4°C per decade before 2013 to 0.8°C per decade after. We used the same public data set and got nearly the same numbers, 0.41 and 0.76. But 2013 was the coldest year there since 1996. Starting one year later, in 2014, gives 0.47°C per decade, close to the long-term rate of 0.39. Twelve years is also a short record for a sea this variable. If the sea had warmed steadily at the long-term rate, a stretch like the last 12 years would still show a trend this large about 14% of the time. The paper gives no uncertainty for the two rates and no test of the difference.",
+  "verdict": "Method weakness (the doubling is not tested and depends on the starting year)",
+  "about": "A paper that looks at how fast the North Sea is warming and how marine heatwaves there have changed since 1982.",
+  "dispute": "",
+  "fixed": "",
+  "target_doi": "",
+  "dois": [
+   "10.5194/os-21-2505-2025"
+  ],
+  "topics": [
+   "ocean",
+   "trend"
+  ]
+ },
+ {
   "id": "pyextremes-gaps",
   "title": "pyextremes: missing data biased return values low",
   "target": "pyextremes (Python extreme-value analysis library), v2.6.1",

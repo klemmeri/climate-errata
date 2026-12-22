@@ -577,7 +577,7 @@
   {
    "side": "mainstream",
    "outcome": "withauthors",
-   "count": 39
+   "count": 34
   },
   {
    "side": "mainstream",
@@ -1385,6 +1385,46 @@
    "outcome": "flagged",
    "checked": "2026-12-21",
    "entry": "/entries/merchant-et-al-2025-environmental-research.html"
+  },
+  {
+   "cite": "Han et al. 2024, Geophysical Research Letters",
+   "topic": "Resilience of the world's large lakes",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-12-21",
+   "entry": "/entries/han-et-al-2024-geophysical-research.html"
+  },
+  {
+   "cite": "Liu et al. 2026, Science Advances",
+   "topic": "Effect of dust on light and heavy rainfall",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-12-21",
+   "entry": "/entries/liu-et-al-2026-science-advances.html"
+  },
+  {
+   "cite": "Wagner et al. 2026, Earth's Future",
+   "topic": "Greenhouse gas effect of restoring wetlands",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-12-21",
+   "entry": "/entries/wagner-et-al-2026-earth-s.html"
+  },
+  {
+   "cite": "Tang et al. 2025, Geophysical Research Letters",
+   "topic": "Synchrony of extreme heat and heavy rain",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-12-21",
+   "entry": "/entries/tang-et-al-2025-geophysical-research.html"
+  },
+  {
+   "cite": "Mohamed et al. 2025, Ocean Science",
+   "topic": "Speed of warming in the North Sea",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-12-21",
+   "entry": "/entries/mohamed-et-al-2025-ocean-science.html"
   }
  ],
  "other_since": "early November 2026",

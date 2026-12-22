@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><link rel="canonical" href="https://climateerrata.org/entries/wagner-et-al-2026-earth-s.html">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wagner et al. 2026, Earth&#x27;s Future (wetland restoration: the abstract gives half of the benefit over protection) — Climate Errata</title>
+<meta name="description" content="Reported to the authors, still open. The abstract says that restoring wetlands cuts net greenhouse gas emissions by up to 0.5 billion tonnes of…">
+<link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
+<body>
+<header class="site"><div class="banner"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><path d="M7 27 L13 22 L18 25 L24 15 L29 18 L34 10" fill="none" stroke="#7cc4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 31 L34 31" stroke="currentColor" stroke-opacity=".35" stroke-width="1.6"/><circle cx="24" cy="15" r="5.2" fill="none" stroke="#f4c26b" stroke-width="2.4"/><path d="M27.8 18.8 L31.5 22.5" stroke="#f4c26b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="bt"><span class="bn">Climate Errata</span><span class="tag">Independent, reproducible checks of weather, climate and environmental papers, datasets and code</span><span class="sub">Every finding is tested, sent to the authors or producers first, and recorded openly with code to check it<span class="by"> · Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, University of Oklahoma</span></span></span></a></div></div>
+<nav class="site"><div class="wrap"><a href="/">Register</a><a href="/topics/">Topics</a><a href="/checked.html">What we checked</a><a href="/recommendations.html">Method recommendations</a><a href="/predictions.html">Did it come true?</a><a href="/classics.html">Does it still hold?</a><a href="/records.html">How the record changed</a><a href="/datasets/">Datasets</a><a href="/search.html">Search</a><a href="/doi.html">Discuss a DOI</a><a href="/report.html">Write to us</a><a href="/about.html">How it works</a><a href="/policies.html">Policies</a><a href="/updates.html">Updates</a><a href="https://github.com/klemmeri/climate-errata/discussions">Discussions</a><a href="/subscribe.html">Subscribe</a></div></nav></header>
+
+<main><div class="wrap">
+<p class="meta"><a href="/">← Register</a></p>
+<h1>Wagner et al. 2026, Earth&#x27;s Future (wetland restoration: the abstract gives half of the benefit over protection)</h1>
+<div class="meta"><span class="pill status st-reported">Reported to the authors, still open</span><span class="pill type">paper</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: High</a></div>
+<h2>What it is</h2>
+<p>A paper that estimates how much restoring lost wetlands around the world would change greenhouse gas emissions and warming by 2100.</p>
+<h2>Finding</h2>
+<p>The abstract says that restoring wetlands cuts net greenhouse gas emissions by up to 0.5 billion tonnes of CO2-equivalent a year relative to protection alone. In the authors&#x27; posted code, that number is the change from the 2010s to the 2090s under restoration, not the difference from protection. Under protection alone, emissions rise by about 0.6 billion tonnes by the 2090s in the 2°C scenario. With restoration they fall by about 0.5. The difference between the two is 1.0 billion tonnes, about twice the figure in the abstract. In the 4°C scenario, emissions rise by about 0.9 under protection and fall by about 0.1 under restoration, so the difference is again about 1.0. The abstract therefore understates how much restoration cuts emissions compared with protection. The paper&#x27;s temperature results are not affected.</p>
+
+<table class="facts">
+<tr><th>Verdict</th><td>Real error (wrong baseline in the abstract; the benefit is understated)</td></tr>
+<tr><th>Significance</th><td><strong>High</strong> (Size 2 · Reach 1 · Consequence 2 = 5 of 6)<div class="meta" style="margin-top:4px">Basis: The benefit over protection is about twice the published figure (S2); recent paper in a specialist journal (R1); the authors&#x27; own stored results give the corrected number (C2)</div></td></tr>
+<tr><th>Outcome</th><td>Reported – no response (3 weeks)</td></tr>
+
+<tr><th>Where reported</th><td>Email to both corresponding authors, 27 Nov 2026. No reply by 21 Dec 2026<br><a href="https://doi.org/10.1029/2026EF008632">https://doi.org/10.1029/2026EF008632</a></td></tr>
+<tr><th>Date</th><td>2026-12-21</td></tr>
+</table>
+<h2>Authors' response</h2>
+<p>The authors have not responded. We wrote to both corresponding authors on 27 November 2026 and had no reply by 21 December. If they reply, we will add their response here.</p>
+
+<h2>What it does not change</h2>
+<p>The paper's main finding holds: restoration gives lower net emissions than protection alone, and the gap is larger than the abstract says. The temperature effect comes from a separate calculation that does compare restoration with protection. We reran it with 11 of the 66 model versions the authors used and got −0.028°C and −0.006°C, against the published −0.03°C and −0.007°C.</p>
+
+<h2>How we checked</h2>
+<p>The notebook for Figures 6 and 7 (Zenodo 19332269) subtracts the average for 2010 to 2019 from the average for the 2090s in each scenario, and its saved output shows the results. We subtracted protection from restoration. Rebuilding the difference from the separate methane, carbon storage and drained-soil numbers gave the same answer.</p>
+<table class="data">
+<tr><th>Billion tonnes of CO2-equivalent per year, 2090s</th><th>2°C scenario</th><th>4°C scenario</th></tr>
+<tr><td>Protection, change from the 2010s</td><td>+0.58</td><td>+0.87</td></tr>
+<tr><td>Restoration, change from the 2010s</td><td>−0.46</td><td>−0.11</td></tr>
+<tr><td>Restoration compared with protection</td><td>−1.04</td><td>−0.98</td></tr>
+<tr><td>Abstract, "relative to protection alone"</td><td colspan="2">up to −0.5</td></tr>
+</table>
+<p>The results section gives the same changes in rounded form: +0.6 and −0.5 in the 2°C scenario, and +0.9 and −0.1 in the 4°C scenario. That puts the difference at about 1.0 to 1.1, so the problem can be seen from the paper itself.</p>
+
+<h2>What would settle it</h2>
+<p>Change the abstract and conclusion to say about 1.0 billion tonnes a year relative to protection alone, or up to about 0.5 relative to the 2010s.</p>
+
+<section id="affected" data-entry="wagner-et-al-2026-earth-s"></section><script src="/assets/affected.js" defer></script>
+<section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=Wagner%20et%20al.%202026%2C%20Earth%27s%20Future%20%28wetland%20restoration%3A%20the%20abstract%20gives%20half%20of%20the%20benefit%20over%20protection%29">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>
+<section class="comments"><h2>Discussion</h2><p class="meta" style="display:block">Questions and discussion are welcome: ask other readers, the authors or the maintainer. Authors and developers are especially welcome to reply. Comments use GitHub Discussions (sign in with GitHub). No GitHub account? <a href="/report.html">Write to us</a>.</p>
+<div class="policy"><b>Found a new error?</b> Please tell the authors or data producers first, or <a href="/report.html">report it to us privately</a>. New error claims posted here may be hidden until the responsible party has been contacted. <a href="/about.html#posting">Posting policy</a></div>
+
+<script src="https://giscus.app/client.js" data-repo="klemmeri/climate-errata" data-repo-id="R_kgDOV30cyQ" data-category="Announcements" data-category-id="DIC_kwDOV30cyc4DLu90" data-mapping="pathname" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="preferred_color_scheme" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script></section>
+</div></main>
+<footer class="site"><div class="wrap">Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, School of Meteorology, University of Oklahoma. Content CC BY 4.0; code MIT. Corrections to our own entries are made openly and dated. · <a href="/policies.html">Policies and privacy</a> · <a href="/updates.html">Site updates</a> · <a href="/stats.html">Site statistics</a> · <a href="/report.html">Write to us</a> · <a href="/subscribe.html">Monthly email update</a></div></footer>
+</body></html>

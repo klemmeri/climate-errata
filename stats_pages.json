@@ -208,6 +208,10 @@
 "title": "Hamed–Rao test default (pyMannKendall, modifiedmk): About 2× the nominal false-positive rate on white noise"
 },
 {
+"path": "/entries/han-et-al-2024-geophysical-research.html",
+"title": "Han et al. 2024, Geophysical Research Letters (lake resilience: the test finds a loss in about 4 of 10 lakes even when nothing has changed)"
+},
+{
 "path": "/entries/han-et-al-2024-nature.html",
 "title": "Han et al. 2024, Nature (streamflow timing and snow: the later streamflow in low-snow catchments comes mainly from precipitation timing, not from snow loss): A catchment's snowfall fraction changes for two reasons"
 },
@@ -260,6 +264,10 @@
 "title": "Liu et al. 2026, Nat Commun (intense tropical-cyclone season length)"
 },
 {
+"path": "/entries/liu-et-al-2026-science-advances.html",
+"title": "Liu et al. 2026, Science Advances (dust and rainfall: the heaviest rain on the map is tested against rain at random places)"
+},
+{
 "path": "/entries/lmoments3-1-0-8-and-standard.html",
 "title": "lmoments3 1.0.8 (Ouranos; L-moment engine behind xclim PWM fits) and standard_precip SPI"
 },
@@ -282,6 +290,10 @@
 {
 "path": "/entries/modifiedmk-mmky.html",
 "title": "modifiedmk (R) mmky(): Same all-lags flaw since v1.1.0 (2018)"
+},
+{
+"path": "/entries/mohamed-et-al-2025-ocean-science.html",
+"title": "Mohamed et al. 2025, Ocean Science (North Sea warming: the \"doubled\" rate after 2013 depends on starting in a cold year)"
 },
 {
 "path": "/entries/moore-et-al-2024-pnas.html",
@@ -388,8 +400,16 @@
 "title": "Stefani 2026, Atmosphere (solar and anthropogenic climate drivers: aa weight and CO2 sensitivity)"
 },
 {
+"path": "/entries/tang-et-al-2025-geophysical-research.html",
+"title": "Tang et al. 2025, Geophysical Research Letters (heat and heavy rain: more hot days raise the synchrony score even when heat and rain are unrelated)"
+},
+{
 "path": "/entries/tcpypi.html",
 "title": "tcpyPI (hurricane potential intensity): Published fix never implemented"
+},
+{
+"path": "/entries/wagner-et-al-2026-earth-s.html",
+"title": "Wagner et al. 2026, Earth's Future (wetland restoration: the abstract gives half of the benefit over protection)"
 },
 {
 "path": "/entries/wang-tian-2025-j-hydrometeorology.html",

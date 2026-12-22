@@ -1,0 +1,23 @@
+<h2>Authors' response</h2>
+<p>The authors have not responded. We wrote to the corresponding author on 28 November 2026 and had no reply by 21 December. If they reply, we will add their response here.</p>
+
+<h2>What it does not change</h2>
+<p>Lakes may well be losing resilience. Over the full record the paper finds twice as many losses as gains. Unchanging lakes that vary independently of each other do not give a split that lopsided. Lakes that share the same climate swings sometimes can: when we let 30% of the random month-to-month variation be common to all lakes, a gap that large appeared in 10 to 20% of our simulated sets. So there may be a real decline in some lakes, but this method cannot say how many or which ones. We did not check the paper's link between resilience and population.</p>
+
+<h2>How we checked</h2>
+<p>We followed the posted code (Zenodo 10730380) for removing the season and for the spread, the month-to-month correlation, the skewness and the kurtosis in 60-month windows. The trend test and the loss-or-gain rule are not in the posted code, so we took them from the paper: a Mann-Kendall test on each, and a loss or a gain when at least two agree. The paper says conflicting trends count as no change and gives two against two as an example. We read that to mean a lake is dropped only when two disagree with the other two.</p>
+<p>The simulated lakes have a seasonal cycle and month-to-month memory, and nothing about them changes over time. We ran 4,000 lakes for each case.</p>
+<table class="data">
+<tr><th></th><th>Loss</th><th>Gain</th></tr>
+<tr><td>Paper, 2000 to 2018</td><td>46.7%</td><td>23.5%</td></tr>
+<tr><td>Unchanging lakes, same length</td><td>40%</td><td>36 to 38%</td></tr>
+<tr><td>Paper, 2000 to 2009</td><td>35.1%</td><td>36.4%</td></tr>
+<tr><td>Unchanging lakes, same length</td><td>39%</td><td>35 to 37%</td></tr>
+<tr><td>Paper, 2010 to 2018</td><td>39.1%</td><td>28.3%</td></tr>
+<tr><td>Unchanging lakes, same length</td><td>37 to 39%</td><td>35 to 37%</td></tr>
+</table>
+<p>If a single significant trend in the opposite direction were enough to cancel a result, the false rates would be lower, about 10 to 25% for loss and about the same for gain. The paper's shares would then be well above what unchanging lakes give, but the test would still raise far too many false alarms.</p>
+<p>The ranges in the table cover weak, moderate and strong month-to-month memory. The step in the posted code that should remove the season does not do so, because its sine and cosine terms are always 0 and 1 at whole-month steps. Removing the season properly gives nearly the same false alarm rates, so that is a separate problem.</p>
+
+<h2>What would settle it</h2>
+<p>Compare each lake's trends with those from many simulated lakes that have the same memory, the same shared climate swings and no change, and count only the lakes that stand out.</p>

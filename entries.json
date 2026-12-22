@@ -1997,32 +1997,6 @@
   ]
  },
  {
-  "id": "gu-et-al-2025-nature-geoscience",
-  "title": "Gu et al. 2025, Nature Geoscience (hot flash droughts look much worse mostly because they last longer, and the comparison cannot show that heat is the reason)",
-  "target": "Gu et al. 2025, Nature Geoscience (hot flash droughts look much worse mostly because they last longer, and the comparison cannot show that heat is the reason)",
-  "type": "paper",
-  "status": "reported",
-  "status_label": "Reported – no response",
-  "badge": "noreply",
-  "status_text": "Reported to the authors, no reply after 3 weeks",
-  "significance": "High",
-  "reported": "2026-11-23",
-  "updated": "2026-11-22",
-  "summary": "The paper reports that flash droughts with extreme heat are 6.7 to 90.8% more severe, and take 8.3 to 114.3% longer to recover from, than flash droughts without it. A drought counts as hot if the five-day average of daily maximum temperature passes its 90th percentile at any time while it lasts, and severity is the soil moisture deficit added up over the whole event. A longer drought has more chances to contain a hot spell and more time to build up a deficit. Using the authors' own published grid data, we reproduced the severity range exactly. For recovery time we got 9.5 to 104%, close to the published range but not the same. The hot events were also longer in 79% of the grid cells that had both kinds of event, by 25% in the median cell. When we adjusted for the difference in average length, using a regression across cells, the 39% average difference in severity fell to about zero, and the 47% difference in recovery time fell to about 2%.",
-  "verdict": "Method weakness (longer events are more likely to be labelled hot, and event length was not held equal)",
-  "about": "A Nature Geoscience paper that compares flash droughts that come with extreme heat against those that do not, in severity and recovery time.",
-  "dispute": "",
-  "fixed": "",
-  "target_doi": "",
-  "dois": [
-   "10.1038/s41561-025-01719-y"
-  ],
-  "topics": [
-   "extreme",
-   "land"
-  ]
- },
- {
   "id": "young-hsiang-2024-nature",
   "title": "Young & Hsiang 2024, Nature (deaths after US tropical cyclones: the uncertainty on the headline estimate is about three times too small)",
   "target": "Young & Hsiang 2024, Nature (deaths after US tropical cyclones: the uncertainty on the headline estimate is about three times too small)",

@@ -577,7 +577,7 @@
   {
    "side": "mainstream",
    "outcome": "withauthors",
-   "count": 28
+   "count": 29
   },
   {
    "side": "mainstream",
@@ -1345,14 +1345,6 @@
    "outcome": "flagged",
    "checked": "2026-12-21",
    "entry": "/entries/burton-et-al-2024-nature-climate.html"
-  },
-  {
-   "cite": "Gu et al. 2025, Nature Geoscience",
-   "topic": "Severity and recovery of flash droughts with extreme heat",
-   "side": "mainstream",
-   "outcome": "flagged",
-   "checked": "2026-12-21",
-   "entry": "/entries/gu-et-al-2025-nature-geoscience.html"
   },
   {
    "cite": "Young & Hsiang 2024, Nature",

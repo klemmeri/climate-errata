@@ -1573,23 +1573,6 @@
   "sd": "2026-11-22"
  },
  {
-  "row": 121,
-  "area": "Paper",
-  "target": "Gu et al. 2025, Nature Geoscience (hot flash droughts look much worse mostly because they last longer, and the comparison cannot show that heat is the reason)",
-  "link": "https://doi.org/10.1038/s41561-025-01719-y",
-  "doi": null,
-  "found": "The paper reports that flash droughts with extreme heat are 6.7 to 90.8% more severe, and take 8.3 to 114.3% longer to recover from, than flash droughts without it. A drought counts as hot if the five-day average of daily maximum temperature passes its 90th percentile at any time while it lasts, and severity is the soil moisture deficit added up over the whole event. A longer drought has more chances to contain a hot spell and more time to build up a deficit. Using the authors' own published grid data, we reproduced the severity range exactly. For recovery time we got 9.5 to 104%, close to the published range but not the same. The hot events were also longer in 79% of the grid cells that had both kinds of event, by 25% in the median cell. When we adjusted for the difference in average length, using a regression across cells, the 39% average difference in severity fell to about zero, and the 47% difference in recovery time fell to about 2%.",
-  "verdict": "Method weakness (longer events are more likely to be labelled hot, and event length was not held equal)",
-  "outcome": "Reported – no response (3 weeks)",
-  "reported": "Emails to the corresponding author, 23 Nov and 8 Dec 2026. No reply by 21 Dec 2026",
-  "date": "2026-12-21",
-  "S": 2,
-  "R": 2,
-  "C": 1,
-  "basis": "Nearly all of the headline difference goes away once event length is accounted for (S2); more than 130 citations by November 2026 (R2); our test uses cell averages, not single events, and heat could itself lengthen droughts (C1)",
-  "sd": "2026-11-23"
- },
- {
   "row": 122,
   "area": "Paper",
   "target": "Young & Hsiang 2024, Nature (deaths after US tropical cyclones: the uncertainty on the headline estimate is about three times too small)",

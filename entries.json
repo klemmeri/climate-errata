@@ -2350,6 +2350,162 @@
   ]
  },
  {
+  "id": "zhuang-et-al-2026-agu-advances",
+  "title": "Zhuang et al. 2026, AGU Advances (Singapore storms: the trend test counts overlapping five-year windows as separate evidence)",
+  "target": "Zhuang et al. 2026, AGU Advances (Singapore storms: the trend test counts overlapping five-year windows as separate evidence)",
+  "type": "paper",
+  "status": "reported",
+  "status_label": "Reported – no response",
+  "badge": "noreply",
+  "status_text": "Reported to the authors, no reply after 3 weeks",
+  "significance": "Medium",
+  "reported": "2026-11-27",
+  "updated": "2026-11-22",
+  "summary": "The paper reports that extreme storms over Singapore have grown larger and longer-lasting since 1980, and calls three of its four trends statistically significant. Each point in those trends comes from all the storms in a five-year window, and the window slides one year at a time. Neighboring points share four of their five years, but the trend test assumes that every point is independent. We ran the same test on made-up 45-year records with no trend at all. It called 37% of them significant, when it should flag 5%. For the ten-year averages used in another figure, it was 54%. The trends may be real, but this test cannot show it.",
+  "verdict": "Method error (trend test applied to overlapping windows)",
+  "about": "A paper that uses hourly rain gauge records and rainfall maps to ask whether the heaviest storms over Singapore are getting larger and lasting longer.",
+  "dispute": "",
+  "fixed": "",
+  "target_doi": "",
+  "dois": [
+   "10.1029/2026av002370"
+  ],
+  "topics": [
+   "trend",
+   "extreme"
+  ]
+ },
+ {
+  "id": "uehling-schreck-2024-journal-of-climate",
+  "title": "Uehling & Schreck 2024, Journal of Climate (hurricane rainfall: the increase is real evidence, but not at 99.9%)",
+  "target": "Uehling & Schreck 2024, Journal of Climate (hurricane rainfall: the increase is real evidence, but not at 99.9%)",
+  "type": "paper",
+  "status": "reported",
+  "status_label": "Reported – no response",
+  "badge": "noreply",
+  "status_text": "Reported to the authors, no reply after 3 weeks",
+  "significance": "Medium",
+  "reported": "2026-11-28",
+  "updated": "2026-11-22",
+  "summary": "The paper compares the heaviest hurricane and tropical storm rainfall in 1951 to 1970 with 2001 to 2020 across the eastern and central United States. It rose over 70% of the area, and the paper says the chance of that happening by luck is infinitesimally small, with more than 99.9% confidence. It does not say how that was worked out. One storm soaks thousands of map points at once, so the points are not separate pieces of evidence. We rebuilt the comparison from the same rainfall data and got 68%. We then shuffled whole years between the two periods, which keeps each storm intact. Luck alone gave an area that large 2 to 4% of the time. The increase passes the usual 95% test, but not 99.9%.",
+  "verdict": "Overstated significance (nearby points are not independent)",
+  "about": "A paper that asks whether the heaviest rain from hurricanes and tropical storms in the United States has increased since the 1950s.",
+  "dispute": "",
+  "fixed": "",
+  "target_doi": "",
+  "dois": [
+   "10.1175/jcli-d-23-0327.1"
+  ],
+  "topics": [
+   "tc",
+   "trend"
+  ]
+ },
+ {
+  "id": "wodzicki-et-al-2024-journal-of",
+  "title": "Wodzicki et al. 2024, Journal of Applied Meteorology and Climatology (heat stress in the Southeast: airport wind instruments changed, and lower wind readings raise the daytime trend)",
+  "target": "Wodzicki et al. 2024, Journal of Applied Meteorology and Climatology (heat stress in the Southeast: airport wind instruments changed, and lower wind readings raise the daytime trend)",
+  "type": "paper",
+  "status": "reported",
+  "status_label": "Reported – no response",
+  "badge": "noreply",
+  "status_text": "Reported to the authors, no reply after 3 weeks",
+  "significance": "Medium",
+  "reported": "2026-11-30",
+  "updated": "2026-11-22",
+  "summary": "The paper measures trends in heat stress at 39 airports in the southeastern United States from 1950 to 2023. Its measure, wet-bulb globe temperature, goes up when the wind drops. The paper says the weather records are quality controlled for instrument changes. That control catches bad values, but it does not adjust for new instruments. Airport wind sensors were replaced in the 1990s and again in the 2000s, and the readings fell by about 15% in all. We estimate that this alone adds about 0.05 to 0.07°F per decade to afternoon heat stress. At Daytona Beach, which has the paper's largest daytime trend at 0.45°F per decade, summer afternoon wind readings fell by 30%. That would account for about a third of the trend.",
+  "verdict": "Data problem (instrument changes not removed)",
+  "about": "A paper on how summer heat stress has changed since 1950 in the southeastern United States, by day and by night.",
+  "dispute": "",
+  "fixed": "",
+  "target_doi": "",
+  "dois": [
+   "10.1175/jamc-d-24-0009.1"
+  ],
+  "topics": [
+   "extreme",
+   "temp"
+  ]
+ },
+ {
+  "id": "dash-et-al-2025-journal-of",
+  "title": "Dash et al. 2025, Journal of Atmospheric and Oceanic Technology (global sea surface warming: the published rate is well below other records)",
+  "target": "Dash et al. 2025, Journal of Atmospheric and Oceanic Technology (global sea surface warming: the published rate is well below other records)",
+  "type": "paper",
+  "status": "reported",
+  "status_label": "Reported – no response",
+  "badge": "noreply",
+  "status_text": "Reported to the authors, no reply after 3 weeks",
+  "significance": "Medium",
+  "reported": "2026-11-30",
+  "updated": "2026-11-22",
+  "summary": "The paper gives the warming of the global sea surface from 1982 to 2022 as 0.07°C per decade, with a margin of 6%. Two standard NOAA records give 0.12 and 0.10 for the same years. We tried several ways of making the global average, with and without weighting by area and with and without sea ice removed. The results ran from 0.09 to 0.17, and none came down to 0.07. A later study that uses the same family of satellite data puts the rate at 0.06 for the late 1980s, rising to 0.27 by 2019 to 2023, so an average of 0.07 over all 41 years does not fit. The paper does not say how it formed the global average or compare its rate with other records.",
+  "verdict": "Likely error (global rate too low; cause unknown)",
+  "about": "A paper that uses satellite records to measure long-term change in sea surface temperature, sea level and ocean chlorophyll.",
+  "dispute": "",
+  "fixed": "",
+  "target_doi": "",
+  "dois": [
+   "10.1175/jtech-d-24-0007.1"
+  ],
+  "topics": [
+   "ocean",
+   "trend"
+  ]
+ },
+ {
+  "id": "samara-et-al-2026-journal-of",
+  "title": "Samara et al. 2026, Journal of Climate (drying in southern Australia: three of the five records have a known data problem there)",
+  "target": "Samara et al. 2026, Journal of Climate (drying in southern Australia: three of the five records have a known data problem there)",
+  "type": "paper",
+  "status": "reported",
+  "status_label": "Reported – no response",
+  "badge": "noreply",
+  "status_text": "Reported to the authors, no reply after 3 weeks",
+  "significance": "Medium",
+  "reported": "2026-12-01",
+  "updated": "2026-11-22",
+  "summary": "The paper compares five drought records for 1982 to 2023 and marks where three or more agree on drying. Parts of southern Australia are on that list. One of the five, soil moisture from NASA's MERRA-2, is driven by rainfall that drops artificially after 2015, when most of the Australian rain gauges behind it were lost. NASA has confirmed that problem. When we adjusted for the drop, about 70% of the MERRA-2 drying in southern Australia went away. A separate rainfall record shows almost no trend there. Two of the other four records use rainfall from CRU, which also lost Australian stations after 2010. That loss mutes wet and dry years and may hide some recent drying. So the agreement on southern Australia needs another look. The paper's global results do not depend on it.",
+  "verdict": "Data problem (inherited from input records)",
+  "about": "A paper that puts the global drought years of 2021 to 2023 in the context of longer trends, using five drought and soil moisture records.",
+  "dispute": "",
+  "fixed": "",
+  "target_doi": "",
+  "dois": [
+   "10.1175/jcli-d-25-0342.1"
+  ],
+  "topics": [
+   "land",
+   "precip"
+  ]
+ },
+ {
+  "id": "zhao-et-al-2025-npj-climate",
+  "title": "Zhao et al. 2025, npj Climate and Atmospheric Science (carbon and water in northern ecosystems: the map of change looks like chance)",
+  "target": "Zhao et al. 2025, npj Climate and Atmospheric Science (carbon and water in northern ecosystems: the map of change looks like chance)",
+  "type": "paper",
+  "status": "reported",
+  "status_label": "Reported – no response",
+  "badge": "noreply",
+  "status_text": "Reported to the authors, no reply after 3 weeks",
+  "significance": "Medium",
+  "reported": "2026-12-01",
+  "updated": "2026-11-22",
+  "summary": "The paper says that the link between carbon uptake and water loss by plants has weakened across the north, mainly because of rising CO2. It measures the link in five-year windows that slide one year at a time, then runs a trend test that treats each window as independent. We ran the same steps on made-up data where the link never changes. The test called 14% of places a significant weakening and 14% a significant strengthening. The paper reports 18.9% and 13.2%. We also repeated the step that picks the main cause. With no CO2 effect in the data at all, CO2 still came out on top in 30% of places, more than any other factor. The paper's figure is 33.1%. Its map and its CO2 result are close to what no change would give.",
+  "verdict": "Method error (trend test and cause ranking applied to overlapping windows)",
+  "about": "A paper that asks whether plants' carbon uptake and water loss are becoming less closely linked in northern lands.",
+  "dispute": "",
+  "fixed": "",
+  "target_doi": "",
+  "dois": [
+   "10.1038/s41612-025-01059-z"
+  ],
+  "topics": [
+   "land",
+   "trend"
+  ]
+ },
+ {
   "id": "pyextremes-gaps",
   "title": "pyextremes: missing data biased return values low",
   "target": "pyextremes (Python extreme-value analysis library), v2.6.1",

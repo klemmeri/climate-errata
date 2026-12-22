@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><link rel="canonical" href="https://climateerrata.org/entries/zhuang-et-al-2026-agu-advances.html">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zhuang et al. 2026, AGU Advances (Singapore storms: the trend test counts overlapping five-year windows as separate evidence) — Climate Errata</title>
+<meta name="description" content="Reported to the authors, no reply after 3 weeks. The paper reports that extreme storms over Singapore have grown larger and longer-lasting since 1980…">
+<link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
+<body>
+<header class="site"><div class="banner"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><path d="M7 27 L13 22 L18 25 L24 15 L29 18 L34 10" fill="none" stroke="#7cc4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 31 L34 31" stroke="currentColor" stroke-opacity=".35" stroke-width="1.6"/><circle cx="24" cy="15" r="5.2" fill="none" stroke="#f4c26b" stroke-width="2.4"/><path d="M27.8 18.8 L31.5 22.5" stroke="#f4c26b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="bt"><span class="bn">Climate Errata</span><span class="tag">Independent, reproducible checks of weather, climate and environmental papers, datasets and code</span><span class="sub">Every finding is tested, sent to the authors or producers first, and recorded openly with code to check it<span class="by"> · Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, University of Oklahoma</span></span></span></a></div></div>
+<nav class="site"><div class="wrap"><a href="/">Register</a><a href="/topics/">Topics</a><a href="/checked.html">What we checked</a><a href="/recommendations.html">Method recommendations</a><a href="/predictions.html">Did it come true?</a><a href="/classics.html">Does it still hold?</a><a href="/records.html">How the record changed</a><a href="/datasets/">Datasets</a><a href="/search.html">Search</a><a href="/doi.html">Discuss a DOI</a><a href="/report.html">Write to us</a><a href="/about.html">How it works</a><a href="/policies.html">Policies</a><a href="/updates.html">Updates</a><a href="https://github.com/klemmeri/climate-errata/discussions">Discussions</a><a href="/subscribe.html">Subscribe</a></div></nav></header>
+
+<main><div class="wrap">
+<p class="meta"><a href="/">← Register</a></p>
+<h1>Zhuang et al. 2026, AGU Advances (Singapore storms: the trend test counts overlapping five-year windows as separate evidence)</h1>
+<div class="meta"><span class="pill status st-noreply">Reported to the authors, no reply after 3 weeks</span><span class="pill type">paper</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: Medium</a></div>
+<h2>What it is</h2>
+<p>A paper that uses hourly rain gauge records and rainfall maps to ask whether the heaviest storms over Singapore are getting larger and lasting longer.</p>
+<h2>Finding</h2>
+<p>The paper reports that extreme storms over Singapore have grown larger and longer-lasting since 1980, and calls three of its four trends statistically significant. Each point in those trends comes from all the storms in a five-year window, and the window slides one year at a time. Neighboring points share four of their five years, but the trend test assumes that every point is independent. We ran the same test on made-up 45-year records with no trend at all. It called 37% of them significant, when it should flag 5%. For the ten-year averages used in another figure, it was 54%. The trends may be real, but this test cannot show it.</p>
+
+<table class="facts">
+<tr><th>Verdict</th><td>Method error (trend test applied to overlapping windows)</td></tr>
+<tr><th>Significance</th><td><strong>Medium</strong> (Size 1 · Reach 1 · Consequence 1 = 3 of 6)<div class="meta" style="margin-top:4px">Basis: The significance of the main trends is not established, but the estimated trends are unchanged (S1); recent paper on one city in a good journal (R1); we tested the method on simulated records, because the rain gauge data are not public (C1)</div></td></tr>
+<tr><th>Outcome</th><td>Reported – no response (3 weeks)</td></tr>
+
+<tr><th>Where reported</th><td>Email to the corresponding author, 27 Nov 2026. No reply by 22 Dec 2026<br><a href="https://doi.org/10.1029/2026AV002370">https://doi.org/10.1029/2026AV002370</a></td></tr>
+<tr><th>Date</th><td>2026-12-22</td></tr>
+</table>
+<h2>Authors' response</h2>
+<p>The authors have not responded. We wrote to the corresponding author on 27 November 2026 and had no reply by 22 December. If they reply, we will add their response here.</p>
+
+<h2>What it does not change</h2>
+<p>The size of the trends, such as 2.9% per decade for the distance over which storm rainfall stays related, does not depend on this test. The paper itself says that the yearly number and amount of extreme rain show no significant trend.</p>
+
+<h2>How we checked</h2>
+<p>We made 10,000 records of 45 yearly values with no trend, averaged them in sliding windows, and applied the Mann-Kendall test that the paper uses. Averaging yearly values stands in for the paper's fit to all storms in a window.</p>
+<table class="data">
+<tr><th>Points tested</th><th>Called significant when nothing changes</th></tr>
+<tr><td>45 separate years</td><td>5%</td></tr>
+<tr><td>Five-year windows, sliding by one year</td><td>37%</td></tr>
+<tr><td>Ten-year windows, sliding by one year</td><td>54%</td></tr>
+<tr><td>Nine separate five-year blocks</td><td>5%</td></tr>
+</table>
+<p>With mild memory from one year to the next, the sliding windows gave 41% and 57%.</p>
+
+<h2>What would settle it</h2>
+<p>Repeat the test on nine separate five-year blocks, or compare the trends with those from simulated records that use the same sliding windows and have no trend.</p>
+
+<section id="affected" data-entry="zhuang-et-al-2026-agu-advances"></section><script src="/assets/affected.js" defer></script>
+<section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=Zhuang%20et%20al.%202026%2C%20AGU%20Advances%20%28Singapore%20storms%3A%20the%20trend%20test%20counts%20overlapping%20five-year%20windows%20as%20separate%20evidence%29">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>
+<section class="comments"><h2>Discussion</h2><p class="meta" style="display:block">Questions and discussion are welcome: ask other readers, the authors or the maintainer. Authors and developers are especially welcome to reply. Comments use GitHub Discussions (sign in with GitHub). No GitHub account? <a href="/report.html">Write to us</a>.</p>
+<div class="policy"><b>Found a new error?</b> Please tell the authors or data producers first, or <a href="/report.html">report it to us privately</a>. New error claims posted here may be hidden until the responsible party has been contacted. <a href="/about.html#posting">Posting policy</a></div>
+
+<script src="https://giscus.app/client.js" data-repo="klemmeri/climate-errata" data-repo-id="R_kgDOV30cyQ" data-category="Announcements" data-category-id="DIC_kwDOV30cyc4DLu90" data-mapping="pathname" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="preferred_color_scheme" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script></section>
+</div></main>
+<footer class="site"><div class="wrap">Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, School of Meteorology, University of Oklahoma. Content CC BY 4.0; code MIT. Corrections to our own entries are made openly and dated. · <a href="/policies.html">Policies and privacy</a> · <a href="/updates.html">Site updates</a> · <a href="/stats.html">Site statistics</a> · <a href="/report.html">Write to us</a> · <a href="/subscribe.html">Monthly email update</a></div></footer>
+</body></html>

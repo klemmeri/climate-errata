@@ -1194,6 +1194,30 @@
   "row:134": [
    "tools/evt",
    "extreme"
+  ],
+  "row:135": [
+   "trend",
+   "extreme"
+  ],
+  "row:136": [
+   "tc",
+   "trend"
+  ],
+  "row:137": [
+   "extreme",
+   "temp"
+  ],
+  "row:138": [
+   "ocean",
+   "trend"
+  ],
+  "row:139": [
+   "land",
+   "precip"
+  ],
+  "row:140": [
+   "land",
+   "trend"
   ]
  }
 }

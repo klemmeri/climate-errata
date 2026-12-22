@@ -168,6 +168,10 @@
 "title": "CRU TS 4.10 precipitation, Australia and Canada after 2011"
 },
 {
+"path": "/entries/dash-et-al-2025-journal-of.html",
+"title": "Dash et al. 2025, Journal of Atmospheric and Oceanic Technology (global sea surface warming: the published rate is well below other records)"
+},
+{
 "path": "/entries/e-obs-v34-0e-precipitation-greece.html",
 "title": "E-OBS v34.0e precipitation, Greece 2005–2014"
 },
@@ -400,6 +404,10 @@
 "title": "rwwa (World Weather Attribution R code): Bootstrap refits silently switch optimizer and often fail for shift-scale fits"
 },
 {
+"path": "/entries/samara-et-al-2026-journal-of.html",
+"title": "Samara et al. 2026, Journal of Climate (drying in southern Australia: three of the five records have a known data problem there)"
+},
+{
 "path": "/entries/satpy-compute-relative-azimuth.html",
 "title": "satpy compute_relative_azimuth (unsigned integer angles)"
 },
@@ -424,12 +432,20 @@
 "title": "tcpyPI (hurricane potential intensity): Published fix never implemented"
 },
 {
+"path": "/entries/uehling-schreck-2024-journal-of-climate.html",
+"title": "Uehling & Schreck 2024, Journal of Climate (hurricane rainfall: the increase is real evidence, but not at 99.9%)"
+},
+{
 "path": "/entries/wagner-et-al-2026-earth-s.html",
 "title": "Wagner et al. 2026, Earth's Future (wetland restoration: the abstract gives half of the benefit over protection)"
 },
 {
 "path": "/entries/wang-tian-2025-j-hydrometeorology.html",
 "title": "Wang & Tian 2025, J. Hydrometeorology (hourly evaluation of eight gridded precipitation datasets over the CONUS)"
+},
+{
+"path": "/entries/wodzicki-et-al-2024-journal-of.html",
+"title": "Wodzicki et al. 2024, Journal of Applied Meteorology and Climatology (heat stress in the Southeast: airport wind instruments changed, and lower wind readings raise the daytime trend)"
 },
 {
 "path": "/entries/wrf-python-updraft-helicity.html",
@@ -470,6 +486,14 @@
 {
 "path": "/entries/zeng-et-al-2019-ncc-monerie.html",
 "title": "Zeng et al. 2019 NCC; Monerie et al. 2026 Clim Dyn (wind stilling)"
+},
+{
+"path": "/entries/zhao-et-al-2025-npj-climate.html",
+"title": "Zhao et al. 2025, npj Climate and Atmospheric Science (carbon and water in northern ecosystems: the map of change looks like chance)"
+},
+{
+"path": "/entries/zhuang-et-al-2026-agu-advances.html",
+"title": "Zhuang et al. 2026, AGU Advances (Singapore storms: the trend test counts overlapping five-year windows as separate evidence)"
 },
 {
 "path": "/",

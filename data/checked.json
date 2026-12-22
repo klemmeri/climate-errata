@@ -577,7 +577,7 @@
   {
    "side": "mainstream",
    "outcome": "withauthors",
-   "count": 34
+   "count": 28
   },
   {
    "side": "mainstream",
@@ -1425,6 +1425,54 @@
    "outcome": "flagged",
    "checked": "2026-12-21",
    "entry": "/entries/mohamed-et-al-2025-ocean-science.html"
+  },
+  {
+   "cite": "Zhuang et al. 2026, AGU Advances",
+   "topic": "Size and duration of extreme storms over Singapore",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-12-22",
+   "entry": "/entries/zhuang-et-al-2026-agu-advances.html"
+  },
+  {
+   "cite": "Uehling & Schreck 2024, Journal of Climate",
+   "topic": "Change in extreme rainfall from U.S. tropical cyclones",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-12-22",
+   "entry": "/entries/uehling-schreck-2024-journal-of-climate.html"
+  },
+  {
+   "cite": "Wodzicki et al. 2024, Journal of Applied Meteorology and Climatology",
+   "topic": "Heat stress trends in the southeastern United States",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-12-22",
+   "entry": "/entries/wodzicki-et-al-2024-journal-of.html"
+  },
+  {
+   "cite": "Dash et al. 2025, Journal of Atmospheric and Oceanic Technology",
+   "topic": "Global trend in sea surface temperature from satellites",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-12-22",
+   "entry": "/entries/dash-et-al-2025-journal-of.html"
+  },
+  {
+   "cite": "Samara et al. 2026, Journal of Climate",
+   "topic": "Agreement on drying trends in southern Australia",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-12-22",
+   "entry": "/entries/samara-et-al-2026-journal-of.html"
+  },
+  {
+   "cite": "Zhao et al. 2025, npj Climate and Atmospheric Science",
+   "topic": "Link between carbon uptake and water loss in northern ecosystems",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-12-22",
+   "entry": "/entries/zhao-et-al-2025-npj-climate.html"
   }
  ],
  "other_since": "early November 2026",

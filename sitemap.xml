@@ -22,6 +22,7 @@
   <url><loc>https://climateerrata.org/datasets/oisst.html</loc><lastmod>2026-12-11</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/doi.html</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/entries/ali-et-al-2026-npj-cas.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
+  <url><loc>https://climateerrata.org/entries/asos-airport-temperature-sensors.html</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
   <url><loc>https://climateerrata.org/entries/asos-dew-point-sensor-swap.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
   <url><loc>https://climateerrata.org/entries/asos-wind-sensors.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
   <url><loc>https://climateerrata.org/entries/boers-2021-ncc.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
@@ -147,7 +148,7 @@
   <url><loc>https://climateerrata.org/topics/ocean.html</loc><lastmod>2026-12-22</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/topics/precip.html</loc><lastmod>2026-12-22</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/topics/tc.html</loc><lastmod>2026-12-22</lastmod><priority>0.6</priority></url>
-  <url><loc>https://climateerrata.org/topics/temp.html</loc><lastmod>2026-12-22</lastmod><priority>0.6</priority></url>
+  <url><loc>https://climateerrata.org/topics/temp.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/topics/tools.html</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/topics/trend.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/topics/warming.html</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority></url>

@@ -1928,5 +1928,22 @@
   "C": 1,
   "basis": "Onshore wind output 8 to 23% too high if the library's power curve was used (S1); about 50 citing papers (R1); effect on output estimated by us, effect on the cost results not tested (C1)",
   "sd": "2026-11-25"
+ },
+ {
+  "row": 143,
+  "area": "Observing data",
+  "target": "ASOS airport temperature sensors (HMP155E replacement, 2024–26)",
+  "found": "The National Weather Service is replacing the temperature sensors at its automated airport stations, about 880 of them on its own list. When the new sensor goes in, the airport's reported temperature drops by about half a degree Celsius (0.48 °C, or 0.9 °F) compared with the nearest climate reference station. We measured this at 285 airports, using the Weather Service's own installation dates. Airports still waiting for the new sensor barely changed over the same months. The replacement was announced, but we found no public notice that it shifts the readings. The old sensors may have read too warm and the new ones may be right. We can't tell which. Either way, temperatures from before and after the change at these airports can't be compared directly.",
+  "verdict": "Real step (change of instrument)",
+  "outcome": "Reported – no response (3 weeks)",
+  "reported": "Email to the NWS ASOS program office, 22 Nov 2026. No reply by 23 Dec 2026",
+  "date": "2026-12-23",
+  "link": null,
+  "doi": null,
+  "S": 1,
+  "R": 2,
+  "C": 1,
+  "basis": "Half a degree at single airports, but under 0.1 °C in our rough estimate for the national average (S1); official US airport temperatures (R2); measured at the official installation dates, no published result shown to change (C1)",
+  "sd": "2026-11-18"
  }
 ]

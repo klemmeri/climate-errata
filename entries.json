@@ -2532,6 +2532,29 @@
   ]
  },
  {
+  "id": "asos-airport-temperature-sensors",
+  "title": "ASOS airport temperature sensors (HMP155E replacement, 2024–26)",
+  "target": "ASOS airport temperature sensors (HMP155E replacement, 2024–26)",
+  "type": "dataset",
+  "status": "reported",
+  "status_label": "Reported – no response",
+  "badge": "noreply",
+  "status_text": "Reported to the data producer, no reply after 3 weeks",
+  "significance": "Medium",
+  "reported": "2026-11-18",
+  "updated": "2026-11-22",
+  "summary": "The National Weather Service is replacing the temperature sensors at its automated airport stations, about 880 of them on its own list. When the new sensor goes in, the airport's reported temperature drops by about half a degree Celsius (0.48 °C, or 0.9 °F) compared with the nearest climate reference station. We measured this at 285 airports, using the Weather Service's own installation dates. Airports still waiting for the new sensor barely changed over the same months. The replacement was announced, but we found no public notice that it shifts the readings. The old sensors may have read too warm and the new ones may be right. We can't tell which. Either way, temperatures from before and after the change at these airports can't be compared directly.",
+  "verdict": "Real step (change of instrument)",
+  "about": "ASOS is the network of automated weather stations at U.S. airports. It supplies the official temperatures for most large American cities.",
+  "dispute": "",
+  "fixed": "",
+  "target_doi": "",
+  "dois": [],
+  "topics": [
+   "temp"
+  ]
+ },
+ {
   "id": "pyextremes-gaps",
   "title": "pyextremes: missing data biased return values low",
   "target": "pyextremes (Python extreme-value analysis library), v2.6.1",

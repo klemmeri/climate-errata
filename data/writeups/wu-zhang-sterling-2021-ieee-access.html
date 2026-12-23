@@ -1,0 +1,23 @@
+<h2>Authors' response</h2>
+<p>The authors have not responded. We wrote to one of them on 25 November and 9 December 2026, asking which curve they used, and had no reply by 23 December. If they reply, we will add their response here.</p>
+
+<h2>What it does not change</h2>
+<p>The error is in the library, not in the authors' own work, and it affects onshore wind only. The paper uses a different turbine for offshore wind. Its main conclusion, that linking regions lowers the cost, may well hold. We did not rerun the cost model, so we can't say how much its costs would move.</p>
+
+<h2>How we checked</h2>
+<p>The paper says it took its turbine power curves from the Open Energy Platform's wind turbine library, accessed in May 2020. We could not reach the library itself. We used the copy that ships with the software package windpowerlib, which has carried the same E-101 curve since 2019.</p>
+<p>Physics sets a ceiling on what a turbine can take from the wind: 16/27, or about 59%, of the energy passing through the rotor (the Betz limit). The library's E-101 power curve reaches 62%. The same library holds a second description of this turbine, its efficiency curve, which gives about 1,201 kilowatts at 8 meters per second and agrees with the maker's datasheet.</p>
+<p>We assumed the paper used the library's power curve. For each region we found the average wind speed that reproduces the paper's onshore output with the faulty curve, and then swapped in the datasheet curve. The figures are capacity factors, the average output as a share of the maximum.</p>
+<table class="data">
+<tr><th>Region</th><th>Paper</th><th>With the datasheet curve</th><th>Paper too high by</th></tr>
+<tr><td>Southeast Asia</td><td>10.7%</td><td>8.6%</td><td>23%</td></tr>
+<tr><td>South Asia</td><td>21.8%</td><td>18.6%</td><td>17%</td></tr>
+<tr><td>South America</td><td>24.0%</td><td>20.6%</td><td>16%</td></tr>
+<tr><td>Europe</td><td>33.5%</td><td>29.9%</td><td>12%</td></tr>
+<tr><td>Eastern North America</td><td>35.6%</td><td>31.9%</td><td>12%</td></tr>
+<tr><td>Northeastern North America</td><td>49.2%</td><td>45.7%</td><td>8%</td></tr>
+</table>
+<p>The other eight regions fall between these. The numbers assume a standard spread of wind speeds around the average (a Weibull distribution with shape 2). We have <a href="https://github.com/wind-python/windpowerlib/issues/149">reported the curve</a> to the software's developers.</p>
+
+<h2>What would settle it</h2>
+<p>The authors can say which curve they used. If it was the library's power curve, rerun the model with the maker's curve.</p>

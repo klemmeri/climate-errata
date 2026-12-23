@@ -1218,6 +1218,14 @@
   "row:140": [
    "land",
    "trend"
+  ],
+  "row:141": [
+   "land",
+   "trend"
+  ],
+  "row:142": [
+   "wind",
+   "impacts"
   ]
  }
 }

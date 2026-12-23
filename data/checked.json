@@ -577,7 +577,7 @@
   {
    "side": "mainstream",
    "outcome": "withauthors",
-   "count": 29
+   "count": 27
   },
   {
    "side": "mainstream",
@@ -1465,6 +1465,22 @@
    "outcome": "flagged",
    "checked": "2026-12-22",
    "entry": "/entries/zhao-et-al-2025-npj-climate.html"
+  },
+  {
+   "cite": "Yu et al. 2025, Nature",
+   "topic": "Drought and plant growth in Eurasian and North American grasslands",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-12-23",
+   "entry": "/entries/yu-et-al-2025-nature.html"
+  },
+  {
+   "cite": "Wu, Zhang & Sterling 2021, IEEE Access",
+   "topic": "Cost of a global power grid run on renewable energy",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-12-23",
+   "entry": "/entries/wu-zhang-sterling-2021-ieee-access.html"
   }
  ],
  "other_since": "early November 2026",

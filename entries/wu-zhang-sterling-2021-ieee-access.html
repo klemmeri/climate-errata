@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><link rel="canonical" href="https://climateerrata.org/entries/wu-zhang-sterling-2021-ieee-access.html">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wu, Zhang &amp; Sterling 2021, IEEE Access (global power grid: the turbine library it cites has a physically impossible power curve): The paper works out what a worldwide grid run entirely on renewable energy would cost — Climate Errata</title>
+<meta name="description" content="Reported to the authors, no reply after 3 weeks. The paper works out what a worldwide grid run entirely on renewable energy would cost. All of its…">
+<link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
+<body>
+<header class="site"><div class="banner"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><path d="M7 27 L13 22 L18 25 L24 15 L29 18 L34 10" fill="none" stroke="#7cc4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 31 L34 31" stroke="currentColor" stroke-opacity=".35" stroke-width="1.6"/><circle cx="24" cy="15" r="5.2" fill="none" stroke="#f4c26b" stroke-width="2.4"/><path d="M27.8 18.8 L31.5 22.5" stroke="#f4c26b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="bt"><span class="bn">Climate Errata</span><span class="tag">Independent, reproducible checks of weather, climate and environmental papers, datasets and code</span><span class="sub">Every finding is tested, sent to the authors or producers first, and recorded openly with code to check it<span class="by"> · Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, University of Oklahoma</span></span></span></a></div></div>
+<nav class="site"><div class="wrap"><a href="/">Register</a><a href="/topics/">Topics</a><a href="/checked.html">What we checked</a><a href="/recommendations.html">Method recommendations</a><a href="/predictions.html">Did it come true?</a><a href="/classics.html">Does it still hold?</a><a href="/records.html">How the record changed</a><a href="/datasets/">Datasets</a><a href="/search.html">Search</a><a href="/doi.html">Discuss a DOI</a><a href="/report.html">Write to us</a><a href="/about.html">How it works</a><a href="/policies.html">Policies</a><a href="/updates.html">Updates</a><a href="https://github.com/klemmeri/climate-errata/discussions">Discussions</a><a href="/subscribe.html">Subscribe</a></div></nav></header>
+
+<main><div class="wrap">
+<p class="meta"><a href="/">← Register</a></p>
+<h1>Wu, Zhang &amp; Sterling 2021, IEEE Access (global power grid: the turbine library it cites has a physically impossible power curve)</h1>
+<div class="meta"><span class="pill status st-noreply">Reported to the authors, no reply after 3 weeks</span><span class="pill type">paper</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: Medium</a></div>
+<h2>What it is</h2>
+<p>A study of how much a power grid linking the whole world, supplied only by renewable energy, would cost.</p>
+<h2>Finding</h2>
+<p>The paper works out what a worldwide grid run entirely on renewable energy would cost. All of its onshore wind power comes from one turbine model, the Enercon E-101, with a power curve taken from a public online library in 2020. The library&#x27;s curve for that turbine is wrong. At wind speeds from 6.5 to 8.5 meters per second it produces more power than any turbine can take from the wind. At 8 meters per second it gives 1,549 kilowatts, where the maker&#x27;s figure is about 1,200. If the paper used that curve as posted, its onshore wind output is 8% to 23% too high, depending on the region, and most in places with light winds. That makes onshore wind look cheaper than it should. We did not rerun the paper&#x27;s cost model.</p>
+
+<table class="facts">
+<tr><th>Verdict</th><td>Data problem (inherited from a turbine library)</td></tr>
+<tr><th>Significance</th><td><strong>Medium</strong> (Size 1 · Reach 1 · Consequence 1 = 3 of 6)<div class="meta" style="margin-top:4px">Basis: Onshore wind output 8 to 23% too high if the library&#x27;s power curve was used (S1); about 50 citing papers (R1); effect on output estimated by us, effect on the cost results not tested (C1)</div></td></tr>
+<tr><th>Outcome</th><td>Reported – no response (3 weeks)</td></tr>
+
+<tr><th>Where reported</th><td>Email to one of the authors, 25 Nov 2026. No reply by 23 Dec 2026<br><a href="https://doi.org/10.1109/ACCESS.2021.3104167">https://doi.org/10.1109/ACCESS.2021.3104167</a></td></tr>
+<tr><th>Date</th><td>2026-12-23</td></tr>
+</table>
+<h2>Authors' response</h2>
+<p>The authors have not responded. We wrote to one of them on 25 November and 9 December 2026, asking which curve they used, and had no reply by 23 December. If they reply, we will add their response here.</p>
+
+<h2>What it does not change</h2>
+<p>The error is in the library, not in the authors' own work, and it affects onshore wind only. The paper uses a different turbine for offshore wind. Its main conclusion, that linking regions lowers the cost, may well hold. We did not rerun the cost model, so we can't say how much its costs would move.</p>
+
+<h2>How we checked</h2>
+<p>The paper says it took its turbine power curves from the Open Energy Platform's wind turbine library, accessed in May 2020. We could not reach the library itself. We used the copy that ships with the software package windpowerlib, which has carried the same E-101 curve since 2019.</p>
+<p>Physics sets a ceiling on what a turbine can take from the wind: 16/27, or about 59%, of the energy passing through the rotor (the Betz limit). The library's E-101 power curve reaches 62%. The same library holds a second description of this turbine, its efficiency curve, which gives about 1,201 kilowatts at 8 meters per second and agrees with the maker's datasheet.</p>
+<p>We assumed the paper used the library's power curve. For each region we found the average wind speed that reproduces the paper's onshore output with the faulty curve, and then swapped in the datasheet curve. The figures are capacity factors, the average output as a share of the maximum.</p>
+<table class="data">
+<tr><th>Region</th><th>Paper</th><th>With the datasheet curve</th><th>Paper too high by</th></tr>
+<tr><td>Southeast Asia</td><td>10.7%</td><td>8.6%</td><td>23%</td></tr>
+<tr><td>South Asia</td><td>21.8%</td><td>18.6%</td><td>17%</td></tr>
+<tr><td>South America</td><td>24.0%</td><td>20.6%</td><td>16%</td></tr>
+<tr><td>Europe</td><td>33.5%</td><td>29.9%</td><td>12%</td></tr>
+<tr><td>Eastern North America</td><td>35.6%</td><td>31.9%</td><td>12%</td></tr>
+<tr><td>Northeastern North America</td><td>49.2%</td><td>45.7%</td><td>8%</td></tr>
+</table>
+<p>The other eight regions fall between these. The numbers assume a standard spread of wind speeds around the average (a Weibull distribution with shape 2). We have <a href="https://github.com/wind-python/windpowerlib/issues/149">reported the curve</a> to the software's developers.</p>
+
+<h2>What would settle it</h2>
+<p>The authors can say which curve they used. If it was the library's power curve, rerun the model with the maker's curve.</p>
+
+<section id="affected" data-entry="wu-zhang-sterling-2021-ieee-access"></section><script src="/assets/affected.js" defer></script>
+<section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=Wu%2C%20Zhang%20%26%20Sterling%202021%2C%20IEEE%20Access%20%28global%20power%20grid%3A%20the%20turbine%20library%20it%20cites%20has%20a%20physically%20impossible%20power%20curve%29">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>
+<section class="comments"><h2>Discussion</h2><p class="meta" style="display:block">Questions and discussion are welcome: ask other readers, the authors or the maintainer. Authors and developers are especially welcome to reply. Comments use GitHub Discussions (sign in with GitHub). No GitHub account? <a href="/report.html">Write to us</a>.</p>
+<div class="policy"><b>Found a new error?</b> Please tell the authors or data producers first, or <a href="/report.html">report it to us privately</a>. New error claims posted here may be hidden until the responsible party has been contacted. <a href="/about.html#posting">Posting policy</a></div>
+
+<script src="https://giscus.app/client.js" data-repo="klemmeri/climate-errata" data-repo-id="R_kgDOV30cyQ" data-category="Announcements" data-category-id="DIC_kwDOV30cyc4DLu90" data-mapping="pathname" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="preferred_color_scheme" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script></section>
+</div></main>
+<footer class="site"><div class="wrap">Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, School of Meteorology, University of Oklahoma. Content CC BY 4.0; code MIT. Corrections to our own entries are made openly and dated. · <a href="/policies.html">Policies and privacy</a> · <a href="/updates.html">Site updates</a> · <a href="/stats.html">Site statistics</a> · <a href="/report.html">Write to us</a> · <a href="/subscribe.html">Monthly email update</a></div></footer>
+</body></html>

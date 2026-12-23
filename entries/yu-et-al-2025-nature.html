@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><link rel="canonical" href="https://climateerrata.org/entries/yu-et-al-2025-nature.html">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yu et al. 2025, Nature (drought in Eurasian and North American grasslands: the difference between the continents was not tested) — Climate Errata</title>
+<meta name="description" content="Reported to the authors, no reply after 3 weeks. The paper cut growing-season rain at six grassland sites in Eurasia and six in North America for four…">
+<link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
+<body>
+<header class="site"><div class="banner"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><path d="M7 27 L13 22 L18 25 L24 15 L29 18 L34 10" fill="none" stroke="#7cc4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 31 L34 31" stroke="currentColor" stroke-opacity=".35" stroke-width="1.6"/><circle cx="24" cy="15" r="5.2" fill="none" stroke="#f4c26b" stroke-width="2.4"/><path d="M27.8 18.8 L31.5 22.5" stroke="#f4c26b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="bt"><span class="bn">Climate Errata</span><span class="tag">Independent, reproducible checks of weather, climate and environmental papers, datasets and code</span><span class="sub">Every finding is tested, sent to the authors or producers first, and recorded openly with code to check it<span class="by"> · Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, University of Oklahoma</span></span></span></a></div></div>
+<nav class="site"><div class="wrap"><a href="/">Register</a><a href="/topics/">Topics</a><a href="/checked.html">What we checked</a><a href="/recommendations.html">Method recommendations</a><a href="/predictions.html">Did it come true?</a><a href="/classics.html">Does it still hold?</a><a href="/records.html">How the record changed</a><a href="/datasets/">Datasets</a><a href="/search.html">Search</a><a href="/doi.html">Discuss a DOI</a><a href="/report.html">Write to us</a><a href="/about.html">How it works</a><a href="/policies.html">Policies</a><a href="/updates.html">Updates</a><a href="https://github.com/klemmeri/climate-errata/discussions">Discussions</a><a href="/subscribe.html">Subscribe</a></div></nav></header>
+
+<main><div class="wrap">
+<p class="meta"><a href="/">← Register</a></p>
+<h1>Yu et al. 2025, Nature (drought in Eurasian and North American grasslands: the difference between the continents was not tested)</h1>
+<div class="meta"><span class="pill status st-noreply">Reported to the authors, no reply after 3 weeks</span><span class="pill type">paper</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: Medium</a></div>
+<h2>What it is</h2>
+<p>A field experiment that cut rainfall at 12 grassland sites on two continents to compare how much drought reduces plant growth.</p>
+<h2>Finding</h2>
+<p>The paper cut growing-season rain at six grassland sites in Eurasia and six in North America for four years. It says plant growth fell more in Eurasia, by 43.6% against 25.2%. The authors&#x27; code models each continent on its own and never tests the difference between them. We ran that test on their data. With each site counted once, the difference could easily be chance (p = 0.30). The sites on each continent vary a great deal: one in Eurasia hardly responded, and one in North America lost more growth than any other site in the study. We also could not reproduce the 25.2%. The posted data give 31.3% for North America, while the Eurasian figure matches exactly.</p>
+
+<table class="facts">
+<tr><th>Verdict</th><td>Method error (difference between two groups not tested)</td></tr>
+<tr><th>Significance</th><td><strong>Medium</strong> (Size 1 · Reach 2 · Consequence 1 = 4 of 6)<div class="meta" style="margin-top:4px">Basis: The headline difference is not significant when tested between sites (S1); Nature paper with about 90 citing papers and wide press coverage (R2); rerun on the authors&#x27; posted data, but the paper&#x27;s other results stand (C1)</div></td></tr>
+<tr><th>Outcome</th><td>Reported – no response (3 weeks)</td></tr>
+
+<tr><th>Where reported</th><td>Email to both corresponding authors, 25 Nov 2026. No reply by 23 Dec 2026<br><a href="https://doi.org/10.1038/s41586-024-08478-7">https://doi.org/10.1038/s41586-024-08478-7</a></td></tr>
+<tr><th>Date</th><td>2026-12-23</td></tr>
+</table>
+<h2>Authors' response</h2>
+<p>The authors have not responded. We wrote to both corresponding authors on 25 November and 9 December 2026 and had no reply by 23 December. If they reply, we will add their response here.</p>
+
+<h2>What it does not change</h2>
+<p>Drought cut plant growth on both continents. The paper also says the losses built up faster over the four years in Eurasia. That holds in our test between sites (p = 0.03). Eurasian grasslands may well be more sensitive. Six sites on each continent are too few to show it for the average loss.</p>
+
+<h2>How we checked</h2>
+<p>We used the data and code the authors posted on <a href="https://doi.org/10.5281/zenodo.14004857">Zenodo</a>. The table gives the average change in plant growth at each site over the four years.</p>
+<table class="data">
+<tr><th>Eurasia</th><th>Change</th><th>North America</th><th>Change</th></tr>
+<tr><td>MUR</td><td>&minus;60%</td><td>SBK</td><td>&minus;71%</td></tr>
+<tr><td>XLL</td><td>&minus;51%</td><td>SBL</td><td>&minus;34%</td></tr>
+<tr><td>XLS</td><td>&minus;51%</td><td>HYS</td><td>&minus;28%</td></tr>
+<tr><td>URA</td><td>&minus;45%</td><td>SGS</td><td>&minus;25%</td></tr>
+<tr><td>ERG</td><td>&minus;44%</td><td>KNZ</td><td>&minus;24%</td></tr>
+<tr><td>TAR</td><td>&minus;10%</td><td>CHY</td><td>&minus;4%</td></tr>
+<tr><td><strong>Average</strong></td><td><strong>&minus;44%</strong></td><td><strong>Average</strong></td><td><strong>&minus;31%</strong></td></tr>
+</table>
+<p>Comparing the six averages on each side gives p = 0.30 with a t-test and p = 0.24 with a rank test. Shuffling the 12 sites between the continents in every possible way gives a difference at least this large 30% of the time.</p>
+<p>The difference looks far stronger (p = 0.0007) if each of the 380 plot-by-year values is treated as separate evidence. They are not separate. Plots at the same site share the same soil, plants and weather, so the site is the right unit for comparing continents.</p>
+<p>For North America, averaging over plots and years gives a loss of 31.3%, and averaging over sites gives 31.1%. Neither is 25.2%.</p>
+
+<h2>What would settle it</h2>
+<p>Add a test of the difference between the continents that treats the site as the unit, and explain how the 25.2% was calculated.</p>
+
+<section id="affected" data-entry="yu-et-al-2025-nature"></section><script src="/assets/affected.js" defer></script>
+<section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=Yu%20et%20al.%202025%2C%20Nature%20%28drought%20in%20Eurasian%20and%20North%20American%20grasslands%3A%20the%20difference%20between%20the%20continents%20was%20not%20tested%29">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>
+<section class="comments"><h2>Discussion</h2><p class="meta" style="display:block">Questions and discussion are welcome: ask other readers, the authors or the maintainer. Authors and developers are especially welcome to reply. Comments use GitHub Discussions (sign in with GitHub). No GitHub account? <a href="/report.html">Write to us</a>.</p>
+<div class="policy"><b>Found a new error?</b> Please tell the authors or data producers first, or <a href="/report.html">report it to us privately</a>. New error claims posted here may be hidden until the responsible party has been contacted. <a href="/about.html#posting">Posting policy</a></div>
+
+<script src="https://giscus.app/client.js" data-repo="klemmeri/climate-errata" data-repo-id="R_kgDOV30cyQ" data-category="Announcements" data-category-id="DIC_kwDOV30cyc4DLu90" data-mapping="pathname" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="preferred_color_scheme" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script></section>
+</div></main>
+<footer class="site"><div class="wrap">Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, School of Meteorology, University of Oklahoma. Content CC BY 4.0; code MIT. Corrections to our own entries are made openly and dated. · <a href="/policies.html">Policies and privacy</a> · <a href="/updates.html">Site updates</a> · <a href="/stats.html">Site statistics</a> · <a href="/report.html">Write to us</a> · <a href="/subscribe.html">Monthly email update</a></div></footer>
+</body></html>

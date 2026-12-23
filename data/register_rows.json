@@ -1894,5 +1894,39 @@
   "C": 1,
   "basis": "The significance map and the ranking of CO2 are close to what unchanging data give (S2); recent paper in a specialist journal (R1); we tested the method on simulated data, not the authors' data (C1)",
   "sd": "2026-12-01"
+ },
+ {
+  "row": 141,
+  "area": "Paper",
+  "target": "Yu et al. 2025, Nature (drought in Eurasian and North American grasslands: the difference between the continents was not tested)",
+  "link": "https://doi.org/10.1038/s41586-024-08478-7",
+  "doi": null,
+  "found": "The paper cut growing-season rain at six grassland sites in Eurasia and six in North America for four years. It says plant growth fell more in Eurasia, by 43.6% against 25.2%. The authors' code models each continent on its own and never tests the difference between them. We ran that test on their data. With each site counted once, the difference could easily be chance (p = 0.30). The sites on each continent vary a great deal: one in Eurasia hardly responded, and one in North America lost more growth than any other site in the study. We also could not reproduce the 25.2%. The posted data give 31.3% for North America, while the Eurasian figure matches exactly.",
+  "verdict": "Method error (difference between two groups not tested)",
+  "outcome": "Reported – no response (3 weeks)",
+  "reported": "Email to both corresponding authors, 25 Nov 2026. No reply by 23 Dec 2026",
+  "date": "2026-12-23",
+  "S": 1,
+  "R": 2,
+  "C": 1,
+  "basis": "The headline difference is not significant when tested between sites (S1); Nature paper with about 90 citing papers and wide press coverage (R2); rerun on the authors' posted data, but the paper's other results stand (C1)",
+  "sd": "2026-11-25"
+ },
+ {
+  "row": 142,
+  "area": "Paper",
+  "target": "Wu, Zhang & Sterling 2021, IEEE Access (global power grid: the turbine library it cites has a physically impossible power curve)",
+  "link": "https://doi.org/10.1109/ACCESS.2021.3104167",
+  "doi": null,
+  "found": "The paper works out what a worldwide grid run entirely on renewable energy would cost. All of its onshore wind power comes from one turbine model, the Enercon E-101, with a power curve taken from a public online library in 2020. The library's curve for that turbine is wrong. At wind speeds from 6.5 to 8.5 meters per second it produces more power than any turbine can take from the wind. At 8 meters per second it gives 1,549 kilowatts, where the maker's figure is about 1,200. If the paper used that curve as posted, its onshore wind output is 8% to 23% too high, depending on the region, and most in places with light winds. That makes onshore wind look cheaper than it should. We did not rerun the paper's cost model.",
+  "verdict": "Data problem (inherited from a turbine library)",
+  "outcome": "Reported – no response (3 weeks)",
+  "reported": "Email to one of the authors, 25 Nov 2026. No reply by 23 Dec 2026",
+  "date": "2026-12-23",
+  "S": 1,
+  "R": 1,
+  "C": 1,
+  "basis": "Onshore wind output 8 to 23% too high if the library's power curve was used (S1); about 50 citing papers (R1); effect on output estimated by us, effect on the cost results not tested (C1)",
+  "sd": "2026-11-25"
  }
 ]

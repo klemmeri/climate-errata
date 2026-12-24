@@ -188,9 +188,7 @@
   "dois": [
    "10.25921/re9p-pt57"
   ],
-  "entries": [
-   "noaa-oisst-v2-1"
-  ],
+  "entries": [],
   "threads": 0,
   "url": "/datasets/oisst.html"
  },
@@ -250,7 +248,6 @@
   "dois": [],
   "entries": [
    "asos-wind-sensors",
-   "asos-dew-point-sensor-swap",
    "zeng-et-al-2019-ncc-monerie"
   ],
   "threads": 0,

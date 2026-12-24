@@ -156,10 +156,6 @@
    "tools/drought",
    "precip"
   ],
-  "row:7": [
-   "tools/drought",
-   "precip"
-  ],
   "row:8": [
    "tools/indices",
    "extreme"
@@ -199,18 +195,6 @@
    "tools/verif",
    "forecast"
   ],
-  "row:18": [
-   "tools/trend",
-   "warming"
-  ],
-  "row:19": [
-   "tc",
-   "tools/other"
-  ],
-  "row:21": [
-   "tools/trend",
-   "extreme"
-  ],
   "row:22": [
    "model/pbl",
    "wind"
@@ -245,16 +229,6 @@
    "tools/verif",
    "land"
   ],
-  "row:36": [
-   "tools/trend"
-  ],
-  "row:39": [
-   "warming",
-   "model/simple"
-  ],
-  "row:40": [
-   "tools/verif"
-  ],
   "row:42": [
    "wind",
    "temp"
@@ -268,13 +242,6 @@
   ],
   "row:45": [
    "tc"
-  ],
-  "row:46": [
-   "temp"
-  ],
-  "row:47": [
-   "ocean",
-   "extreme"
   ],
   "row:49": [
    "ocean",
@@ -294,10 +261,6 @@
   ],
   "row:68": [
    "wind"
-  ],
-  "row:81": [
-   "warming",
-   "ocean"
   ],
   "row:82": [
    "tools/evt",
@@ -1229,6 +1192,38 @@
   ],
   "row:143": [
    "temp"
+  ],
+  "code:martinvonk/SPEI (Python)": [
+   "tools/drought",
+   "precip"
+  ],
+  "code:Skyborn (optimal fingerprinting)": [
+   "tools/trend",
+   "warming"
+  ],
+  "code:tcpyPI (hurricane potential intensity)": [
+   "tc",
+   "tools/other"
+  ],
+  "code:rwwa (World Weather Attribution R code), bootstrap refits": [
+   "tools/trend",
+   "extreme"
+  ],
+  "paper:Mauritsen 2025 (energy imbalance doubled); Nerem 2018 (sea-level acceleration); Dangendorf 2026 (coastal extremes); Xu 2026, Communications Earth & Environment (drought); IGCC 2025 marine-heatwave indicator": [
+   "warming",
+   "ocean"
+  ],
+  "paper:Guerreiro et al. 2018, Nature Climate Change": [
+   "extreme",
+   "precip"
+  ],
+  "row:144": [
+   "extreme",
+   "temp"
+  ],
+  "row:145": [
+   "temp",
+   "land"
   ]
  }
 }

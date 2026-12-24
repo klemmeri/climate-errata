@@ -92,10 +92,6 @@
 "title": "ASOS airport temperature sensors (HMP155E replacement, 2024–26)"
 },
 {
-"path": "/entries/asos-dew-point-sensor-swap.html",
-"title": "ASOS dew-point sensor swap (DTS1, 2002–06)"
-},
-{
 "path": "/entries/asos-wind-sensors.html",
 "title": "ASOS wind sensors (sonic swap 2005–09; commissioning): US steps of −6.5% (sonic) and −9% (commissioning) remove most US 1988–2010 stilling"
 },
@@ -130,14 +126,6 @@
 {
 "path": "/entries/chen-et-al-2025-science.html",
 "title": "Chen et al. 2025, Science (multiyear droughts: the trend in drought area is not significant once the overlap between years is counted)"
-},
-{
-"path": "/entries/clean-checks-mauritsen-2025-nerem-2018.html",
-"title": "Clean checks: Mauritsen 2025 (energy imbalance doubled), Nerem 2018 (sea-level acceleration), Dangendorf 2026 (coastal extremes), Xu 2026 CEE (drought), Guerreiro 2018 (hourly extremes), IGCC 2025 marine-heatwave indicator"
-},
-{
-"path": "/entries/clean-checks-properscoring-pykrige-thermofeel-esmvalcore.html",
-"title": "Clean checks: properscoring, PyKrige, thermofeel, ESMValCore, xskillscore, MBC, R SPEI PET, GEFF/xclim fire weather, dlnm heat-mortality workflow"
 },
 {
 "path": "/entries/climada-er11-hurricane-wind-profile.html",
@@ -188,10 +176,6 @@
 "title": "earthkit-meteo (ECMWF): Default wet-bulb potential temperature up to ~1.2 K too low"
 },
 {
-"path": "/entries/eofs-xeofs.html",
-"title": "eofs / xeofs (EOF analysis)"
-},
-{
 "path": "/entries/esd-trend-coef-and-trend-err.html",
 "title": "esd trend.coef and trend.err (trend per decade)"
 },
@@ -206,10 +190,6 @@
 {
 "path": "/entries/geocat-comp-seasonal-averages.html",
 "title": "GeoCAT-comp seasonal averages: Partial DJF seasons returned silently"
-},
-{
-"path": "/entries/global-warming-index-igcc-forcing-zelinka.html",
-"title": "Global Warming Index, IGCC forcing, Zelinka ECS tables"
 },
 {
 "path": "/entries/gpcc-precipitation-analysis-monthly-v2025-zambia.html",
@@ -256,6 +236,10 @@
 "title": "ISIMIP3BASD v3.0.2 bias adjustment (plotting position)"
 },
 {
+"path": "/entries/ivanovich-cook-mcdermid-2026-agu-advances.html",
+"title": "Ivanovich, Cook & McDermid 2026, AGU Advances (lopsided heat seasons: the test finds a change almost everywhere, even when there is none)"
+},
+{
 "path": "/entries/jin-pu-2026-npj-cas.html",
 "title": "Jin & Pu 2026, npj CAS (warming acceleration): CIs too narrow"
 },
@@ -272,6 +256,10 @@
 "title": "Koutsoyiannis et al. 2023, Sci (temperature–CO2 causality, “Hens and Eggs”)"
 },
 {
+"path": "/entries/li-et-al-2025-pnas.html",
+"title": "Li et al. 2025, PNAS (urban greening: which areas the cooling percentages are measured against): Li et al"
+},
+{
 "path": "/entries/liu-et-al-2026-nat-commun.html",
 "title": "Liu et al. 2026, Nat Commun (intense tropical-cyclone season length)"
 },
@@ -282,10 +270,6 @@
 {
 "path": "/entries/lmoments3-1-0-8-and-standard.html",
 "title": "lmoments3 1.0.8 (Ouranos; L-moment engine behind xclim PWM fits) and standard_precip SPI"
-},
-{
-"path": "/entries/martinvonk-spei.html",
-"title": "martinvonk/SPEI (Python): prob_zero=True counts zeros twice, biasing SPI high"
 },
 {
 "path": "/entries/merchant-et-al-2025-environmental-research.html",
@@ -334,10 +318,6 @@
 {
 "path": "/entries/noaa-hourly-precipitation-dataset.html",
 "title": "NOAA hourly precipitation dataset (HPD): Step at the 2012 digital upgrade (~+9–10% in hourly maxima)"
-},
-{
-"path": "/entries/noaa-oisst-v2-1.html",
-"title": "NOAA OISST v2.1"
 },
 {
 "path": "/entries/ohlert-et-al-2025-science.html",
@@ -400,10 +380,6 @@
 "title": "rwwa projected change in intensity"
 },
 {
-"path": "/entries/rwwa.html",
-"title": "rwwa (World Weather Attribution R code): Bootstrap refits silently switch optimizer and often fail for shift-scale fits"
-},
-{
 "path": "/entries/samara-et-al-2026-journal-of.html",
 "title": "Samara et al. 2026, Journal of Climate (drying in southern Australia: three of the five records have a known data problem there)"
 },
@@ -416,20 +392,12 @@
 "title": "Scafetta 2024, Geoscience Frontiers (a 30% cut in projected warming: half of the satellite gap it relies on is over the ocean)"
 },
 {
-"path": "/entries/skyborn.html",
-"title": "Skyborn (optimal fingerprinting): Model-uncertainty covariance keeps only the diagonal"
-},
-{
 "path": "/entries/stefani-2026-atmosphere.html",
 "title": "Stefani 2026, Atmosphere (solar and anthropogenic climate drivers: aa weight and CO2 sensitivity)"
 },
 {
 "path": "/entries/tang-et-al-2025-geophysical-research.html",
 "title": "Tang et al. 2025, Geophysical Research Letters (heat and heavy rain: more hot days raise the synchrony score even when heat and rain are unrelated)"
-},
-{
-"path": "/entries/tcpypi.html",
-"title": "tcpyPI (hurricane potential intensity): Published fix never implemented"
 },
 {
 "path": "/entries/uehling-schreck-2024-journal-of-climate.html",
@@ -502,6 +470,10 @@
 {
 "path": "/entries/zhuang-et-al-2026-agu-advances.html",
 "title": "Zhuang et al. 2026, AGU Advances (Singapore storms: the trend test counts overlapping five-year windows as separate evidence)"
+},
+{
+"path": "/error-types.html",
+"title": "What kinds of errors we find"
 },
 {
 "path": "/",

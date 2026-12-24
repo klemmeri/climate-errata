@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="en"><head><link rel="canonical" href="https://climateerrata.org/entries/skyborn.html">
+<html lang="en"><head><link rel="canonical" href="https://climateerrata.org/entries/li-et-al-2025-pnas.html">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Skyborn (optimal fingerprinting): Model-uncertainty covariance keeps only the diagonal — Climate Errata</title>
-<meta name="description" content="Fixed by the developers and released. Model-uncertainty covariance keeps only the diagonal; 90% intervals cover the truth 67% of the time">
+<title>Li et al. 2025, PNAS (urban greening: which areas the cooling percentages are measured against): Li et al — Climate Errata</title>
+<meta name="description" content="Clarified by the authors. Li et al. (2025, PNAS) report the cooling from urban greening as percentages of the change in the treated (greened) areas. In…">
 <link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
 <body>
 <header class="site"><div class="banner"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><path d="M7 27 L13 22 L18 25 L24 15 L29 18 L34 10" fill="none" stroke="#7cc4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 31 L34 31" stroke="currentColor" stroke-opacity=".35" stroke-width="1.6"/><circle cx="24" cy="15" r="5.2" fill="none" stroke="#f4c26b" stroke-width="2.4"/><path d="M27.8 18.8 L31.5 22.5" stroke="#f4c26b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="bt"><span class="bn">Climate Errata</span><span class="tag">Independent, reproducible checks of weather, climate and environmental papers, datasets and code</span><span class="sub">Every finding is tested, sent to the authors or producers first, and recorded openly with code to check it<span class="by"> · Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, University of Oklahoma</span></span></span></a></div></div>
@@ -10,24 +10,31 @@
 
 <main><div class="wrap">
 <p class="meta"><a href="/">← Register</a></p>
-<h1>Skyborn (optimal fingerprinting)</h1>
-<div class="meta"><span class="pill status st-fixed">Fixed by the developers and released</span><span class="pill type">code</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: Low</a></div>
+<h1>Li et al. 2025, PNAS (urban greening: which areas the cooling percentages are measured against)</h1>
+<div class="meta"><span class="pill status st-acknowledged">Clarified by the authors</span><span class="pill type">paper</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: Medium</a></div>
 <h2>What it is</h2>
-<p>Skyborn is a Python package for optimal fingerprinting, the regression method used to detect and attribute climate change to particular causes (greenhouse gases, aerosols, natural factors).</p>
+<p>A study of how much new green space has cooled cities around the world.</p>
 <h2>Finding</h2>
-<p>Model-uncertainty covariance keeps only the diagonal; 90% intervals cover the truth 67% of the time</p>
+<p>Li et al. (2025, PNAS) report the cooling from urban greening as percentages of the change in the treated (greened) areas. In SI Table S3 the daytime UHI change is 0.100 in the treated areas and 0.170 in the controls. The 0.070 difference is reported as a 70.35% reduction, and measured against the control change it is about 41%. For summer daytime the paper&#x27;s 87.11% is about 46% against the controls. The authors confirmed that the treated areas were the intended base, since their interest was in those areas, and that the paper could have stated the base more clearly. The cooling in °C and the paper&#x27;s conclusions are unchanged.</p>
 
 <table class="facts">
-<tr><th>Verdict</th><td>Real error</td></tr>
-<tr><th>Significance</th><td><strong>Low</strong> (Size 1 · Reach 0 · Consequence 1 = 2 of 6)<div class="meta" style="margin-top:4px">Basis: 90% intervals cover 67% (S); small package (R); merged, no rerun (C)</div></td></tr>
-<tr><th>Outcome</th><td>Fixed – released</td></tr>
-<tr><th>Fixed on</th><td>2026-11-08</td></tr><tr><th>Fixed in</th><td><a href="https://github.com/QianyeSu/Skyborn/releases/tag/v0.4.6">v0.4.6 (18 Nov 2026; PR #69 merged 8 Nov 2026)</a></td></tr><tr><th>Affected versions</th><td>v0.4.5 and earlier (first affected version not checked)</td></tr><tr><th>Is the fix retroactive?</th><td>Forward only. Results computed with affected versions are not corrected; rerun with the fixed version or later.</td></tr>
-<tr><th>Where reported</th><td>GitHub #68 + PR #69</td></tr>
-<tr><th>Date</th><td>2026-11-06</td></tr>
+<tr><th>Verdict</th><td>Interpretation point (clarified by the authors)</td></tr>
+<tr><th>Significance</th><td><strong>Medium</strong> (Size 1 · Reach 2 · Consequence 0 = 3 of 6)<div class="meta" style="margin-top:4px">Basis: Two percentages read very differently depending on the base (S1); paper covered in the press (R2); cooling in °C and conclusions unchanged (C0)</div></td></tr>
+<tr><th>Outcome</th><td>Clarified</td></tr>
+
+<tr><th>Where reported</th><td>Email to both corresponding authors, 9 Dec 2026. The authors answered within a day<br><a href="https://doi.org/10.1073/pnas.2417179122">https://doi.org/10.1073/pnas.2417179122</a></td></tr>
+<tr><th>Date</th><td>2026-12-24</td></tr>
 </table>
-<p class="meta">A fuller write-up, with the evidence and reproduction code, will be added to this page. Questions and corrections are welcome below.</p>
-<section id="affected" data-entry="skyborn"></section><script src="/assets/affected.js" defer></script>
-<section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=Skyborn%20%28optimal%20fingerprinting%29">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>
+<h2>How we checked</h2>
+<p>We worked from the changes printed in the paper and its supplement. The small gaps between the paper's percentages and ours come from rounding.</p>
+<table class="data">
+<tr><th>Change in urban heat island</th><th>Greened areas</th><th>Controls</th><th>Paper</th><th>Difference as % of greened areas</th><th>Difference as % of controls</th></tr>
+<tr><td>Daytime, whole year</td><td>0.100 °C</td><td>0.170 °C</td><td>70.35%</td><td>70%</td><td>41%</td></tr>
+<tr><td>Daytime, summer</td><td>0.143 °C</td><td>0.267 °C</td><td>87.11%</td><td>87%</td><td>46%</td></tr>
+</table>
+
+<section id="affected" data-entry="li-et-al-2025-pnas"></section><script src="/assets/affected.js" defer></script>
+<section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=Li%20et%20al.%202025%2C%20PNAS%20%28urban%20greening%3A%20which%20areas%20the%20cooling%20percentages%20are%20measured%20against%29">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>
 <section class="comments"><h2>Discussion</h2><p class="meta" style="display:block">Questions and discussion are welcome: ask other readers, the authors or the maintainer. Authors and developers are especially welcome to reply. Comments use GitHub Discussions (sign in with GitHub). No GitHub account? <a href="/report.html">Write to us</a>.</p>
 <div class="policy"><b>Found a new error?</b> Please tell the authors or data producers first, or <a href="/report.html">report it to us privately</a>. New error claims posted here may be hidden until the responsible party has been contacted. <a href="/about.html#posting">Posting policy</a></div>
 

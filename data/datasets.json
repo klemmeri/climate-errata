@@ -348,9 +348,7 @@
    "keywords": [
     "OISST"
    ],
-   "entries": [
-    "noaa-oisst-v2-1"
-   ]
+   "entries": []
   },
   {
    "id": "ibtracs",
@@ -453,7 +451,6 @@
    ],
    "entries": [
     "asos-wind-sensors",
-    "asos-dew-point-sensor-swap",
     "zeng-et-al-2019-ncc-monerie"
    ]
   },

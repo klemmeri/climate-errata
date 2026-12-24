@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><link rel="canonical" href="https://climateerrata.org/entries/ivanovich-cook-mcdermid-2026-agu-advances.html">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ivanovich, Cook &amp; McDermid 2026, AGU Advances (lopsided heat seasons: the test finds a change almost everywhere, even when there is none) — Climate Errata</title>
+<meta name="description" content="Reported to the authors, no reply after 3 weeks. The paper asks whether extreme heat is spreading more into spring or into fall, and whether warming on…">
+<link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
+<body>
+<header class="site"><div class="banner"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><path d="M7 27 L13 22 L18 25 L24 15 L29 18 L34 10" fill="none" stroke="#7cc4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 31 L34 31" stroke="currentColor" stroke-opacity=".35" stroke-width="1.6"/><circle cx="24" cy="15" r="5.2" fill="none" stroke="#f4c26b" stroke-width="2.4"/><path d="M27.8 18.8 L31.5 22.5" stroke="#f4c26b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="bt"><span class="bn">Climate Errata</span><span class="tag">Independent, reproducible checks of weather, climate and environmental papers, datasets and code</span><span class="sub">Every finding is tested, sent to the authors or producers first, and recorded openly with code to check it<span class="by"> · Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, University of Oklahoma</span></span></span></a></div></div>
+<nav class="site"><div class="wrap"><a href="/">Register</a><a href="/topics/">Topics</a><a href="/checked.html">What we checked</a><a href="/recommendations.html">Method recommendations</a><a href="/predictions.html">Did it come true?</a><a href="/classics.html">Does it still hold?</a><a href="/records.html">How the record changed</a><a href="/datasets/">Datasets</a><a href="/search.html">Search</a><a href="/doi.html">Discuss a DOI</a><a href="/report.html">Write to us</a><a href="/about.html">How it works</a><a href="/policies.html">Policies</a><a href="/updates.html">Updates</a><a href="https://github.com/klemmeri/climate-errata/discussions">Discussions</a><a href="/subscribe.html">Subscribe</a></div></nav></header>
+
+<main><div class="wrap">
+<p class="meta"><a href="/">← Register</a></p>
+<h1>Ivanovich, Cook &amp; McDermid 2026, AGU Advances (lopsided heat seasons: the test finds a change almost everywhere, even when there is none)</h1>
+<div class="meta"><span class="pill status st-noreply">Reported to the authors, no reply after 3 weeks</span><span class="pill type">paper</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: Medium</a></div>
+<h2>What it is</h2>
+<p>A paper on whether the season of extreme heat is growing more in spring or in fall around the world, for both dry and humid heat.</p>
+<h2>Finding</h2>
+<p>The paper asks whether extreme heat is spreading more into spring or into fall, and whether warming on its own can explain it. Its answer is that warming usually can&#x27;t: about 80% of land areas fail the test, and about 99% of those with a lopsided change of 5 points or more. We ran the same test on daily high temperatures from 230 weather stations around the world. On the real records it called 90% of stations significant. We then gave it records built to have no lasting change in the seasons, and it still called 90% significant. The test acts as if each decade had 5,000 separate hot days. A decade really has about 300, and they come in runs. So the 80% and 99% can&#x27;t show that anything beyond warming is going on.</p>
+
+<table class="facts">
+<tr><th>Verdict</th><td>Method error (significance test too easy to pass)</td></tr>
+<tr><th>Significance</th><td><strong>Medium</strong> (Size 2 · Reach 1 · Consequence 1 = 4 of 6)<div class="meta" style="margin-top:4px">Basis: The test finds as much in records with no change as in real ones, so a key conclusion loses its support (S2); recent paper in a high-profile journal (R1); tested on station records, not the paper&#x27;s own gridded data (C1)</div></td></tr>
+<tr><th>Outcome</th><td>Reported – no response (3 weeks)</td></tr>
+
+<tr><th>Where reported</th><td>Emails to the first author, 13 Nov and 2 Dec 2026. No reply by 23 Dec 2026<br><a href="https://doi.org/10.1029/2026AV002516">https://doi.org/10.1029/2026AV002516</a></td></tr>
+<tr><th>Date</th><td>2026-12-23</td></tr>
+</table>
+<h2>Authors' response</h2>
+<p>The authors have not responded. We wrote to the first author on 13 November and 2 December 2026 and had no reply by 23 December. If they reply, we will add their response here.</p>
+
+<h2>What it does not change</h2>
+<p>We are not saying that heat seasons haven't shifted, or that warming explains everything. The paper's maps of where hot days have increased don't depend on this test. Real changes in some regions remain possible. Our point is that this test can't tell them apart from chance. The authors do say that the shoulder seasons have few hot days and call their method imperfect.</p>
+<p>We tested dry heat only. The paper uses the same test for humid heat, so the same question applies there, but we did not check it.</p>
+
+<h2>How we checked</h2>
+<p>We followed the test in the authors' <a href="https://github.com/ccivanovich/Extreme_Heat_Seasonality">published code</a>. It takes the 1980s, adds the average warming since then, and draws 5,000 hot days at random from the result. It does this 1,000 times. If the real balance between the months before and after the hot season falls outside the middle 90% of those draws, the place is called significant.</p>
+<p>We used at most one station from each 5-degree square of the globe, 230 in all, comparing 1980&ndash;1989 with 2015&ndash;2024 as the paper does. For the no-change records we took each station's own years, removed its long-term warming, and dealt 20 of the years at random into two "decades."</p>
+<table class="data">
+<tr><th></th><th>Called significant</th><th>Among places with a change of 5 points or more</th></tr>
+<tr><td>Paper (global gridded data)</td><td>about 80%</td><td>about 99%</td></tr>
+<tr><td>Our stations, real records</td><td>90%</td><td>99%</td></tr>
+<tr><td>Our stations, no lasting change</td><td>90%</td><td>100%</td></tr>
+<tr><td>No lasting change, warming added back</td><td>87%</td><td>97%</td></tr>
+</table>
+<p>A second, separate check gave similar results on a gridded temperature dataset and on made-up weather with no change in it at all. A sound test at this level should raise a false alarm about 10% of the time.</p>
+<p>We also tried a test that keeps whole years together and shuffles them between the two decades. Its false alarm rate was 9%. On the real records it called 10% of stations significant, about what chance gives, and none passed once we allowed for testing so many places. That test misses many real shifts at single stations, so it doesn't show that nothing has changed.</p>
+
+<h2>What would settle it</h2>
+<p>Rerun the significance test on the paper's own data, keeping whole years together, and judge the pattern over regions rather than one place at a time.</p>
+
+<section id="affected" data-entry="ivanovich-cook-mcdermid-2026-agu-advances"></section><script src="/assets/affected.js" defer></script>
+<section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=Ivanovich%2C%20Cook%20%26%20McDermid%202026%2C%20AGU%20Advances%20%28lopsided%20heat%20seasons%3A%20the%20test%20finds%20a%20change%20almost%20everywhere%2C%20even%20when%20there%20is%20none%29">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>
+<section class="comments"><h2>Discussion</h2><p class="meta" style="display:block">Questions and discussion are welcome: ask other readers, the authors or the maintainer. Authors and developers are especially welcome to reply. Comments use GitHub Discussions (sign in with GitHub). No GitHub account? <a href="/report.html">Write to us</a>.</p>
+<div class="policy"><b>Found a new error?</b> Please tell the authors or data producers first, or <a href="/report.html">report it to us privately</a>. New error claims posted here may be hidden until the responsible party has been contacted. <a href="/about.html#posting">Posting policy</a></div>
+
+<script src="https://giscus.app/client.js" data-repo="klemmeri/climate-errata" data-repo-id="R_kgDOV30cyQ" data-category="Announcements" data-category-id="DIC_kwDOV30cyc4DLu90" data-mapping="pathname" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="preferred_color_scheme" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script></section>
+</div></main>
+<footer class="site"><div class="wrap">Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, School of Meteorology, University of Oklahoma. Content CC BY 4.0; code MIT. Corrections to our own entries are made openly and dated. · <a href="/policies.html">Policies and privacy</a> · <a href="/updates.html">Site updates</a> · <a href="/stats.html">Site statistics</a> · <a href="/report.html">Write to us</a> · <a href="/subscribe.html">Monthly email update</a></div></footer>
+</body></html>

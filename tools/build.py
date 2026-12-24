@@ -19,7 +19,7 @@ def status(r):
         return ("known", "Already known") if "known" in v.lower() else ("clean", "No error found")
     if o.startswith("Fixed"):
         return "fixed", o
-    if o in ("Confirmed", "Acknowledged", "Resolved"):
+    if o in ("Confirmed", "Acknowledged", "Resolved", "Clarified"):
         return "acknowledged", o
     if o == "Disputed":
         return "disputed", "Disputed"
@@ -50,6 +50,7 @@ def status_text(typ, label):
         "Acknowledged": f"Acknowledged by the {who}",
         "Confirmed": f"Confirmed by the {who}",
         "Resolved": f"Resolved with the {who}",
+        "Clarified": f"Clarified by the {who}",
         "Disputed": f"Disputed by the {who}",
         "Reported (open)": f"Reported to the {who}, still open",
         "Reported – no response": f"Reported to the {who}, no reply after 3 weeks",
@@ -213,7 +214,7 @@ print(len(UP), "site updates")
 # ---- What we checked (papers by side; datasets; code) ----
 CK = json.load(open(ROOT / "data/checked.json"))
 OUT = {"clean": "No error found", "nomaterial": "No material error found", "reviewed": "Method reviewed, not rerun; no material error found", "inprint": "Already known, corrected or challenged in print",
-       "flagged": "Error found (see register)", "withauthors": "Finding sent to the authors", "inprogress": "Check not finished"}
+       "flagged": "Error found (see register)", "minor": "Minor error found", "withauthors": "Finding sent to the authors", "inprogress": "Check not finished"}
 SIDE = {"mainstream": "Mainstream findings", "questioning": "Papers questioning mainstream findings"}
 def _cnt(items, outs, side=None):
     return sum(p.get("count", 1) for p in items if p["outcome"] in outs and (side is None or p.get("side") == side))
@@ -225,13 +226,13 @@ def _li(p):
         reps = (f' <span class="rep rep-{e(rep["verdict"])}"><strong>How it was reported: {REP[rep["verdict"]]}.</strong>'
                 f'{(" " + e(rep["note"])) if rep.get("note") else ""}</span>')
     return (f'<li>{link}: {e(p["topic"])}. <strong>{OUT[p["outcome"]]}</strong>'
-            f'{(". " + e(p["note"])) if p.get("note") else ""}{reps}</li>')
+            f'{(". " + e(p["note"])) if p.get("note") else ""}{(' <a href="' + e(p["link"][1]) + '">' + e(p["link"][0][0].upper() + p["link"][0][1:]) + "</a>.") if p.get("link") else ""}{reps}</li>')
 REP = {"accurate": "accurately", "mixed": "mixed (some coverage overstated or misread the result)", "misreported": "widely misreported", "understated": "understated in coverage"}
 HDR = '<tr><th></th><th>Finished checks</th><th>No error / no material error</th><th>Already known or in print</th><th>Error found or sent to authors</th><th>Not finished</th></tr>'
 def _row(label, items, side=None):
-    return (f'<tr><th>{label}</th><td>{_cnt(items, ["clean","nomaterial","reviewed","inprint","flagged","withauthors"], side)}</td>'
+    return (f'<tr><th>{label}</th><td>{_cnt(items, ["clean","nomaterial","reviewed","inprint","minor","flagged","withauthors"], side)}</td>'
             f'<td>{_cnt(items, ["clean","nomaterial","reviewed"], side)}</td><td>{_cnt(items, ["inprint"], side)}</td>'
-            f'<td>{_cnt(items, ["flagged","withauthors"], side)}</td><td>{_cnt(items, ["inprogress"], side)}</td></tr>')
+            f'<td>{_cnt(items, ["minor","flagged","withauthors"], side)}</td><td>{_cnt(items, ["inprogress"], side)}</td></tr>')
 # flagged datasets and code that are public: from the register
 def _flagged(area, ctype):
     out = []
@@ -249,9 +250,12 @@ def _section(items, title):
     named = [p for p in items if "cite" in p]
     s = ""
     fl = [p for p in named if p["outcome"] == "flagged"]
-    ok = [p for p in named if p["outcome"] != "flagged"]
+    ok = [p for p in named if p["outcome"] not in ("flagged", "minor")]
+    mi = [p for p in named if p["outcome"] == "minor"]
     if ok:
         s += f"<h3>{title}: no error, no material error, or already known</h3><ul>" + "".join(_li(p) for p in ok) + "</ul>"
+    if mi:
+        s += f"<h3>{title}: minor errors (scored Low, so not on the register)</h3><ul>" + "".join(_li(p) for p in mi) + "</ul>"
     if fl:
         s += f"<h3>{title}: errors found (register entries, with current status)</h3><ul>" + "".join(
             f'<li><a href="{e(p["entry"])}">{e(p["cite"])}</a> &mdash; {e(p["topic"])}</li>' for p in fl) + "</ul>"
@@ -309,7 +313,7 @@ def _block(its):
     if ents:
         h += "".join(i["html"] for i in ents)
     if chk:
-        h += (f'<details class="chk"><summary><span class="arr" aria-hidden="true">▸</span> Show {len(chk)} other check{"s" if len(chk) != 1 else ""} (no error, no material error, or already known)</summary><ul>'
+        h += (f'<details class="chk"><summary><span class="arr" aria-hidden="true">▸</span> Show {len(chk)} other check{"s" if len(chk) != 1 else ""} (no error, a minor error, or already known)</summary><ul>'
               + "".join(i["html"] for i in chk) + "</ul></details>")
     return h or '<p class="meta">Nothing here yet.</p>'
 import os

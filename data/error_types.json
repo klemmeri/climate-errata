@@ -1,0 +1,180 @@
+{
+ "_about": "Main error type of each register entry, for error-types.html (tools/build_error_types.py). Every new entry that reports a problem needs a label here.",
+ "method": "On 23 December 2026, two AI reviewers (Claude) separately sorted the 99 problems then on the register, using the definitions shown here. They agreed on 94, and the other five were settled by rereading the entries.",
+ "types": {
+  "paper": [
+   [
+    "stats",
+    "Statistics: significance or uncertainty",
+    "A trend, difference or link is called significant, or its error range is given, without a sound test: the uncertainty is too small, the test assumes independence that isn't there, or the result was never compared with chance."
+   ],
+   [
+    "design",
+    "Method can't support the conclusion",
+    "The numbers may be computed correctly, but the method can't separate the claimed cause from other explanations, or the measure doesn't mean what the paper says it means."
+   ],
+   [
+    "data",
+    "Problem in the data used",
+    "The paper relies on a record or library with a fault in it, such as an instrument change or lost stations, and the fault affects the result."
+   ],
+   [
+    "calc",
+    "Calculation or coding slip",
+    "A mistake in the arithmetic, a conversion, a baseline or the code, so the published number isn't what the method would give."
+   ],
+   [
+    "repro",
+    "Result not reproduced",
+    "We could not get the published number from the stated data and method, and the cause is unknown."
+   ]
+  ],
+  "code": [
+   [
+    "formula",
+    "Wrong formula, sign, unit or baseline",
+    "The equation in the code is not the right one: a sign, a constant, a unit, a bracket, a divisor or a baseline is wrong."
+   ],
+   [
+    "missing",
+    "Missing values, zeros or ties",
+    "Gaps, zero-rain periods, tied values, fill values or quality flags are handled wrongly."
+   ],
+   [
+    "statcode",
+    "Statistical test or interval",
+    "A test, fit, bootstrap or confidence interval doesn't perform as stated, for example too many false alarms."
+   ],
+   [
+    "grid",
+    "Grid or map geometry",
+    "Latitude, longitude, map factors, poles or grid-cell sizes are handled wrongly."
+   ],
+   [
+    "time",
+    "Seasons and time steps",
+    "Incomplete seasons, seasons that cross New Year, or the length of a time step are handled wrongly."
+   ],
+   [
+    "logic",
+    "Step left out or programming slip",
+    "A step of the published method is missing, inputs or outputs are in the wrong order, or an indexing or number-type mistake."
+   ]
+  ],
+  "dataset": [
+   [
+    "instrument",
+    "Change of instrument or recording method",
+    "New sensors or equipment shift the record."
+   ],
+   [
+    "stations",
+    "Stations lost or added",
+    "The number or set of stations behind the data changes, and the values change with it."
+   ],
+   [
+    "records",
+    "Bad, duplicate or provisional records",
+    "Individual records are misplaced, repeated, provisional or badly flagged."
+   ]
+  ]
+ },
+ "labels": {
+  "boers-2021-ncc": "stats",
+  "kossin-et-al-2020-pnas": "stats",
+  "jin-pu-2026-npj-cas": "stats",
+  "hugonnet-et-al-2021-nature": "stats",
+  "liu-et-al-2026-nat-commun": "stats",
+  "boulton-lenton-boers-2022-ncc": "stats",
+  "chen-et-al-2024-journal-of": "stats",
+  "kornhuber-et-al-2024-pnas": "stats",
+  "chen-et-al-2025-science": "stats",
+  "burton-et-al-2024-nature-climate": "stats",
+  "young-hsiang-2024-nature": "stats",
+  "han-et-al-2024-geophysical-research": "stats",
+  "liu-et-al-2026-science-advances": "stats",
+  "tang-et-al-2025-geophysical-research": "stats",
+  "mohamed-et-al-2025-ocean-science": "stats",
+  "zhuang-et-al-2026-agu-advances": "stats",
+  "uehling-schreck-2024-journal-of-climate": "stats",
+  "zhao-et-al-2025-npj-climate": "stats",
+  "yu-et-al-2025-nature": "stats",
+  "koutsoyiannis-et-al-2023-sci": "design",
+  "cannon-2025-nat-clim-change": "design",
+  "nikolov-zeller-2024-geomatics": "design",
+  "quilcaille-et-al-2025-nature": "design",
+  "stefani-2026-atmosphere": "design",
+  "purevjav-et-al-2025-science": "calc",
+  "han-et-al-2024-nature": "design",
+  "ohlert-et-al-2025-science": "design",
+  "scafetta-2024-geoscience-frontiers": "design",
+  "zeng-et-al-2019-ncc-monerie": "data",
+  "wang-tian-2025-j-hydrometeorology": "data",
+  "wodzicki-et-al-2024-journal-of": "data",
+  "samara-et-al-2026-journal-of": "data",
+  "wu-zhang-sterling-2021-ieee-access": "data",
+  "moore-et-al-2024-pnas": "calc",
+  "ganti-et-al-2025-climate-policy": "calc",
+  "merchant-et-al-2025-environmental-research": "calc",
+  "wagner-et-al-2026-earth-s": "calc",
+  "ali-et-al-2026-npj-cas": "repro",
+  "dash-et-al-2025-journal-of": "repro",
+  "coare-air-sea-flux-algorithm": "formula",
+  "xclim-pet-and-heat-index": "formula",
+  "pcmdi-metrics-package": "formula",
+  "earthkit-meteo": "formula",
+  "climada-er11-hurricane-wind-profile": "formula",
+  "lmoments3-1-0-8-and-standard": "formula",
+  "mpas-analysis-sea-ice-mean-thickness": "formula",
+  "pygeogrids-meridian-radius-of-curvature": "formula",
+  "pytseb-sun-angles": "formula",
+  "rwwa-projected-change-in-intensity": "formula",
+  "ncar-mmm-physics-kim-tofd-option": "formula",
+  "isimip3basd-v3-0-2-bias-adjustment": "formula",
+  "climate-indices": "missing",
+  "r-spei-package": "missing",
+  "xsdba-xclim-sdba-qdm-bias-adjustment": "missing",
+  "hydroeval-non-parametric-kge": "missing",
+  "hydrostats-crps-hersbach": "missing",
+  "hydrostats-ens-brier-and-auroc": "missing",
+  "netcdf4-python-byte-variables-without-a": "missing",
+  "cdt-drought-index-with-missing-months": "missing",
+  "pyextremes-gaps": "missing",
+  "meteostat-daily-data": "missing",
+  "pymannkendall": "statcode",
+  "modifiedmk-mmky": "statcode",
+  "hamed-rao-test-default": "statcode",
+  "climpred": "statcode",
+  "climextremes-risk-ratios-from-two-samples": "statcode",
+  "rhtests-break-detection-with-a-reference": "statcode",
+  "xclim-spi": "statcode",
+  "metpy-vorticity-divergence": "grid",
+  "wrf-python-updraft-helicity": "grid",
+  "xesmf-conservative-regridding": "grid",
+  "regionmask-mask-3d-frac-approx": "grid",
+  "pyflextrkr-movement-speed-on-lat-lon": "grid",
+  "pyrtlib-era5-reader-and-pressure-height": "grid",
+  "geocat-comp-seasonal-averages": "time",
+  "xcdat-seasonal-averages": "time",
+  "xcdat-custom-seasons-that-cross-the": "time",
+  "esd-trend-coef-and-trend-err": "time",
+  "climdex-pcic-etccdi-indices": "logic",
+  "cdo-etccdi-operators": "logic",
+  "climpact": "logic",
+  "geocat-comp-gradient": "logic",
+  "xhydro-high-flow-and-low-flow": "logic",
+  "satpy-compute-relative-azimuth": "logic",
+  "rte-rrtmgp-radiation-code": "logic",
+  "asos-wind-sensors": "instrument",
+  "noaa-hourly-precipitation-dataset": "instrument",
+  "asos-airport-temperature-sensors": "instrument",
+  "nasa-merra-2-corrected-precipitation-over": "stations",
+  "e-obs-v34-0e-precipitation-northern": "stations",
+  "e-obs-v34-0e-precipitation-greece": "stations",
+  "cru-ts-4-10-precipitation-australia": "stations",
+  "gpcc-precipitation-analysis-monthly-v2025-zambia": "stations",
+  "icoads-r3-1-marine-observations": "records",
+  "ibtracs-tropical-cyclone-archive": "records",
+  "ivanovich-cook-mcdermid-2026-agu-advances": "stats"
+ }
+}

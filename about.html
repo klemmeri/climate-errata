@@ -52,10 +52,9 @@
 <li><span class="pill st-reported">Reported</span> sent to the responsible party; no resolution yet.</li>
 <li><span class="pill st-noreply">No reply after 3 weeks</span> sent to the responsible party, who had not answered three weeks later. We add their response if one comes.</li>
 <li><span class="pill st-acknowledged">Acknowledged</span> the responsible party agrees there is an issue.</li>
+<li><span class="pill st-acknowledged">Clarified</span> the responsible party explained what was meant, and the entry records it so readers know.</li>
 <li><span class="pill st-disputed">Disputed</span> the responsible party disagrees; both views are shown.</li>
 <li><span class="pill st-fixed">Fixed</span> corrected in a new version, erratum or release. "Fixed – not yet released" means the fix is merged in the code but no release contains it yet. Each fixed entry gives the fix date, the version that contains it, the affected versions, and whether the fix is retroactive: a software fix changes results only from that version on, and results already computed with affected versions stay wrong until rerun; a dataset fix may or may not reprocess the past record.</li>
-<li><span class="pill st-clean">No error found</span> checked; the claims or code hold.</li>
-<li><span class="pill st-known">Already known</span> the issue was already documented elsewhere.</li>
 </ul>
 <h2>How the work is done</h2>
 <p>The analyses were carried out with an AI system (Claude, Anthropic) under the author's direction. The author checked the methods and results and is responsible for the content.</p>
@@ -67,7 +66,7 @@
 <li><a href="https://doi.org/10.5281/zenodo.23326847">When Statistical Assumptions Go Unexamined: Common Methods, Their Assumptions, and Eight Influential Atmospheric-Science Cases</a> (October 2026).</li>
 </ul>
 <h2 id="significance">Significance</h2>
-<p>Each finding that claims a problem is scored 0–2 on three criteria. The class comes from the total (0–6): High 5–6, Medium 3–4, Low 0–2. Clean checks and already-known issues are not scored.</p>
+<p>Each finding that claims a problem is scored 0–2 on three criteria. The class comes from the total (0–6): High 5–6, Medium 3–4, Low 0–2. The register lists High and Medium problems. Low ones, clean checks and already-known issues are on <a href="/checked.html">What we checked</a>.</p>
 <table class="rubric">
 <tr><th>Criterion</th><th>0</th><th>1</th><th>2</th></tr>
 <tr><td><b>S · Size</b> of the effect, relative to the signal users take from the output</td><td>&lt; 5% of the signal, or inside stated uncertainty</td><td>5–25%, or moves a result across a significance threshold</td><td>&gt; 25%, reverses the sign or conclusion, or the output is invalid</td></tr>

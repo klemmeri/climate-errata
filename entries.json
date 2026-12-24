@@ -121,30 +121,6 @@
   ]
  },
  {
-  "id": "martinvonk-spei",
-  "title": "martinvonk/SPEI (Python)",
-  "target": "martinvonk/SPEI (Python)",
-  "type": "code",
-  "status": "reported",
-  "status_label": "Reported (open)",
-  "badge": "reported",
-  "status_text": "Reported to the developers, still open",
-  "significance": "Low",
-  "reported": "2026-11-12",
-  "updated": "2026-11-22",
-  "summary": "prob_zero=True counts zeros twice, biasing SPI high",
-  "verdict": "Real error",
-  "about": "martinvonk/SPEI is a Python package for computing standardized drought indices (SPI, SPEI) from rainfall and evaporation series.",
-  "dispute": "",
-  "fixed": "",
-  "target_doi": "",
-  "dois": [],
-  "topics": [
-   "tools/drought",
-   "precip"
-  ]
- },
- {
   "id": "climdex-pcic-etccdi-indices",
   "title": "climdex.pcic ETCCDI indices (feeds HadEX3, CMIP6 index sets)",
   "target": "climdex.pcic ETCCDI indices (feeds HadEX3, CMIP6 index sets)",
@@ -388,78 +364,6 @@
   ]
  },
  {
-  "id": "skyborn",
-  "title": "Skyborn (optimal fingerprinting)",
-  "target": "Skyborn (optimal fingerprinting)",
-  "type": "code",
-  "status": "fixed",
-  "status_label": "Fixed – released",
-  "badge": "fixed",
-  "status_text": "Fixed by the developers and released",
-  "significance": "Low",
-  "reported": "2026-11-06",
-  "updated": "2026-11-22",
-  "summary": "Model-uncertainty covariance keeps only the diagonal; 90% intervals cover the truth 67% of the time",
-  "verdict": "Real error",
-  "about": "Skyborn is a Python package for optimal fingerprinting, the regression method used to detect and attribute climate change to particular causes (greenhouse gases, aerosols, natural factors).",
-  "dispute": "",
-  "fixed": "2026-11-08",
-  "target_doi": "",
-  "dois": [],
-  "topics": [
-   "tools/trend",
-   "warming"
-  ]
- },
- {
-  "id": "tcpypi",
-  "title": "tcpyPI (hurricane potential intensity)",
-  "target": "tcpyPI (hurricane potential intensity)",
-  "type": "code",
-  "status": "fixed",
-  "status_label": "Fixed – released",
-  "badge": "fixed",
-  "status_text": "Fixed by the developers and released",
-  "significance": "Low",
-  "reported": "2026-11-06",
-  "updated": "2026-11-22",
-  "summary": "Published fix never implemented; zero-CAPE outflow case",
-  "verdict": "Real error",
-  "about": "tcpyPI is the Python implementation of the potential-intensity algorithm (Bister and Emanuel), which estimates the maximum intensity a hurricane could reach given ocean and atmospheric conditions.",
-  "dispute": "",
-  "fixed": "2026-11-18",
-  "target_doi": "",
-  "dois": [],
-  "topics": [
-   "tc",
-   "tools/other"
-  ]
- },
- {
-  "id": "rwwa",
-  "title": "rwwa (World Weather Attribution R code)",
-  "target": "rwwa (World Weather Attribution R code)",
-  "type": "code",
-  "status": "fixed",
-  "status_label": "Fixed – not yet released",
-  "badge": "fixed",
-  "status_text": "Fixed by the developers, not yet in a release",
-  "significance": "Low",
-  "reported": "2026-11-07",
-  "updated": "2026-11-22",
-  "summary": "Bootstrap refits silently switch optimizer and often fail for shift-scale fits; core statistics hold",
-  "verdict": "Real error (limited)",
-  "about": "rwwa is World Weather Attribution's R code for extreme-event attribution: it fits extreme-value distributions that shift with global warming and estimates how much climate change altered an event's likelihood.",
-  "dispute": "",
-  "fixed": "2026-11-17",
-  "target_doi": "",
-  "dois": [],
-  "topics": [
-   "tools/trend",
-   "extreme"
-  ]
- },
- {
   "id": "ncar-mmm-physics-kim-tofd-option",
   "title": "NCAR MMM-physics (WRF/MPAS) KIM TOFD option",
   "target": "NCAR MMM-physics (WRF/MPAS) KIM TOFD option",
@@ -694,76 +598,6 @@
   ]
  },
  {
-  "id": "eofs-xeofs",
-  "title": "eofs / xeofs (EOF analysis)",
-  "target": "eofs / xeofs (EOF analysis)",
-  "type": "code",
-  "status": "known",
-  "status_label": "Already known",
-  "badge": "known",
-  "status_text": "Already known",
-  "significance": "Not scored",
-  "reported": "2026-11-12",
-  "updated": "2026-11-22",
-  "summary": "Known in-place bug (fix pending); patterns returned still weighted (doc gap)",
-  "verdict": "Already known / doc gap",
-  "about": "eofs and xeofs are Python packages for Empirical Orthogonal Function (EOF) analysis, which finds the dominant spatial patterns of variability in climate data.",
-  "dispute": "",
-  "fixed": "",
-  "target_doi": "",
-  "dois": [],
-  "topics": [
-   "tools/trend"
-  ]
- },
- {
-  "id": "global-warming-index-igcc-forcing-zelinka",
-  "title": "Global Warming Index, IGCC forcing, Zelinka ECS tables",
-  "target": "Global Warming Index, IGCC forcing, Zelinka ECS tables",
-  "type": "code",
-  "status": "clean",
-  "status_label": "No error found",
-  "badge": "clean",
-  "status_text": "No error found",
-  "significance": "Not scored",
-  "reported": "2026-11-06",
-  "updated": "2026-11-22",
-  "summary": "Minor window and check slips only",
-  "verdict": "No error",
-  "about": "Three widely used reference products: the Global Warming Index (human-induced warming to date), the radiative-forcing series of the Indicators of Global Climate Change (IGCC), and Mark Zelinka's tables of climate sensitivity and feedbacks for CMIP models.",
-  "dispute": "",
-  "fixed": "",
-  "target_doi": "",
-  "dois": [],
-  "topics": [
-   "warming",
-   "model/simple"
-  ]
- },
- {
-  "id": "clean-checks-properscoring-pykrige-thermofeel-esmvalcore",
-  "title": "Clean checks: properscoring, PyKrige, thermofeel, ESMValCore, xskillscore, MBC, R SPEI PET, GEFF/xclim fire weather, dlnm heat-mortality workflow",
-  "target": "Clean checks: properscoring, PyKrige, thermofeel, ESMValCore, xskillscore, MBC, R SPEI PET, GEFF/xclim fire weather, dlnm heat-mortality workflow",
-  "type": "code",
-  "status": "clean",
-  "status_label": "No error found",
-  "badge": "clean",
-  "status_text": "No error found",
-  "significance": "Not scored",
-  "reported": "2026-11-12",
-  "updated": "2026-11-22",
-  "summary": "No errors found (9 packages/workflows)",
-  "verdict": "No error",
-  "about": "A group of climate and statistics packages and workflows we checked and found to be correct: forecast scoring (properscoring, xskillscore), kriging (PyKrige), thermal-comfort indices (thermofeel), model evaluation (ESMValCore), multivariate bias correction (MBC), PET in R SPEI, fire-weather indices (GEFF, xclim) and a heat–mortality workflow (dlnm).",
-  "dispute": "",
-  "fixed": "",
-  "target_doi": "",
-  "dois": [],
-  "topics": [
-   "tools/verif"
-  ]
- },
- {
   "id": "asos-wind-sensors",
   "title": "ASOS wind sensors (sonic swap 2005–09; commissioning)",
   "target": "ASOS wind sensors (sonic swap 2005–09; commissioning)",
@@ -861,53 +695,6 @@
   "dois": [],
   "topics": [
    "tc"
-  ]
- },
- {
-  "id": "asos-dew-point-sensor-swap",
-  "title": "ASOS dew-point sensor swap (DTS1, 2002–06)",
-  "target": "ASOS dew-point sensor swap (DTS1, 2002–06)",
-  "type": "dataset",
-  "status": "clean",
-  "status_label": "No error found",
-  "badge": "clean",
-  "status_text": "No error found",
-  "significance": "Not scored",
-  "reported": "2026-11-18",
-  "updated": "2026-11-22",
-  "summary": "Transient drift reset; no lasting step",
-  "verdict": "No error",
-  "about": "The ASOS humidity sensor (DTS1) replaced the earlier chilled-mirror dew-point sensors at US airport weather stations in 2002–06.",
-  "dispute": "",
-  "fixed": "",
-  "target_doi": "",
-  "dois": [],
-  "topics": [
-   "temp"
-  ]
- },
- {
-  "id": "noaa-oisst-v2-1",
-  "title": "NOAA OISST v2.1",
-  "target": "NOAA OISST v2.1",
-  "type": "dataset",
-  "status": "known",
-  "status_label": "Already known",
-  "badge": "known",
-  "status_text": "Already known",
-  "significance": "Not scored",
-  "reported": "2026-11-18",
-  "updated": "2026-11-22",
-  "summary": "Excess recent warming inflates marine-heatwave trends 7–14%",
-  "verdict": "Already known",
-  "about": "NOAA's Optimum Interpolation Sea Surface Temperature (OISST) v2.1 is a daily, 0.25° global map of sea-surface temperature blending satellite, ship and buoy data. It is the standard dataset for marine-heatwave studies.",
-  "dispute": "",
-  "fixed": "",
-  "target_doi": "",
-  "dois": [],
-  "topics": [
-   "ocean",
-   "extreme"
   ]
  },
  {
@@ -1039,30 +826,6 @@
   ],
   "topics": [
    "wind"
-  ]
- },
- {
-  "id": "clean-checks-mauritsen-2025-nerem-2018",
-  "title": "Clean checks: Mauritsen 2025 (energy imbalance doubled), Nerem 2018 (sea-level acceleration), Dangendorf 2026 (coastal extremes), Xu 2026 CEE (drought), Guerreiro 2018 (hourly extremes), IGCC 2025 marine-heatwave indicator",
-  "target": "Clean checks: Mauritsen 2025 (energy imbalance doubled), Nerem 2018 (sea-level acceleration), Dangendorf 2026 (coastal extremes), Xu 2026 CEE (drought), Guerreiro 2018 (hourly extremes), IGCC 2025 marine-heatwave indicator",
-  "type": "paper",
-  "status": "clean",
-  "status_label": "No error found",
-  "badge": "clean",
-  "status_text": "No error found",
-  "significance": "Not scored",
-  "reported": "2026-11-18",
-  "updated": "2026-11-22",
-  "summary": "Claims hold under independent tests (6 studies)",
-  "verdict": "No error",
-  "about": "Six widely cited studies we tested independently and found to hold: Earth's energy imbalance doubling (Mauritsen 2025), sea-level acceleration (Nerem 2018), coastal extremes (Dangendorf 2026), drought (Xu 2026), hourly rainfall extremes (Guerreiro 2018) and the IGCC 2025 marine-heatwave indicator.",
-  "dispute": "",
-  "fixed": "",
-  "target_doi": "",
-  "dois": [],
-  "topics": [
-   "warming",
-   "ocean"
   ]
  },
  {
@@ -2552,6 +2315,58 @@
   "dois": [],
   "topics": [
    "temp"
+  ]
+ },
+ {
+  "id": "ivanovich-cook-mcdermid-2026-agu-advances",
+  "title": "Ivanovich, Cook & McDermid 2026, AGU Advances (lopsided heat seasons: the test finds a change almost everywhere, even when there is none)",
+  "target": "Ivanovich, Cook & McDermid 2026, AGU Advances (lopsided heat seasons: the test finds a change almost everywhere, even when there is none)",
+  "type": "paper",
+  "status": "reported",
+  "status_label": "Reported – no response",
+  "badge": "noreply",
+  "status_text": "Reported to the authors, no reply after 3 weeks",
+  "significance": "Medium",
+  "reported": "2026-11-13",
+  "updated": "2026-11-22",
+  "summary": "The paper asks whether extreme heat is spreading more into spring or into fall, and whether warming on its own can explain it. Its answer is that warming usually can't: about 80% of land areas fail the test, and about 99% of those with a lopsided change of 5 points or more. We ran the same test on daily high temperatures from 230 weather stations around the world. On the real records it called 90% of stations significant. We then gave it records built to have no lasting change in the seasons, and it still called 90% significant. The test acts as if each decade had 5,000 separate hot days. A decade really has about 300, and they come in runs. So the 80% and 99% can't show that anything beyond warming is going on.",
+  "verdict": "Method error (significance test too easy to pass)",
+  "about": "A paper on whether the season of extreme heat is growing more in spring or in fall around the world, for both dry and humid heat.",
+  "dispute": "",
+  "fixed": "",
+  "target_doi": "",
+  "dois": [
+   "10.1029/2026av002516"
+  ],
+  "topics": [
+   "extreme",
+   "temp"
+  ]
+ },
+ {
+  "id": "li-et-al-2025-pnas",
+  "title": "Li et al. 2025, PNAS (urban greening: which areas the cooling percentages are measured against)",
+  "target": "Li et al. 2025, PNAS (urban greening: which areas the cooling percentages are measured against)",
+  "type": "paper",
+  "status": "acknowledged",
+  "status_label": "Clarified",
+  "badge": "acknowledged",
+  "status_text": "Clarified by the authors",
+  "significance": "Medium",
+  "reported": "2026-12-09",
+  "updated": "2026-11-22",
+  "summary": "Li et al. (2025, PNAS) report the cooling from urban greening as percentages of the change in the treated (greened) areas. In SI Table S3 the daytime UHI change is 0.100 in the treated areas and 0.170 in the controls. The 0.070 difference is reported as a 70.35% reduction, and measured against the control change it is about 41%. For summer daytime the paper's 87.11% is about 46% against the controls. The authors confirmed that the treated areas were the intended base, since their interest was in those areas, and that the paper could have stated the base more clearly. The cooling in °C and the paper's conclusions are unchanged.",
+  "verdict": "Interpretation point (clarified by the authors)",
+  "about": "A study of how much new green space has cooled cities around the world.",
+  "dispute": "",
+  "fixed": "",
+  "target_doi": "",
+  "dois": [
+   "10.1073/pnas.2417179122"
+  ],
+  "topics": [
+   "temp",
+   "land"
   ]
  },
  {

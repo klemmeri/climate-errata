@@ -2,6 +2,21 @@
  "_about": "Changes to the Climate Errata website itself (not errata). Newest first. Rendered to updates.html and site-updates.xml by tools/build.py.",
  "updates": [
   {
+   "date": "2026-12-24",
+   "title": "Register now lists High and Medium problems only",
+   "text": "We moved ten entries from the register to What we checked: four problems rated Low, all in software and three of them since fixed, and six entries where we had found no error or the problem was already known. Nothing was deleted, and old links lead to the new place. A problem that scores Low is now recorded on What we checked instead."
+  },
+  {
+   "date": "2026-12-24",
+   "title": "New page: What kinds of errors we find",
+   "text": "Bar charts of the problems on the register, sorted by type, for papers, datasets and code. Select a bar to see its entries. They show what we have found, not how common each type is in climate science."
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Simpler home page",
+   "text": "The main pages now have labeled buttons with a short description at the top of the home page, in place of the list further down."
+  },
+  {
    "date": "2026-12-22",
    "title": "One paper entry taken down",
    "text": "We took down an entry posted on 21 December that said the author had not replied. The author's email address no longer works, so our emails may never have arrived. The entry will stay down until we have reached the authors and they have had three weeks to answer."

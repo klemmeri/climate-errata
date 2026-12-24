@@ -1,0 +1,22 @@
+<h2>Authors' response</h2>
+<p>The authors have not responded. We wrote to the first author on 13 November and 2 December 2026 and had no reply by 23 December. If they reply, we will add their response here.</p>
+
+<h2>What it does not change</h2>
+<p>We are not saying that heat seasons haven't shifted, or that warming explains everything. The paper's maps of where hot days have increased don't depend on this test. Real changes in some regions remain possible. Our point is that this test can't tell them apart from chance. The authors do say that the shoulder seasons have few hot days and call their method imperfect.</p>
+<p>We tested dry heat only. The paper uses the same test for humid heat, so the same question applies there, but we did not check it.</p>
+
+<h2>How we checked</h2>
+<p>We followed the test in the authors' <a href="https://github.com/ccivanovich/Extreme_Heat_Seasonality">published code</a>. It takes the 1980s, adds the average warming since then, and draws 5,000 hot days at random from the result. It does this 1,000 times. If the real balance between the months before and after the hot season falls outside the middle 90% of those draws, the place is called significant.</p>
+<p>We used at most one station from each 5-degree square of the globe, 230 in all, comparing 1980&ndash;1989 with 2015&ndash;2024 as the paper does. For the no-change records we took each station's own years, removed its long-term warming, and dealt 20 of the years at random into two "decades."</p>
+<table class="data">
+<tr><th></th><th>Called significant</th><th>Among places with a change of 5 points or more</th></tr>
+<tr><td>Paper (global gridded data)</td><td>about 80%</td><td>about 99%</td></tr>
+<tr><td>Our stations, real records</td><td>90%</td><td>99%</td></tr>
+<tr><td>Our stations, no lasting change</td><td>90%</td><td>100%</td></tr>
+<tr><td>No lasting change, warming added back</td><td>87%</td><td>97%</td></tr>
+</table>
+<p>A second, separate check gave similar results on a gridded temperature dataset and on made-up weather with no change in it at all. A sound test at this level should raise a false alarm about 10% of the time.</p>
+<p>We also tried a test that keeps whole years together and shuffles them between the two decades. Its false alarm rate was 9%. On the real records it called 10% of stations significant, about what chance gives, and none passed once we allowed for testing so many places. That test misses many real shifts at single stations, so it doesn't show that nothing has changed.</p>
+
+<h2>What would settle it</h2>
+<p>Rerun the significance test on the paper's own data, keeping whole years together, and judge the pattern over regions rather than one place at a time.</p>

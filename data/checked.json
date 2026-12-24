@@ -577,7 +577,7 @@
   {
    "side": "mainstream",
    "outcome": "withauthors",
-   "count": 27
+   "count": 25
   },
   {
    "side": "mainstream",
@@ -1481,6 +1481,40 @@
    "outcome": "flagged",
    "checked": "2026-12-23",
    "entry": "/entries/wu-zhang-sterling-2021-ieee-access.html"
+  },
+  {
+   "cite": "Mauritsen 2025 (energy imbalance doubled); Nerem 2018 (sea-level acceleration); Dangendorf 2026 (coastal extremes); Xu 2026, Communications Earth & Environment (drought); IGCC 2025 marine-heatwave indicator",
+   "topic": "five studies checked in early November 2026, before the systematic screening began",
+   "side": "mainstream",
+   "outcome": "clean",
+   "count": 5,
+   "checked": "2026-11-18",
+   "note": "The claims hold under independent tests."
+  },
+  {
+   "cite": "Guerreiro et al. 2018, Nature Climate Change",
+   "topic": "Hourly rainfall extremes in Australia",
+   "doi": "10.1038/s41558-018-0245-3",
+   "side": "mainstream",
+   "outcome": "reviewed",
+   "checked": "2026-11-06",
+   "note": "Read before the systematic screening began. The authors address the change of rain gauges in their Methods."
+  },
+  {
+   "cite": "Ivanovich, Cook & McDermid 2026, AGU Advances",
+   "topic": "Whether heat seasons are growing lopsidedly",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-12-23",
+   "entry": "/entries/ivanovich-cook-mcdermid-2026-agu-advances.html"
+  },
+  {
+   "cite": "Li et al. 2025, PNAS",
+   "topic": "Cooling from urban greening",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-12-24",
+   "entry": "/entries/li-et-al-2025-pnas.html"
   }
  ],
  "other_since": "early November 2026",
@@ -1842,6 +1876,46 @@
    "outcome": "nomaterial",
    "checked": "2026-12-09",
    "note": "With xclim 0.62, icclim 7.3.3 applies the Zhang et al. (2005) bootstrap for WSDI and TX90p (no base-period jump in 16 station series), and R95pTOT and monthly Rx5day match the ETCCDI definitions. One packaging problem in November 2026: icclim 7.3.3 required xclim with no upper version bound, and a fresh install pulled xclim 1.0, which removed a module icclim used, so WSDI and CSDI stopped with an import error (no wrong numbers). icclim 7.5.1 with xclim 1.0.1 runs WSDI without error (checked 9 Dec 2026)."
+  },
+  {
+   "cite": "martinvonk/SPEI (Python)",
+   "topic": "SPI and SPEI drought indices",
+   "outcome": "minor",
+   "note": "With the option prob_zero=True, months with no rain are counted twice, which biases SPI high. The option is off by default. Reported to the developer, still open.",
+   "link": [
+    "GitHub issue #99",
+    "https://github.com/martinvonk/SPEI/issues/99"
+   ]
+  },
+  {
+   "cite": "Skyborn (optimal fingerprinting)",
+   "topic": "Detection and attribution",
+   "outcome": "minor",
+   "note": "The model-uncertainty covariance kept only its diagonal, so 90% intervals covered the truth 67% of the time. Fixed by the developers in v0.4.6; versions up to v0.4.5 are affected.",
+   "link": [
+    "release v0.4.6",
+    "https://github.com/QianyeSu/Skyborn/releases/tag/v0.4.6"
+   ]
+  },
+  {
+   "cite": "tcpyPI (hurricane potential intensity)",
+   "topic": "Maximum potential wind speed of hurricanes",
+   "outcome": "minor",
+   "note": "A published fix had never been put into the code, and one case with no convective energy was handled wrongly. The mean wind speed changes by 0.17 m/s, under 1%. Fixed by the developer in v1.5.0.",
+   "link": [
+    "release v1.5.0",
+    "https://github.com/dgilford/tcpyPI/releases/tag/v1.5.0"
+   ]
+  },
+  {
+   "cite": "rwwa (World Weather Attribution R code), bootstrap refits",
+   "topic": "Extreme-value fits for attribution studies",
+   "outcome": "minor",
+   "note": "Repeat fits could switch optimizer without warning and often failed for one type of fit. The core statistics hold. Fixed by the developers, not yet in a release.",
+   "link": [
+    "pull request #4",
+    "https://github.com/WorldWeatherAttribution/rwwa/pull/4"
+   ]
   }
  ]
 }

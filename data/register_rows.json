@@ -1491,23 +1491,6 @@
   "sd": "2026-11-28"
  },
  {
-  "row": 127,
-  "area": "Paper",
-  "target": "Liu et al. 2026, Science Advances (dust and rainfall: the heaviest rain on the map is tested against rain at random places)",
-  "link": "https://doi.org/10.1126/sciadv.adw6864",
-  "doi": null,
-  "found": "The paper says that where there is man-made pollution, dust reduces light rain and increases heavy rain. This rests on Fig. 7, which compares how often rain falls in six ranges with and without dust. In the posted code, the rain value used at each time is the largest value anywhere in the area that meets the condition. The significance test then compares that maximum with rain at one random spot nearby. The largest value will almost always beat a random one, with or without dust. The maximum also depends on how big the area is: a larger area contains heavier extremes. We gave every place on the map the same rainfall, with no dust effect at all. All six ranges came out significant, and a small area showed lighter rain than a large one.",
-  "verdict": "Method error (a maximum is compared with random single values; area size is not accounted for)",
-  "outcome": "Reported – no response (3 weeks)",
-  "reported": "Email to the corresponding author and the author of the code, 27 Nov 2026. No reply by 21 Dec 2026",
-  "date": "2026-12-21",
-  "S": 1,
-  "R": 2,
-  "C": 1,
-  "basis": "One of the paper's main claims rests on this test, but the storm comparison and the model runs are separate (S1); high-profile journal with press coverage (R2); we tested the method with simulated rain, not the authors' data (C1)",
-  "sd": "2026-11-27"
- },
- {
   "row": 128,
   "area": "Paper",
   "target": "Wagner et al. 2026, Earth's Future (wetland restoration: the abstract gives half of the benefit over protection)",

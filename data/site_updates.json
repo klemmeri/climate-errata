@@ -2,6 +2,11 @@
  "_about": "Changes to the Climate Errata website itself (not errata). Newest first. Rendered to updates.html and site-updates.xml by tools/build.py.",
  "updates": [
   {
+   "date": "2026-12-26",
+   "title": "One paper entry taken down: the author had replied",
+   "text": "We took down an entry on a 2026 Science Advances paper about dust and rainfall. It said the authors had not replied. That was wrong. The first author wrote back on 1 December, but the reply landed in a junk mail folder and we did not see it until 26 December. The mistake was ours. The entry will stay down while we go through the answer."
+  },
+  {
    "date": "2026-12-24",
    "title": "Register now lists High and Medium problems only",
    "text": "We moved ten entries from the register to What we checked: four problems rated Low, all in software and three of them since fixed, and six entries where we had found no error or the problem was already known. Nothing was deleted, and old links lead to the new place. A problem that scores Low is now recorded on What we checked instead."

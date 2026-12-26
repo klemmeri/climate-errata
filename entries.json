@@ -1888,31 +1888,6 @@
   ]
  },
  {
-  "id": "liu-et-al-2026-science-advances",
-  "title": "Liu et al. 2026, Science Advances (dust and rainfall: the heaviest rain on the map is tested against rain at random places)",
-  "target": "Liu et al. 2026, Science Advances (dust and rainfall: the heaviest rain on the map is tested against rain at random places)",
-  "type": "paper",
-  "status": "reported",
-  "status_label": "Reported – no response",
-  "badge": "noreply",
-  "status_text": "Reported to the authors, no reply after 3 weeks",
-  "significance": "Medium",
-  "reported": "2026-11-27",
-  "updated": "2026-11-22",
-  "summary": "The paper says that where there is man-made pollution, dust reduces light rain and increases heavy rain. This rests on Fig. 7, which compares how often rain falls in six ranges with and without dust. In the posted code, the rain value used at each time is the largest value anywhere in the area that meets the condition. The significance test then compares that maximum with rain at one random spot nearby. The largest value will almost always beat a random one, with or without dust. The maximum also depends on how big the area is: a larger area contains heavier extremes. We gave every place on the map the same rainfall, with no dust effect at all. All six ranges came out significant, and a small area showed lighter rain than a large one.",
-  "verdict": "Method error (a maximum is compared with random single values; area size is not accounted for)",
-  "about": "A Science Advances paper that says dust storms increase heavy rainfall around the world, using satellite data and model runs.",
-  "dispute": "",
-  "fixed": "",
-  "target_doi": "",
-  "dois": [
-   "10.1126/sciadv.adw6864"
-  ],
-  "topics": [
-   "precip"
-  ]
- },
- {
   "id": "wagner-et-al-2026-earth-s",
   "title": "Wagner et al. 2026, Earth's Future (wetland restoration: the abstract gives half of the benefit over protection)",
   "target": "Wagner et al. 2026, Earth's Future (wetland restoration: the abstract gives half of the benefit over protection)",

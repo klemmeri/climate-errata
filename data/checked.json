@@ -577,7 +577,7 @@
   {
    "side": "mainstream",
    "outcome": "withauthors",
-   "count": 25
+   "count": 26
   },
   {
    "side": "mainstream",
@@ -1385,14 +1385,6 @@
    "outcome": "flagged",
    "checked": "2026-12-21",
    "entry": "/entries/han-et-al-2024-geophysical-research.html"
-  },
-  {
-   "cite": "Liu et al. 2026, Science Advances",
-   "topic": "Effect of dust on light and heavy rainfall",
-   "side": "mainstream",
-   "outcome": "flagged",
-   "checked": "2026-12-21",
-   "entry": "/entries/liu-et-al-2026-science-advances.html"
   },
   {
    "cite": "Wagner et al. 2026, Earth's Future",

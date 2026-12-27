@@ -2,6 +2,11 @@
  "_about": "Changes to the Climate Errata website itself (not errata). Newest first. Rendered to updates.html and site-updates.xml by tools/build.py.",
  "updates": [
   {
+   "date": "2026-12-28",
+   "title": "Clearer about who does the checking",
+   "text": "The site used to say that the maintainer checked the methods and results, and that every finding was checked again by a separate AI session. Neither was fully accurate. AI does the analysis, and Mark Morrissey chooses what to pursue, decides what is sent and posted, and is responsible for it, but he does not check every calculation himself. Findings rated High get a separate AI review, and only some rated Medium do. We corrected the wording on the home page, How it works, Policies, and How we handle the known problems."
+  },
+  {
    "date": "2026-12-26",
    "title": "One paper entry taken down: the author had replied",
    "text": "We took down an entry on a 2026 Science Advances paper about dust and rainfall. It said the authors had not replied. That was wrong. The first author wrote back on 1 December, but the reply landed in a junk mail folder and we did not see it until 26 December. The mistake was ours. The entry will stay down while we go through the answer."

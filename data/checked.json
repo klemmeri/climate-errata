@@ -577,7 +577,7 @@
   {
    "side": "mainstream",
    "outcome": "withauthors",
-   "count": 26
+   "count": 23
   },
   {
    "side": "mainstream",
@@ -1507,6 +1507,30 @@
    "outcome": "flagged",
    "checked": "2026-12-24",
    "entry": "/entries/li-et-al-2025-pnas.html"
+  },
+  {
+   "cite": "Wang et al. 2026, Earth's Future",
+   "topic": "Whether Pacific typhoon tracks are getting straighter",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-12-27",
+   "entry": "/entries/wang-et-al-2026-earth-s.html"
+  },
+  {
+   "cite": "Zhong et al. 2026, Geophysical Research Letters",
+   "topic": "Central Pacific El Niño strength and salt water",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-12-27",
+   "entry": "/entries/zhong-et-al-2026-grl.html"
+  },
+  {
+   "cite": "Balch et al. 2024, Science",
+   "topic": "Fastest-growing US wildfires",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-12-27",
+   "entry": "/entries/balch-et-al-2024-science.html"
   }
  ],
  "other_since": "early November 2026",

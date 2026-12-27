@@ -3,7 +3,7 @@
   <url><loc>https://climateerrata.org/about.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/check-a-paper.html</loc><lastmod>2026-12-20</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/check.html</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
-  <url><loc>https://climateerrata.org/checked.html</loc><lastmod>2026-12-26</lastmod><priority>0.6</priority></url>
+  <url><loc>https://climateerrata.org/checked.html</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/classics.html</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/datasets/asos.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/datasets/cpc-unified.html</loc><lastmod>2026-12-11</lastmod><priority>0.6</priority></url>
@@ -24,6 +24,7 @@
   <url><loc>https://climateerrata.org/entries/ali-et-al-2026-npj-cas.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
   <url><loc>https://climateerrata.org/entries/asos-airport-temperature-sensors.html</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
   <url><loc>https://climateerrata.org/entries/asos-wind-sensors.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
+  <url><loc>https://climateerrata.org/entries/balch-et-al-2024-science.html</loc><lastmod>2026-12-27</lastmod><priority>0.8</priority></url>
   <url><loc>https://climateerrata.org/entries/boers-2021-ncc.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
   <url><loc>https://climateerrata.org/entries/boulton-lenton-boers-2022-ncc.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
   <url><loc>https://climateerrata.org/entries/burton-et-al-2024-nature-climate.html</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
@@ -101,6 +102,7 @@
   <url><loc>https://climateerrata.org/entries/tang-et-al-2025-geophysical-research.html</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
   <url><loc>https://climateerrata.org/entries/uehling-schreck-2024-journal-of-climate.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
   <url><loc>https://climateerrata.org/entries/wagner-et-al-2026-earth-s.html</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://climateerrata.org/entries/wang-et-al-2026-earth-s.html</loc><lastmod>2026-12-27</lastmod><priority>0.8</priority></url>
   <url><loc>https://climateerrata.org/entries/wang-tian-2025-j-hydrometeorology.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
   <url><loc>https://climateerrata.org/entries/wodzicki-et-al-2024-journal-of.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
   <url><loc>https://climateerrata.org/entries/wrf-python-updraft-helicity.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
@@ -116,9 +118,10 @@
   <url><loc>https://climateerrata.org/entries/yu-et-al-2025-nature.html</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
   <url><loc>https://climateerrata.org/entries/zeng-et-al-2019-ncc-monerie.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
   <url><loc>https://climateerrata.org/entries/zhao-et-al-2025-npj-climate.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://climateerrata.org/entries/zhong-et-al-2026-grl.html</loc><lastmod>2026-12-27</lastmod><priority>0.8</priority></url>
   <url><loc>https://climateerrata.org/entries/zhuang-et-al-2026-agu-advances.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
-  <url><loc>https://climateerrata.org/error-types.html</loc><lastmod>2026-12-26</lastmod><priority>0.6</priority></url>
-  <url><loc>https://climateerrata.org/</loc><lastmod>2026-12-26</lastmod><priority>1.0</priority></url>
+  <url><loc>https://climateerrata.org/error-types.html</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
+  <url><loc>https://climateerrata.org/</loc><lastmod>2026-12-27</lastmod><priority>1.0</priority></url>
   <url><loc>https://climateerrata.org/known-problems.html</loc><lastmod>2026-12-22</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/ocean-never-warmed.html</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/our-mistakes.html</loc><lastmod>2026-12-15</lastmod><priority>0.6</priority></url>
@@ -131,18 +134,18 @@
   <url><loc>https://climateerrata.org/search.html</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/stats.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/subscribe.html</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
-  <url><loc>https://climateerrata.org/topics/extreme.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
+  <url><loc>https://climateerrata.org/topics/extreme.html</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/topics/forecast.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/topics/impacts.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://climateerrata.org/topics/</loc><lastmod>2026-12-26</lastmod><priority>0.6</priority></url>
-  <url><loc>https://climateerrata.org/topics/land.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
+  <url><loc>https://climateerrata.org/topics/</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
+  <url><loc>https://climateerrata.org/topics/land.html</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/topics/model.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://climateerrata.org/topics/ocean.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
+  <url><loc>https://climateerrata.org/topics/ocean.html</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/topics/precip.html</loc><lastmod>2026-12-26</lastmod><priority>0.6</priority></url>
-  <url><loc>https://climateerrata.org/topics/tc.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
+  <url><loc>https://climateerrata.org/topics/tc.html</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/topics/temp.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/topics/tools.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://climateerrata.org/topics/trend.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
+  <url><loc>https://climateerrata.org/topics/trend.html</loc><lastmod>2026-12-27</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/topics/warming.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/topics/wind.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://climateerrata.org/updates.html</loc><lastmod>2026-12-26</lastmod><priority>0.6</priority></url>

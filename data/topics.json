@@ -1224,6 +1224,18 @@
   "row:145": [
    "temp",
    "land"
+  ],
+  "row:146": [
+   "tc",
+   "trend"
+  ],
+  "row:147": [
+   "ocean",
+   "trend"
+  ],
+  "row:148": [
+   "land",
+   "extreme"
   ]
  }
 }

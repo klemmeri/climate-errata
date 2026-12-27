@@ -2346,8 +2346,8 @@
  },
  {
   "id": "wang-et-al-2026-earth-s",
-  "title": "Wang et al. 2026, Earth's Future (straighter Pacific typhoon tracks: the overall trend rests on 12 looping storms)",
-  "target": "Wang et al. 2026, Earth's Future (straighter Pacific typhoon tracks: the overall trend rests on 12 looping storms)",
+  "title": "Wang et al. 2026, Earth's Future (straighter Pacific typhoon tracks: the trend in the yearly average depends on a few looping storms)",
+  "target": "Wang et al. 2026, Earth's Future (straighter Pacific typhoon tracks: the trend in the yearly average depends on a few looping storms)",
   "type": "paper",
   "status": "reported",
   "status_label": "Reported – no response",
@@ -2356,7 +2356,7 @@
   "significance": "Medium",
   "reported": "2026-12-02",
   "updated": "2026-11-22",
-  "summary": "The paper says typhoon tracks in the western North Pacific have become significantly straighter since 1982. We rebuilt its yearly averages from the public storm records and got the same numbers: 1.46 for 1982-1998, 1.35 for 1999-2023, falling 0.031 per decade. But 12 storms out of 770 looped so much that they pull the yearly averages around, and nine of the 12 came before 1999. Leave them out and the fall is 0.009 per decade, which chance can explain (p = 0.48). The yearly median shows no clear change either (p = 0.57). The paper's narrower result, for storms that curve back toward the northeast, holds up better.",
+  "summary": "The paper says typhoon tracks in the western North Pacific have become significantly straighter since 1982. We rebuilt its yearly averages from the public storm records and got the same numbers: 1.46 for 1982-1998, 1.35 for 1999-2023, falling 0.031 per decade. But 12 storms out of 770 looped so much that they pull the yearly averages around, and nine of the 12 came before 1999. Leave them out and the fall is 0.009 per decade, which chance can explain (p = 0.48). Fewer looping storms is itself a kind of straightening, and that drop may be real (9 of 338 storms before 1999, 3 of 432 after). But it rests on very few storms. The yearly median shows no clear change either (p = 0.57). The paper's narrower result, for storms that curve back toward the northeast, holds up better in the median, though how clearly depends on how those storms are picked out.",
   "verdict": "Method weakness (trend depends on a few storms)",
   "about": "A study of whether typhoon tracks in the western North Pacific have become straighter or more winding over four decades.",
   "dispute": "",
@@ -2367,32 +2367,6 @@
   ],
   "topics": [
    "tc",
-   "trend"
-  ]
- },
- {
-  "id": "zhong-et-al-2026-grl",
-  "title": "Zhong et al. 2026, GRL (stronger Central Pacific El Niño swings since the late 1990s: the change is within chance)",
-  "target": "Zhong et al. 2026, GRL (stronger Central Pacific El Niño swings since the late 1990s: the change is within chance)",
-  "type": "paper",
-  "status": "reported",
-  "status_label": "Reported – no response",
-  "badge": "noreply",
-  "status_text": "Reported to the authors, no reply after 3 weeks",
-  "significance": "Medium",
-  "reported": "2026-12-02",
-  "updated": "2026-11-22",
-  "summary": "The paper starts from the statement that El Niño and La Niña swings in the central Pacific have grown stronger since the late 1990s, and less lopsided between warm and cold. It explains this by saltier surface water. In a standard sea temperature index for that region, the swings were 11% larger in 2000-2024 than in 1978-1999. Each period holds only about six to eight events. When we shuffled two-year blocks of the record between the periods, a change that large turned up 44% of the time, and the change in lopsidedness 33% of the time. We found no test of either change in the paper. So the shift it sets out to explain may not be a real one.",
-  "verdict": "Statistical test missing (change in variability not tested against chance)",
-  "about": "A study of why El Niño and La Niña in the central Pacific have been changing since the late 1990s, and whether saltier water plays a part.",
-  "dispute": "",
-  "fixed": "",
-  "target_doi": "",
-  "dois": [
-   "10.1029/2026gl124460"
-  ],
-  "topics": [
-   "ocean",
    "trend"
   ]
  },

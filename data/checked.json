@@ -1520,9 +1520,10 @@
    "cite": "Zhong et al. 2026, Geophysical Research Letters",
    "topic": "Central Pacific El Niño strength and salt water",
    "side": "mainstream",
-   "outcome": "flagged",
+   "outcome": "nomaterial",
    "checked": "2026-12-27",
-   "entry": "/entries/zhong-et-al-2026-grl.html"
+   "doi": "10.1029/2026GL124460",
+   "note": "The paper explains why El Niño and La Niña swings in the central Pacific grew stronger after the late 1990s. On a standard index they grew 11%, and the record is too short to tell that from chance (it happens 44% of the time when the years are shuffled). Splitting at 1998 instead gives 27%, with an 8% chance. Our test would miss most changes this small, so it does not show the paper is wrong. We did not test its salt-water explanation. The authors were emailed on 2 December 2026. This was briefly on the register on 27 December, rated Medium; a second review the same day rated it Low."
   },
   {
    "cite": "Balch et al. 2024, Science",

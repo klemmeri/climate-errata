@@ -1229,13 +1229,13 @@
    "tc",
    "trend"
   ],
-  "row:147": [
-   "ocean",
-   "trend"
-  ],
   "row:148": [
    "land",
    "extreme"
+  ],
+  "paper:Zhong et al. 2026, Geophysical Research Letters": [
+   "ocean",
+   "trend"
   ]
  }
 }

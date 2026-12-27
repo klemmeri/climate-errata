@@ -2,9 +2,14 @@
  "_about": "Changes to the Climate Errata website itself (not errata). Newest first. Rendered to updates.html and site-updates.xml by tools/build.py.",
  "updates": [
   {
-   "date": "2026-12-28",
+   "date": "2026-12-27",
+   "title": "One new entry moved, one reworded",
+   "text": "Two entries posted this morning went up before a second review. When it was done, it rated our point about Zhong et al. 2026 (GRL) Low, because our test would miss most changes as small as the one in question. We moved it to What we checked. It also found some of our wording on Wang et al. 2026 (Earth's Future) unfair to the paper, and we changed it. From now on every new entry gets that review before it is posted."
+  },
+  {
+   "date": "2026-12-27",
    "title": "Clearer about who does the checking",
-   "text": "The site used to say that the maintainer checked the methods and results, and that every finding was checked again by a separate AI session. Neither was fully accurate. AI does the analysis, and Mark Morrissey chooses what to pursue, decides what is sent and posted, and is responsible for it, but he does not check every calculation himself. Findings rated High get a separate AI review, and only some rated Medium do. We corrected the wording on the home page, How it works, Policies, and How we handle the known problems."
+   "text": "The site used to say that the maintainer checked the methods and results, and that every finding was checked again by a separate AI session. Neither was fully accurate. AI does the analysis, and Mark Morrissey chooses what to pursue, decides what is sent and posted, and is responsible for it, but he does not check every calculation himself. Findings rated High get a separate AI review, but until now only some rated Medium did. We corrected the wording on the home page, How it works, Policies, and How we handle the known problems."
   },
   {
    "date": "2026-12-26",

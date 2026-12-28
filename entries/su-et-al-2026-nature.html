@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><link rel="canonical" href="https://climateerrata.org/entries/su-et-al-2026-nature.html">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Su et al. 2026, Nature (gaps in the world&#x27;s rain gauges: one step in the released code treats rainfall amounts as counts): The paper scores every part of the world&#x27;s land for how urgently it needs more rain gauges — Climate Errata</title>
+<meta name="description" content="Reported to the authors, no reply after 3 weeks. The paper scores every part of the world&#x27;s land for how urgently it needs more rain gauges. One piece of…">
+<link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
+<body>
+<header class="site"><div class="banner"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><path d="M7 27 L13 22 L18 25 L24 15 L29 18 L34 10" fill="none" stroke="#7cc4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 31 L34 31" stroke="currentColor" stroke-opacity=".35" stroke-width="1.6"/><circle cx="24" cy="15" r="5.2" fill="none" stroke="#f4c26b" stroke-width="2.4"/><path d="M27.8 18.8 L31.5 22.5" stroke="#f4c26b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="bt"><span class="bn">Climate Errata</span><span class="tag">Independent, reproducible checks of weather, climate and environmental papers, datasets and code</span><span class="sub">Every finding is tested, sent to the authors or producers first, and recorded openly with code to check it<span class="by"> · Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, University of Oklahoma</span></span></span></a></div></div>
+<nav class="site"><div class="wrap"><a href="/">Register</a><a href="/topics/">Topics</a><a href="/checked.html">What we checked</a><a href="/recommendations.html">Method recommendations</a><a href="/predictions.html">Did it come true?</a><a href="/classics.html">Does it still hold?</a><a href="/records.html">How the record changed</a><a href="/datasets/">Datasets</a><a href="/search.html">Search</a><a href="/doi.html">Discuss a DOI</a><a href="/report.html">Write to us</a><a href="/about.html">How it works</a><a href="/policies.html">Policies</a><a href="/updates.html">Updates</a><a href="https://github.com/klemmeri/climate-errata/discussions">Discussions</a><a href="/subscribe.html">Subscribe</a></div></nav></header>
+
+<main><div class="wrap">
+<p class="meta"><a href="/">← Register</a></p>
+<h1>Su et al. 2026, Nature (gaps in the world&#x27;s rain gauges: one step in the released code treats rainfall amounts as counts)</h1>
+<div class="meta"><span class="pill status st-noreply">Reported to the authors, no reply after 3 weeks</span><span class="pill type">paper</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: High</a></div>
+<h2>What it is</h2>
+<p>A study that ranks where the world most needs more rain gauges, now and in two future climates.</p>
+<h2>Finding</h2>
+<p>The paper scores every part of the world&#x27;s land for how urgently it needs more rain gauges. One piece of that score is meant to measure how much neighboring gauges tell us the same thing. In the code released with the paper, that step gives daily rainfall amounts to a function that expects counts of how often each amount occurs. The result behaves nearly the opposite way: two identical gauges score 0 for shared information, when they should score highest. On the authors&#x27; own sample of Australian gauges, the more alike two gauges are, the lower they score. That pushes up the need for new gauges in places that already have gauges repeating each other. We could test only the released code, so we don&#x27;t know whether the published maps used it. Separately, the abstract says 25% of land &quot;already requires urgent expansion&quot;. The Methods set the priority levels by rank, so the top two levels hold 25% of the map squares by design, whatever the state of the network.</p>
+
+<table class="facts">
+<tr><th>Verdict</th><td>Real error in the released code (rainfall amounts used where counts are expected). Effect on the published maps not known</td></tr>
+<tr><th>Significance</th><td><strong>High</strong> (Size 2 · Reach 2 · Consequence 1 = 5 of 6)<div class="meta" style="margin-top:4px">Basis: The shared-information part of the score comes out nearly reversed (S2); Nature paper with wide press coverage (R2); tested on the released code and sample, not on the run behind the published maps (C1)</div></td></tr>
+<tr><th>Outcome</th><td>Reported – no response (3 weeks)</td></tr>
+
+<tr><th>Where reported</th><td>Emails to the corresponding author, 25 Nov and 8 Dec 2026. Entry text sent for comment 21 Dec. No reply by 28 Dec 2026<br><a href="https://doi.org/10.1038/s41586-026-10300-5">https://doi.org/10.1038/s41586-026-10300-5</a></td></tr>
+<tr><th>Date</th><td>2026-12-28</td></tr>
+</table>
+<h2>Authors' response</h2>
+<p>The authors have not responded. We wrote to the corresponding author on 25 November and 8 December 2026, and sent the text of this entry on 21 December. We had no reply by 28 December. If they reply, we will add their response here.</p>
+
+<h2>What it does not change</h2>
+<p>The world's rain gauges do have large gaps, and nothing here disputes that. We reproduced the paper's figure for how much land has enough gauges (13.5% of map squares, against 13.4% in the paper). The part of the score that uses distance between gauges is not affected. The two future figures, 17.7% and 32.1%, are not fixed by design in the way the 25% is.</p>
+<p>We ran only the released code and the authors' sample of 799 Australian stations. We could not run the full set of stations, and we have not checked the equations in the supplement. If the published maps were made with different code, the first finding may not apply to them.</p>
+
+<h2>How we checked</h2>
+<p>We used the authors' <a href="https://doi.org/10.5281/zenodo.18364510">public code and data</a>, version 4.0. In <code>entropy_calculation.R</code>, daily rainfall series go straight into <code>entropy()</code> (lines 95 and 377) and <code>mi.empirical()</code> (line 372). Those functions, from the R package <code>entropy</code>, expect a table of counts, and the script never makes one.</p>
+<table class="data">
+<tr><th>Shared information between two gauges</th><th>As the released code does it</th><th>Done with counts</th></tr>
+<tr><td>Two identical made-up records</td><td>0.00 bits</td><td>2.30 bits</td></tr>
+<tr><td>Two unrelated made-up records</td><td>0.77 bits</td><td>0.07 bits</td></tr>
+<tr><td>Rank correlation with how alike the gauges are (1,864 Australian pairs)</td><td>&minus;0.94</td><td>+0.81</td></tr>
+</table>
+<p>The companion measure, how varied one gauge's record is, grows with the length of the record: 6.4 bits for 500 days and 11.6 for 20,000 days of the same kind of rain. The true value stays near 1.8.</p>
+<p>For the 25%, the Methods put the cut-offs at fixed percentiles, and the last two levels start at the 75th. In the released results those two levels hold 25.0% of 15,382 map squares. Ranking is a fair way to draw a map, and the paper says it does this. But a rank can't show how much of the world needs gauges.</p>
+<p>The 13.4% that the abstract gives &ldquo;at present&rdquo; counts every gauge that operated between 1900 and 2022. The paper says about 63% of them were active in the last 30 years. We have not recalculated it with active gauges only.</p>
+<p>A separate AI review on 21 December 2026 repeated these tests with its own code. It confirmed the first finding and led us to soften the wording of the others.</p>
+
+<h2>What would settle it</h2>
+<p>The authors saying whether the released code made the published maps. If it did, rerunning it with tables of counts would show how much the maps change.</p>
+
+<section id="affected" data-entry="su-et-al-2026-nature"></section><script src="/assets/affected.js" defer></script>
+<section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=Su%20et%20al.%202026%2C%20Nature%20%28gaps%20in%20the%20world%27s%20rain%20gauges%3A%20one%20step%20in%20the%20released%20code%20treats%20rainfall%20amounts%20as%20counts%29">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>
+<section class="comments"><h2>Discussion</h2><p class="meta" style="display:block">Questions and discussion are welcome: ask other readers, the authors or the maintainer. Authors and developers are especially welcome to reply. Comments use GitHub Discussions (sign in with GitHub). No GitHub account? <a href="/report.html">Write to us</a>.</p>
+<div class="policy"><b>Found a new error?</b> Please tell the authors or data producers first, or <a href="/report.html">report it to us privately</a>. New error claims posted here may be hidden until the responsible party has been contacted. <a href="/about.html#posting">Posting policy</a></div>
+
+<script src="https://giscus.app/client.js" data-repo="klemmeri/climate-errata" data-repo-id="R_kgDOV30cyQ" data-category="Announcements" data-category-id="DIC_kwDOV30cyc4DLu90" data-mapping="pathname" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="preferred_color_scheme" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script></section>
+</div></main>
+<footer class="site"><div class="wrap">Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, School of Meteorology, University of Oklahoma. Content CC BY 4.0; code MIT. Corrections to our own entries are made openly and dated. · <a href="/policies.html">Policies and privacy</a> · <a href="/updates.html">Site updates</a> · <a href="/stats.html">Site statistics</a> · <a href="/report.html">Write to us</a> · <a href="/subscribe.html">Monthly email update</a></div></footer>
+</body></html>

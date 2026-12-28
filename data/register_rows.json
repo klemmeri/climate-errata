@@ -1829,5 +1829,22 @@
   "C": 2,
   "basis": "The abstract's number is wrong, but \"more than doubled\" and the paper's main findings stand (S1); Science paper with wide press coverage (R2); the headline percentage changes from 249 to 149 on the paper's own table (C2)",
   "sd": "2026-12-06"
+ },
+ {
+  "row": 149,
+  "area": "Paper",
+  "target": "Su et al. 2026, Nature (gaps in the world's rain gauges: one step in the released code treats rainfall amounts as counts)",
+  "link": "https://doi.org/10.1038/s41586-026-10300-5",
+  "doi": null,
+  "found": "The paper scores every part of the world's land for how urgently it needs more rain gauges. One piece of that score is meant to measure how much neighboring gauges tell us the same thing. In the code released with the paper, that step gives daily rainfall amounts to a function that expects counts of how often each amount occurs. The result behaves nearly the opposite way: two identical gauges score 0 for shared information, when they should score highest. On the authors' own sample of Australian gauges, the more alike two gauges are, the lower they score. That pushes up the need for new gauges in places that already have gauges repeating each other. We could test only the released code, so we don't know whether the published maps used it. Separately, the abstract says 25% of land \"already requires urgent expansion\". The Methods set the priority levels by rank, so the top two levels hold 25% of the map squares by design, whatever the state of the network.",
+  "verdict": "Real error in the released code (rainfall amounts used where counts are expected). Effect on the published maps not known",
+  "outcome": "Reported – no response (3 weeks)",
+  "reported": "Emails to the corresponding author, 25 Nov and 8 Dec 2026. Entry text sent for comment 21 Dec. No reply by 28 Dec 2026",
+  "date": "2026-12-28",
+  "S": 2,
+  "R": 2,
+  "C": 1,
+  "basis": "The shared-information part of the score comes out nearly reversed (S2); Nature paper with wide press coverage (R2); tested on the released code and sample, not on the run behind the published maps (C1)",
+  "sd": "2026-11-25"
  }
 ]

@@ -1236,6 +1236,9 @@
   "paper:Zhong et al. 2026, Geophysical Research Letters": [
    "ocean",
    "trend"
+  ],
+  "row:149": [
+   "precip"
   ]
  }
 }

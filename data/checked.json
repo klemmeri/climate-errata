@@ -577,7 +577,7 @@
   {
    "side": "mainstream",
    "outcome": "withauthors",
-   "count": 23
+   "count": 22
   },
   {
    "side": "mainstream",
@@ -1532,6 +1532,14 @@
    "outcome": "flagged",
    "checked": "2026-12-27",
    "entry": "/entries/balch-et-al-2024-science.html"
+  },
+  {
+   "cite": "Su et al. 2026, Nature",
+   "topic": "Gaps in the world's rain gauge network",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-12-28",
+   "entry": "/entries/su-et-al-2026-nature.html"
   }
  ],
  "other_since": "early November 2026",

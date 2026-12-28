@@ -1,0 +1,22 @@
+<h2>Authors' response</h2>
+<p>The authors have not responded. We wrote to the corresponding author on 25 November and 8 December 2026, and sent the text of this entry on 21 December. We had no reply by 28 December. If they reply, we will add their response here.</p>
+
+<h2>What it does not change</h2>
+<p>The world's rain gauges do have large gaps, and nothing here disputes that. We reproduced the paper's figure for how much land has enough gauges (13.5% of map squares, against 13.4% in the paper). The part of the score that uses distance between gauges is not affected. The two future figures, 17.7% and 32.1%, are not fixed by design in the way the 25% is.</p>
+<p>We ran only the released code and the authors' sample of 799 Australian stations. We could not run the full set of stations, and we have not checked the equations in the supplement. If the published maps were made with different code, the first finding may not apply to them.</p>
+
+<h2>How we checked</h2>
+<p>We used the authors' <a href="https://doi.org/10.5281/zenodo.18364510">public code and data</a>, version 4.0. In <code>entropy_calculation.R</code>, daily rainfall series go straight into <code>entropy()</code> (lines 95 and 377) and <code>mi.empirical()</code> (line 372). Those functions, from the R package <code>entropy</code>, expect a table of counts, and the script never makes one.</p>
+<table class="data">
+<tr><th>Shared information between two gauges</th><th>As the released code does it</th><th>Done with counts</th></tr>
+<tr><td>Two identical made-up records</td><td>0.00 bits</td><td>2.30 bits</td></tr>
+<tr><td>Two unrelated made-up records</td><td>0.77 bits</td><td>0.07 bits</td></tr>
+<tr><td>Rank correlation with how alike the gauges are (1,864 Australian pairs)</td><td>&minus;0.94</td><td>+0.81</td></tr>
+</table>
+<p>The companion measure, how varied one gauge's record is, grows with the length of the record: 6.4 bits for 500 days and 11.6 for 20,000 days of the same kind of rain. The true value stays near 1.8.</p>
+<p>For the 25%, the Methods put the cut-offs at fixed percentiles, and the last two levels start at the 75th. In the released results those two levels hold 25.0% of 15,382 map squares. Ranking is a fair way to draw a map, and the paper says it does this. But a rank can't show how much of the world needs gauges.</p>
+<p>The 13.4% that the abstract gives &ldquo;at present&rdquo; counts every gauge that operated between 1900 and 2022. The paper says about 63% of them were active in the last 30 years. We have not recalculated it with active gauges only.</p>
+<p>A separate AI review on 21 December 2026 repeated these tests with its own code. It confirmed the first finding and led us to soften the wording of the others.</p>
+
+<h2>What would settle it</h2>
+<p>The authors saying whether the released code made the published maps. If it did, rerunning it with tables of counts would show how much the maps change.</p>

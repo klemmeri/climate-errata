@@ -2397,6 +2397,31 @@
   ]
  },
  {
+  "id": "su-et-al-2026-nature",
+  "title": "Su et al. 2026, Nature (gaps in the world's rain gauges: one step in the released code treats rainfall amounts as counts)",
+  "target": "Su et al. 2026, Nature (gaps in the world's rain gauges: one step in the released code treats rainfall amounts as counts)",
+  "type": "paper",
+  "status": "reported",
+  "status_label": "Reported – no response",
+  "badge": "noreply",
+  "status_text": "Reported to the authors, no reply after 3 weeks",
+  "significance": "High",
+  "reported": "2026-11-25",
+  "updated": "2026-11-22",
+  "summary": "The paper scores every part of the world's land for how urgently it needs more rain gauges. One piece of that score is meant to measure how much neighboring gauges tell us the same thing. In the code released with the paper, that step gives daily rainfall amounts to a function that expects counts of how often each amount occurs. The result behaves nearly the opposite way: two identical gauges score 0 for shared information, when they should score highest. On the authors' own sample of Australian gauges, the more alike two gauges are, the lower they score. That pushes up the need for new gauges in places that already have gauges repeating each other. We could test only the released code, so we don't know whether the published maps used it. Separately, the abstract says 25% of land \"already requires urgent expansion\". The Methods set the priority levels by rank, so the top two levels hold 25% of the map squares by design, whatever the state of the network.",
+  "verdict": "Real error in the released code (rainfall amounts used where counts are expected). Effect on the published maps not known",
+  "about": "A study that ranks where the world most needs more rain gauges, now and in two future climates.",
+  "dispute": "",
+  "fixed": "",
+  "target_doi": "",
+  "dois": [
+   "10.1038/s41586-026-10300-5"
+  ],
+  "topics": [
+   "precip"
+  ]
+ },
+ {
   "id": "pyextremes-gaps",
   "title": "pyextremes: missing data biased return values low",
   "target": "pyextremes (Python extreme-value analysis library), v2.6.1",

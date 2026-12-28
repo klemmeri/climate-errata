@@ -2,6 +2,11 @@
  "_about": "Changes to the Climate Errata website itself (not errata). Newest first. Rendered to updates.html and site-updates.xml by tools/build.py.",
  "updates": [
   {
+   "date": "2026-12-28",
+   "title": "New entry: Su et al. 2026, Nature",
+   "text": "We added a paper that ranks where the world most needs more rain gauges. The code released with it uses rainfall amounts where counts are expected, which nearly reverses one part of the score. We don't know whether the published maps used that code."
+  },
+  {
    "date": "2026-12-27",
    "title": "One new entry moved, one reworded",
    "text": "Two entries posted this morning went up before a second review. When it was done, it rated our point about Zhong et al. 2026 (GRL) Low, because our test would miss most changes as small as the one in question. We moved it to What we checked. It also found some of our wording on Wang et al. 2026 (Earth's Future) unfair to the paper, and we changed it. From now on every new entry gets that review before it is posted."

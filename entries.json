@@ -2422,6 +2422,32 @@
   ]
  },
  {
+  "id": "arshad-et-al-2024-water-resources",
+  "title": "Arshad et al. 2024, Water Resources Research (yearly rates of water loss in the Indus Basin about 12 times too large)",
+  "target": "Arshad et al. 2024, Water Resources Research (yearly rates of water loss in the Indus Basin about 12 times too large)",
+  "type": "paper",
+  "status": "reported",
+  "status_label": "Reported – no response",
+  "badge": "noreply",
+  "status_text": "Reported to the authors, no reply after 3 weeks",
+  "significance": "Medium",
+  "reported": "2026-11-28",
+  "updated": "2026-11-22",
+  "summary": "The paper uses satellite gravity data to estimate how fast the Indus Basin is losing water. Its yearly rates are about 12 times larger than its own monthly graphs allow. For the Dehli Doab, the monthly graph falls by about 38 mm a year, but the paper reports a loss of 442 mm a year. For Lahore in 2022 it gives a yearly figure of -4,419 mm, while the monthly values on the same page never go below about -600 mm. Adding up each year's monthly storage values, instead of averaging them, gives nearly the published figures. The paper's main text doesn't say how the yearly values were made, so that explanation is our inference.",
+  "verdict": "Real error (yearly rates don't match the paper's own monthly data; adding twelve months together would explain it)",
+  "about": "A study of how fast water stored underground and on the surface is falling across the Indus Basin, from satellite gravity data.",
+  "dispute": "",
+  "fixed": "",
+  "target_doi": "",
+  "dois": [
+   "10.1029/2023wr035882"
+  ],
+  "topics": [
+   "land",
+   "trend"
+  ]
+ },
+ {
   "id": "pyextremes-gaps",
   "title": "pyextremes: missing data biased return values low",
   "target": "pyextremes (Python extreme-value analysis library), v2.6.1",

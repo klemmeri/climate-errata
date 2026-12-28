@@ -1846,5 +1846,22 @@
   "C": 1,
   "basis": "The shared-information part of the score comes out nearly reversed (S2); Nature paper with wide press coverage (R2); tested on the released code and sample, not on the run behind the published maps (C1)",
   "sd": "2026-11-25"
+ },
+ {
+  "row": 150,
+  "area": "Paper",
+  "target": "Arshad et al. 2024, Water Resources Research (yearly rates of water loss in the Indus Basin about 12 times too large)",
+  "link": "https://doi.org/10.1029/2023WR035882",
+  "doi": null,
+  "found": "The paper uses satellite gravity data to estimate how fast the Indus Basin is losing water. Its yearly rates are about 12 times larger than its own monthly graphs allow. For the Dehli Doab, the monthly graph falls by about 38 mm a year, but the paper reports a loss of 442 mm a year. For Lahore in 2022 it gives a yearly figure of -4,419 mm, while the monthly values on the same page never go below about -600 mm. Adding up each year's monthly storage values, instead of averaging them, gives nearly the published figures. The paper's main text doesn't say how the yearly values were made, so that explanation is our inference.",
+  "verdict": "Real error (yearly rates don't match the paper's own monthly data; adding twelve months together would explain it)",
+  "outcome": "Reported – no response (3 weeks)",
+  "reported": "Email to the corresponding author, 28 Nov 2026. No reply by 28 Dec 2026",
+  "date": "2026-12-29",
+  "S": 2,
+  "R": 1,
+  "C": 1,
+  "basis": "Rates in the abstract and main table about 12 times too large (S2); a specialist hydrology journal, about 65 citations (R1); read from the published graphs and checked against satellite data, not a rerun of the authors' code, which isn't public (C1)",
+  "sd": "2026-11-28"
  }
 ]

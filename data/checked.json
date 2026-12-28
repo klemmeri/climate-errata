@@ -577,7 +577,7 @@
   {
    "side": "mainstream",
    "outcome": "withauthors",
-   "count": 22
+   "count": 21
   },
   {
    "side": "mainstream",
@@ -1540,6 +1540,14 @@
    "outcome": "flagged",
    "checked": "2026-12-28",
    "entry": "/entries/su-et-al-2026-nature.html"
+  },
+  {
+   "cite": "Arshad et al. 2024, Water Resources Research",
+   "topic": "Water loss across the Indus Basin",
+   "side": "mainstream",
+   "outcome": "flagged",
+   "checked": "2026-12-29",
+   "entry": "/entries/arshad-et-al-2024-water-resources.html"
   }
  ],
  "other_since": "early November 2026",

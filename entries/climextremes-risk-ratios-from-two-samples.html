@@ -2,7 +2,7 @@
 <html lang="en"><head><link rel="canonical" href="https://climateerrata.org/entries/climextremes-risk-ratios-from-two-samples.html">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>climextRemes risk ratios from two samples of different size — Climate Errata</title>
-<meta name="description" content="Reported to the developers, no reply after 3 weeks. The package estimates how much more likely an event has become by comparing counts from two sets of…">
+<meta name="description" content="Confirmed by the developers. The package estimates how much more likely an event has become by comparing counts from two sets of model runs. One of its…">
 <link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
 <body>
 <header class="site"><div class="banner"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><path d="M7 27 L13 22 L18 25 L24 15 L29 18 L34 10" fill="none" stroke="#7cc4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 31 L34 31" stroke="currentColor" stroke-opacity=".35" stroke-width="1.6"/><circle cx="24" cy="15" r="5.2" fill="none" stroke="#f4c26b" stroke-width="2.4"/><path d="M27.8 18.8 L31.5 22.5" stroke="#f4c26b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="bt"><span class="bn">Climate Errata</span><span class="tag">Independent, reproducible checks of weather, climate and environmental papers, datasets and code</span><span class="sub">Every finding is tested, sent to the authors or producers first, and recorded openly with code to check it<span class="by"> · Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, University of Oklahoma</span></span></span></a></div></div>
@@ -11,7 +11,7 @@
 <main><div class="wrap">
 <p class="meta"><a href="/">← Register</a></p>
 <h1>climextRemes risk ratios from two samples of different size</h1>
-<div class="meta"><span class="pill status st-noreply">Reported to the developers, no reply after 3 weeks</span><span class="pill type">code</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: Medium</a></div>
+<div class="meta"><span class="pill status st-acknowledged">Confirmed by the developers</span><span class="pill type">code</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: Medium</a></div>
 <h2>What it is</h2>
 <p>climextRemes is an R package written by researchers at UC Berkeley and Lawrence Berkeley National Laboratory for estimating how climate change has altered the chance of extreme events.</p>
 <h2>Finding</h2>
@@ -20,13 +20,13 @@
 <table class="facts">
 <tr><th>Verdict</th><td>Real error (interval too narrow when sample sizes differ)</td></tr>
 <tr><th>Significance</th><td><strong>Medium</strong> (Size 2 · Reach 0 · Consequence 1 = 3 of 6)<div class="meta" style="margin-top:4px">Basis: The interval can be close to half its proper width (S2); a specialist package, and one option within it; we found no published study that used it with unequal sizes (R0); shown in tests, no published result known to change (C1)</div></td></tr>
-<tr><th>Outcome</th><td>Reported – no response (3 weeks)</td></tr>
+<tr><th>Outcome</th><td>Confirmed</td></tr>
 
-<tr><th>Where reported</th><td>Emails to the maintainer, 24 Nov and 29 Dec 2026, the first with test scripts. No reply by 21 Dec 2026<br><a href="https://github.com/cran/climextRemes">https://github.com/cran/climextRemes</a></td></tr>
+<tr><th>Where reported</th><td>Emails to the maintainer, 24 Nov and 29 Dec 2026, the first with test scripts. He confirmed the bug on 29 Dec 2026<br><a href="https://github.com/cran/climextRemes">https://github.com/cran/climextRemes</a></td></tr>
 <tr><th>Date</th><td>2026-12-21</td></tr>
 </table>
 <h2>Maintainer's response</h2>
-<p>We have not heard from the maintainer. We wrote on 24 November 2026 and had no reply by 21 December. That message may not have arrived, so we wrote again from a different address on 29 December. If he replies, we will add his response here.</p>
+<p>We wrote on 24 November 2026, had no reply by 21 December, and wrote again from a different address on 29 December. The maintainer replied the same day. He had not seen the first message, confirmed the bug, and plans to fix it in the coming weeks.</p>
 
 <h2>What it does not change</h2>
 <p>Results are right when the two sets are the same size, which is common in attribution studies. The Koopman and delta intervals in the same function are not affected. The risk ratio itself is right in every case.</p>

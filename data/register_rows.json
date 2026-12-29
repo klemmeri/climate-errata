@@ -1516,7 +1516,7 @@
   "found": "The paper reports that extreme heat and heavy rain have become more synchronized: a score rose by 34% from 1979 to 2023 and could rise by 87% by 2100. The score counts heat and rain events that fall within a few days of each other. Heat events are days above a fixed limit from 1981 to 2010, so they become more common as the climate warms. More events mean more matches by chance. We tested this at 91 weather stations by pairing each year's heat with the rain of other years, which breaks any real link. The score still rose by 28% when each country counts equally, against 33% for the real pairing, and the difference is well within the noise. When each station counts equally, the shuffled score rose more than the real one.",
   "verdict": "Method weakness (no comparison with chance)",
   "outcome": "Reported – no response (3 weeks)",
-  "reported": "Email to both corresponding authors, 28 Nov 2026. No reply by 21 Dec 2026",
+  "reported": "Emails to both corresponding authors, 28 Nov and 29 Dec 2026. No reply by 21 Dec 2026",
   "date": "2026-12-21",
   "S": 2,
   "R": 1,

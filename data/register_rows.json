@@ -1805,7 +1805,7 @@
   "found": "The paper says typhoon tracks in the western North Pacific have become significantly straighter since 1982. We rebuilt its yearly averages from the public storm records and got the same numbers: 1.46 for 1982-1998, 1.35 for 1999-2023, falling 0.031 per decade. But 12 storms out of 770 looped so much that they pull the yearly averages around, and nine of the 12 came before 1999. Leave them out and the fall is 0.009 per decade, which chance can explain (p = 0.48). Fewer looping storms is itself a kind of straightening, and that drop may be real (9 of 338 storms before 1999, 3 of 432 after). But it rests on very few storms. The yearly median shows no clear change either (p = 0.57). The paper's narrower result, for storms that curve back toward the northeast, holds up better in the median, though how clearly depends on how those storms are picked out.",
   "verdict": "Method weakness (trend depends on a few storms)",
   "outcome": "Reported – no response (3 weeks)",
-  "reported": "Email to both corresponding authors, 2 Dec 2026. No reply by 27 Dec 2026",
+  "reported": "Emails to both corresponding authors, 2 Dec and 29 Dec 2026. No reply by 27 Dec 2026",
   "date": "2026-12-27",
   "S": 1,
   "R": 1,

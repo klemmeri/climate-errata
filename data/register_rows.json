@@ -1567,7 +1567,7 @@
   "found": "CDT has two problems. First, when it adds up rainfall over several months for a drought index, it counts a missing month as zero rain. A gap in the record then looks like a dry spell. In a test with 2% of months missing, the three-month index showed severe drought in 18% of the periods that contained a gap, against 5% in the complete data. Second, its bootstrap option for counting hot and cold days does not remove the jump at the end of the reference period, which is what the option is for.",
   "verdict": "Real errors (missing rainfall counted as zero; bootstrap does not follow the published method)",
   "outcome": "Reported – no response (3 weeks)",
-  "reported": "Email to one of the package's authors, 24 Nov 2026, with test scripts. No reply by 21 Dec 2026",
+  "reported": "Emails to the package's authors, 24 Nov 2026, with test scripts, and 29 Dec 2026. No reply by 21 Dec 2026",
   "date": "2026-12-21",
   "S": 2,
   "R": 1,

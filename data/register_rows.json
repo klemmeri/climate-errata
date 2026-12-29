@@ -1329,7 +1329,7 @@
   "found": "The paper reports that in several regions the hottest days have pulled away from the moderately hot days faster than in any of 49 climate model runs. The regions were chosen because the ERA5 record shows a significant rise in that gap. The model runs were then compared over those same regions, without being picked by the same rule. That favors the observations even if the models are perfect. We simulated the case where the observations and all 49 runs come from the same distribution. With no underlying trend, a region picked this way lies above all 49 runs 57% of the time, against 2% for a region picked in advance. With an underlying trend of 0.5 or 1 standard deviation, the figure is 27% or 12%. Being outside the model range in a hotspot is therefore weak evidence that the models are missing something.",
   "verdict": "Method weakness (selection effect in the regional comparison)",
   "outcome": "Reported – no response (3 weeks)",
-  "reported": "Email to the corresponding author, 22 Nov 2026. No reply by 21 Dec 2026",
+  "reported": "Emails to the corresponding author, 22 Nov and 29 Dec 2026. No reply by 21 Dec 2026",
   "date": "2026-12-21",
   "S": 1,
   "R": 2,

@@ -1499,7 +1499,7 @@
   "found": "The abstract says that restoring wetlands cuts net greenhouse gas emissions by up to 0.5 billion tonnes of CO2-equivalent a year relative to protection alone. In the authors' posted code, that number is the change from the 2010s to the 2090s under restoration, not the difference from protection. Under protection alone, emissions rise by about 0.6 billion tonnes by the 2090s in the 2°C scenario. With restoration they fall by about 0.5. The difference between the two is 1.0 billion tonnes, about twice the figure in the abstract. In the 4°C scenario, emissions rise by about 0.9 under protection and fall by about 0.1 under restoration, so the difference is again about 1.0. The abstract therefore understates how much restoration cuts emissions compared with protection. The paper's temperature results are not affected.",
   "verdict": "Real error (wrong baseline in the abstract; the benefit is understated)",
   "outcome": "Reported – no response (3 weeks)",
-  "reported": "Email to both corresponding authors, 27 Nov 2026. No reply by 21 Dec 2026",
+  "reported": "Emails to both corresponding authors, 27 Nov and 29 Dec 2026. No reply by 21 Dec 2026",
   "date": "2026-12-21",
   "S": 2,
   "R": 1,

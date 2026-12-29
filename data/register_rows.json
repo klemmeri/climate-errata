@@ -1482,7 +1482,7 @@
   "found": "The paper reports that 46.7% of 1,049 lakes around the world lost resilience significantly between 2000 and 2018, and 23.5% gained. For each lake it computes four warning signs in a 60-month window that slides one month at a time, then runs a trend test on each. Neighboring windows share 59 of their 60 months, but the trend test assumes that every value is independent. We ran the same steps, as we read them, on made-up lakes whose resilience never changes. The method called 37 to 40% of them a significant loss and 35 to 38% a significant gain. The paper's results for the two halves of the record (35% loss and 36% gain, then 39% and 28%) are not far from what unchanging lakes give, though the 28% is lower. The 46.7% cannot be read as the share of lakes that lost resilience.",
   "verdict": "Method error (trend test applied to overlapping windows; unchanging lakes are often called significant)",
   "outcome": "Reported – no response (3 weeks)",
-  "reported": "Email to the corresponding author, 28 Nov 2026. No reply by 21 Dec 2026",
+  "reported": "Emails to the corresponding author, 28 Nov and 29 Dec 2026. No reply by 21 Dec 2026",
   "date": "2026-12-21",
   "S": 2,
   "R": 2,

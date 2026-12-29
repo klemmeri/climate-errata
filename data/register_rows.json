@@ -1431,7 +1431,7 @@
   "found": "The paper combines 1,823 published estimates of the social cost of carbon and splits their variation among causes: 25% to discounting, 13% to growth damages, 7% to the Earth system and so on. It says this was done after controlling for differences between papers. The posted code enters the paper effects last, in an analysis that gives each factor credit in the order it is entered. So the other factors were credited first, with differences between papers still included. With the paper effects entered first, as the text describes, the share for discounting goes from 25% to 76%, growth damages from 13% to 1%, and the Earth system from 7% to 0.5%. Averaged over 300 random orders, discounting gets 47%.",
   "verdict": "Real error (the code does not do what the text says; the shares depend on an arbitrary order)",
   "outcome": "Reported – no response (3 weeks)",
-  "reported": "Email to the corresponding author, 26 Nov 2026. No reply by 21 Dec 2026",
+  "reported": "Emails to the corresponding author, 26 Nov and 29 Dec 2026. No reply by 21 Dec 2026",
   "date": "2026-12-21",
   "S": 1,
   "R": 2,

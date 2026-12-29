@@ -1584,7 +1584,7 @@
   "found": "RHtests looks for sudden shifts in station records that come from changes in instruments or location. The manual recommends comparing the station with a neighbor. In that mode it reports too many false breaks when the difference between the two stations carries over from month to month, as it does in real data. In records with no breaks at all, it should raise a false alarm 5% of the time. At a carry-over typical of real station pairs (0.3), it did so in about 9% of monthly records. At 0.5 it was 14 to 18%, and at 0.7 it was 25 to 34%.",
   "verdict": "Real error (false alarm rate above the stated 5%)",
   "outcome": "Reported – no response (3 weeks)",
-  "reported": "Email to the maintainers and the author of the method, 24 Nov 2026, with test scripts. No reply by 21 Dec 2026",
+  "reported": "Email to the maintainers and the author of the method, 24 Nov 2026, with test scripts. No reply by 21 Dec 2026. Second email from a different address, 29 Dec 2026",
   "date": "2026-12-21",
   "S": 1,
   "R": 2,

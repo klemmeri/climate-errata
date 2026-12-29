@@ -1397,7 +1397,7 @@
   "found": "The paper reports that climate change's contribution to global burned area grew by 0.22% per year, with a 95% range of 0.22 to 0.24. We get the same trend from the authors' files. The range is far too narrow. It reflects small changes in how the seven fire models are weighted and in added noise, but not how much the models disagree. Taken one at a time, the models give trends from −0.13% to 0.56% per year. If the choice of models is counted, the range for the combined trend is about 0.08 to 0.36, roughly 14 times as wide. It stays above zero, so the direction holds.",
   "verdict": "Real error (uncertainty understated; direction holds)",
   "outcome": "Reported – no response (3 weeks)",
-  "reported": "Email to two of the lead authors, 22 Nov 2026. No reply by 21 Dec 2026",
+  "reported": "Emails to two of the lead authors, 22 Nov and 29 Dec 2026. No reply by 21 Dec 2026",
   "date": "2026-12-21",
   "S": 1,
   "R": 1,

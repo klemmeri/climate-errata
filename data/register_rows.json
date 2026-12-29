@@ -1863,5 +1863,39 @@
   "C": 1,
   "basis": "Rates in the abstract and main table about 12 times too large (S2); a specialist hydrology journal, about 65 citations (R1); read from the published graphs and checked against satellite data, not a rerun of the authors' code, which isn't public (C1)",
   "sd": "2026-11-28"
+ },
+ {
+  "row": 151,
+  "area": "Observing data",
+  "target": "NOAA nClimDiv regional heating and cooling degree days (values for the wrong part of the country)",
+  "link": "https://www.ncei.noaa.gov/pub/data/cirs/climdiv/",
+  "doi": null,
+  "found": "Degree days measure how much heating or cooling a place needs. NOAA publishes them for nine US climate regions, but the regional numbers were worked out for the nine Census divisions instead, which are different groups of states. The row labeled Southeast holds the values for the West North Central states, from Minnesota to Kansas. For February 2023 it shows 1,031 heating degree days, while the highest of the six Southeast states was Virginia, at 534. The same numbers appear on NOAA's Climate at a Glance website. Values for states, counties, climate divisions and the whole country don't have this problem, and neither do the regional temperatures.",
+  "verdict": "Real error (Census division values labeled as climate regions)",
+  "outcome": "Acknowledged",
+  "reported": "Email to NOAA's National Centers for Environmental Information (NCEI), 21 Dec 2026. NCEI confirmed the problem on 28 Dec 2026 and expects to release corrected files in early January",
+  "date": "2026-12-30",
+  "S": 2,
+  "R": 2,
+  "C": 2,
+  "basis": "The labeled region's value is up to about six times too high (Northwest cooling) or about a third of the right value (Northern Rockies and Plains heating) (S2); a national NOAA dataset, also shown on a public NOAA website (R2); the released files are wrong, and the producer confirms it (C2)",
+  "sd": "2026-12-21"
+ },
+ {
+  "row": 152,
+  "area": "Code",
+  "target": "python-cmethods (bias adjustment of climate model data)",
+  "link": "https://github.com/btschwertfeger/python-cmethods/issues/200",
+  "doi": null,
+  "found": "This Python package adjusts climate model output so that it matches observations. Three of its steps go wrong. (1) In quantile delta mapping, a future value outside the range of the past data comes back with no adjustment at all. In our test, with a model that ran 2 °C too warm and 6 °C of warming, that left the hottest 1% of days about 1.8 °C too warm. (2) In the version for rainfall, the limit meant to stop runaway values doesn't work, and the setting that controls it is ignored because of a typing slip. A test with many dry days gave up to 312 mm in a day when the highest input was 54 mm. That was an extreme case, with far fewer wet days in the model's past than in its future. (3) Since version 2.2.5, detrended quantile mapping returns nearly the same number every day when given ordinary temperatures.",
+  "verdict": "Real error",
+  "outcome": "Acknowledged",
+  "reported": "GitHub #200, 12 Dec 2026. The developer confirmed the findings on 28 Dec 2026 and plans to fix them",
+  "date": "2026-12-30",
+  "S": 2,
+  "R": 1,
+  "C": 1,
+  "basis": "Hottest values off by about the size of the model's own bias, and one method returns nearly constant values (S2); a specialist package (R1); no published result has been rerun (C1)",
+  "sd": "2026-12-12"
  }
 ]

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head><link rel="canonical" href="https://climateerrata.org/entries/python-cmethods.html">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>python-cmethods (bias adjustment of climate model data): This Python package adjusts climate model output so that it matches observations — Climate Errata</title>
+<meta name="description" content="Acknowledged by the developers. This Python package adjusts climate model output so that it matches observations. Three of its steps go wrong. (1) In…">
+<link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
+<body>
+<header class="site"><div class="banner"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><path d="M7 27 L13 22 L18 25 L24 15 L29 18 L34 10" fill="none" stroke="#7cc4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 31 L34 31" stroke="currentColor" stroke-opacity=".35" stroke-width="1.6"/><circle cx="24" cy="15" r="5.2" fill="none" stroke="#f4c26b" stroke-width="2.4"/><path d="M27.8 18.8 L31.5 22.5" stroke="#f4c26b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="bt"><span class="bn">Climate Errata</span><span class="tag">Independent, reproducible checks of weather, climate and environmental papers, datasets and code</span><span class="sub">Every finding is tested, sent to the authors or producers first, and recorded openly with code to check it<span class="by"> · Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, University of Oklahoma</span></span></span></a></div></div>
+<nav class="site"><div class="wrap"><a href="/">Register</a><a href="/topics/">Topics</a><a href="/checked.html">What we checked</a><a href="/recommendations.html">Method recommendations</a><a href="/predictions.html">Did it come true?</a><a href="/classics.html">Does it still hold?</a><a href="/records.html">How the record changed</a><a href="/datasets/">Datasets</a><a href="/search.html">Search</a><a href="/doi.html">Discuss a DOI</a><a href="/report.html">Write to us</a><a href="/about.html">How it works</a><a href="/policies.html">Policies</a><a href="/updates.html">Updates</a><a href="https://github.com/klemmeri/climate-errata/discussions">Discussions</a><a href="/subscribe.html">Subscribe</a></div></nav></header>
+
+<main><div class="wrap">
+<p class="meta"><a href="/">← Register</a></p>
+<h1>python-cmethods (bias adjustment of climate model data)</h1>
+<div class="meta"><span class="pill status st-acknowledged">Acknowledged by the developers</span><span class="pill type">code</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: Medium</a></div>
+<h2>What it is</h2>
+<p>A Python package that adjusts climate model output to match observations.</p>
+<h2>Finding</h2>
+<p>This Python package adjusts climate model output so that it matches observations. Three of its steps go wrong. (1) In quantile delta mapping, a future value outside the range of the past data comes back with no adjustment at all. In our test, with a model that ran 2 °C too warm and 6 °C of warming, that left the hottest 1% of days about 1.8 °C too warm. (2) In the version for rainfall, the limit meant to stop runaway values doesn&#x27;t work, and the setting that controls it is ignored because of a typing slip. A test with many dry days gave up to 312 mm in a day when the highest input was 54 mm. That was an extreme case, with far fewer wet days in the model&#x27;s past than in its future. (3) Since version 2.2.5, detrended quantile mapping returns nearly the same number every day when given ordinary temperatures.</p>
+
+<table class="facts">
+<tr><th>Verdict</th><td>Real error</td></tr>
+<tr><th>Significance</th><td><strong>Medium</strong> (Size 2 · Reach 1 · Consequence 1 = 4 of 6)<div class="meta" style="margin-top:4px">Basis: Hottest values off by about the size of the model&#x27;s own bias, and one method returns nearly constant values (S2); a specialist package (R1); no published result has been rerun (C1)</div></td></tr>
+<tr><th>Outcome</th><td>Acknowledged</td></tr>
+
+<tr><th>Where reported</th><td>GitHub #200, 12 Dec 2026. The developer confirmed the findings on 28 Dec 2026 and plans to fix them<br><a href="https://github.com/btschwertfeger/python-cmethods/issues/200">https://github.com/btschwertfeger/python-cmethods/issues/200</a></td></tr>
+<tr><th>Date</th><td>2026-12-30</td></tr>
+</table>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Values outside the past range (quantile delta mapping).</b> The histogram bins cover only the observations and the model's past. A future value beyond them is given the top or bottom rank, both lookups return the same edge, and the correction comes out as zero.</li>
+<li><b>Limit on ratios (multiplicative quantile delta mapping).</b> Where the model's past value is close to zero, the ratio can become very large. It should be held at <code>max_scaling_factor</code> (10 by default), but the code never applies the limit there. The setting is also read under a misspelled name (<code>max_scaling_scaling</code>), so changing it does nothing.</li>
+<li><b>Detrended quantile mapping, additive.</b> Differences from the mean are looked up on a scale made for actual temperatures. Version 2.2.4 gets this right. It has been wrong since 2.2.5.</li>
+</ul>
+
+<h2>Size</h2>
+<p>Made-up daily data, 30 years, version 2.3.2:</p>
+<table class="data">
+<tr><th>Test</th><th>Package</th><th>Correct</th></tr>
+<tr><td>Quantile delta mapping: average correction for the 566 days above the past range</td><td>0.0 °C</td><td>−1.9 °C</td></tr>
+<tr><td>Same test: error in the 99th percentile</td><td>+1.8 °C</td><td>0</td></tr>
+<tr><td>Detrended quantile mapping: mean and day-to-day spread</td><td>24.9 ± 0.2 °C</td><td>18.0 ± 3.0 °C</td></tr>
+</table>
+<p>The first test has observations averaging 15 °C, a model past of 17 °C and a model future of 23 °C, each with a spread of 3 °C. The problem grows with the model's bias and with the amount of warming compared with day-to-day swings. In a test with half that warming (3 °C), percentiles up to the 99th come out nearly right, but the 99.9th is still about 2 °C too warm. The detrended test uses a model future of 20 °C.</p>
+
+<h2>What is not affected</h2>
+<p>Nearly all values inside the past range are off by very little. Detrended quantile mapping can't be called through the package's main <code>adjust</code> function, so few people are likely to have met the third fault. We have not looked for published studies that are affected.</p>
+
+<h2>Response</h2>
+<p>We reported this on GitHub on 12 December 2026. On 28 December the developer said the findings and most of the explanations hold up, and set out how each one will be fixed.</p>
+
+<h2>What users can do</h2>
+<p>For quantile delta mapping, pass <code>global_min</code> and <code>global_max</code> values that cover the observations, the model's past and its future. This doesn't fix the rainfall limit. For detrended quantile mapping, use version 2.2.4 or wait for the fix.</p>
+
+<h2>Reproduce</h2>
+<pre><code>import numpy as np, pandas as pd, xarray as xr
+from cmethods import adjust
+rng = np.random.default_rng(11); n = 365*30
+t = pd.date_range("1981-01-01", periods=n, freq="D")
+d = lambda v: xr.DataArray(v, dims="time", coords={"time": t}, name="tas")
+obs, simh, simp = rng.normal(15, 3, n), rng.normal(17, 3, n), rng.normal(23, 3, n)
+r = adjust(method="quantile_delta_mapping", obs=d(obs), simh=d(simh), simp=d(simp),
+           n_quantiles=1000, kind="+").tas.values
+out = simp &gt; max(obs.max(), simh.max())
+print(out.sum(), (r - simp)[out].mean())   # 566 values, correction 0.0</code></pre>
+
+<section id="affected" data-entry="python-cmethods"></section><script src="/assets/affected.js" defer></script>
+<section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=python-cmethods%20%28bias%20adjustment%20of%20climate%20model%20data%29">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>
+<section class="comments"><h2>Discussion</h2><p class="meta" style="display:block">Questions and discussion are welcome: ask other readers, the authors or the maintainer. Authors and developers are especially welcome to reply. Comments use GitHub Discussions (sign in with GitHub). No GitHub account? <a href="/report.html">Write to us</a>.</p>
+<div class="policy"><b>Found a new error?</b> Please tell the authors or data producers first, or <a href="/report.html">report it to us privately</a>. New error claims posted here may be hidden until the responsible party has been contacted. <a href="/about.html#posting">Posting policy</a></div>
+
+<script src="https://giscus.app/client.js" data-repo="klemmeri/climate-errata" data-repo-id="R_kgDOV30cyQ" data-category="Announcements" data-category-id="DIC_kwDOV30cyc4DLu90" data-mapping="pathname" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="preferred_color_scheme" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script></section>
+</div></main>
+<footer class="site"><div class="wrap">Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, School of Meteorology, University of Oklahoma. Content CC BY 4.0; code MIT. Corrections to our own entries are made openly and dated. · <a href="/policies.html">Policies and privacy</a> · <a href="/updates.html">Site updates</a> · <a href="/stats.html">Site statistics</a> · <a href="/report.html">Write to us</a> · <a href="/subscribe.html">Monthly email update</a></div></footer>
+</body></html>

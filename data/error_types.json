@@ -76,6 +76,11 @@
     "records",
     "Bad, duplicate or provisional records",
     "Individual records are misplaced, repeated, provisional or badly flagged."
+   ],
+   [
+    "labels",
+    "Values under the wrong name",
+    "The numbers are sound for one place or group but are published under the name of another."
    ]
   ]
  },
@@ -178,6 +183,8 @@
   "wang-et-al-2026-earth-s": "stats",
   "balch-et-al-2024-science": "calc",
   "su-et-al-2026-nature": "calc",
-  "arshad-et-al-2024-water-resources": "calc"
+  "arshad-et-al-2024-water-resources": "calc",
+  "noaa-nclimdiv-regional-heating-and-cooling": "labels",
+  "python-cmethods": "logic"
  }
 }

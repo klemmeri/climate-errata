@@ -1,0 +1,37 @@
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Values outside the past range (quantile delta mapping).</b> The histogram bins cover only the observations and the model's past. A future value beyond them is given the top or bottom rank, both lookups return the same edge, and the correction comes out as zero.</li>
+<li><b>Limit on ratios (multiplicative quantile delta mapping).</b> Where the model's past value is close to zero, the ratio can become very large. It should be held at <code>max_scaling_factor</code> (10 by default), but the code never applies the limit there. The setting is also read under a misspelled name (<code>max_scaling_scaling</code>), so changing it does nothing.</li>
+<li><b>Detrended quantile mapping, additive.</b> Differences from the mean are looked up on a scale made for actual temperatures. Version 2.2.4 gets this right. It has been wrong since 2.2.5.</li>
+</ul>
+
+<h2>Size</h2>
+<p>Made-up daily data, 30 years, version 2.3.2:</p>
+<table class="data">
+<tr><th>Test</th><th>Package</th><th>Correct</th></tr>
+<tr><td>Quantile delta mapping: average correction for the 566 days above the past range</td><td>0.0 °C</td><td>−1.9 °C</td></tr>
+<tr><td>Same test: error in the 99th percentile</td><td>+1.8 °C</td><td>0</td></tr>
+<tr><td>Detrended quantile mapping: mean and day-to-day spread</td><td>24.9 ± 0.2 °C</td><td>18.0 ± 3.0 °C</td></tr>
+</table>
+<p>The first test has observations averaging 15 °C, a model past of 17 °C and a model future of 23 °C, each with a spread of 3 °C. The problem grows with the model's bias and with the amount of warming compared with day-to-day swings. In a test with half that warming (3 °C), percentiles up to the 99th come out nearly right, but the 99.9th is still about 2 °C too warm. The detrended test uses a model future of 20 °C.</p>
+
+<h2>What is not affected</h2>
+<p>Nearly all values inside the past range are off by very little. Detrended quantile mapping can't be called through the package's main <code>adjust</code> function, so few people are likely to have met the third fault. We have not looked for published studies that are affected.</p>
+
+<h2>Response</h2>
+<p>We reported this on GitHub on 12 December 2026. On 28 December the developer said the findings and most of the explanations hold up, and set out how each one will be fixed.</p>
+
+<h2>What users can do</h2>
+<p>For quantile delta mapping, pass <code>global_min</code> and <code>global_max</code> values that cover the observations, the model's past and its future. This doesn't fix the rainfall limit. For detrended quantile mapping, use version 2.2.4 or wait for the fix.</p>
+
+<h2>Reproduce</h2>
+<pre><code>import numpy as np, pandas as pd, xarray as xr
+from cmethods import adjust
+rng = np.random.default_rng(11); n = 365*30
+t = pd.date_range("1981-01-01", periods=n, freq="D")
+d = lambda v: xr.DataArray(v, dims="time", coords={"time": t}, name="tas")
+obs, simh, simp = rng.normal(15, 3, n), rng.normal(17, 3, n), rng.normal(23, 3, n)
+r = adjust(method="quantile_delta_mapping", obs=d(obs), simh=d(simh), simp=d(simp),
+           n_quantiles=1000, kind="+").tas.values
+out = simp &gt; max(obs.max(), simh.max())
+print(out.sum(), (r - simp)[out].mean())   # 566 values, correction 0.0</code></pre>

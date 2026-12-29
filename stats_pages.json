@@ -324,6 +324,10 @@
 "title": "NOAA hourly precipitation dataset (HPD): Step at the 2012 digital upgrade (~+9–10% in hourly maxima)"
 },
 {
+"path": "/entries/noaa-nclimdiv-regional-heating-and-cooling.html",
+"title": "NOAA nClimDiv regional heating and cooling degree days (values for the wrong part of the country): Degree days measure how much heating or cooling a place needs"
+},
+{
 "path": "/entries/ohlert-et-al-2025-science.html",
 "title": "Ohlert et al. 2025, Science (drought duration: the plots with the longest droughts were also in the driest years)"
 },
@@ -354,6 +358,10 @@
 {
 "path": "/entries/pyrtlib-era5-reader-and-pressure-height.html",
 "title": "pyrtlib ERA5 reader and pressure-height conversion: Two errors"
+},
+{
+"path": "/entries/python-cmethods.html",
+"title": "python-cmethods (bias adjustment of climate model data): This Python package adjusts climate model output so that it matches observations"
 },
 {
 "path": "/entries/pytseb-sun-angles.html",

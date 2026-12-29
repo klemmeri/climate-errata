@@ -2448,6 +2448,54 @@
   ]
  },
  {
+  "id": "noaa-nclimdiv-regional-heating-and-cooling",
+  "title": "NOAA nClimDiv regional heating and cooling degree days (values for the wrong part of the country)",
+  "target": "NOAA nClimDiv regional heating and cooling degree days (values for the wrong part of the country)",
+  "type": "dataset",
+  "status": "acknowledged",
+  "status_label": "Acknowledged",
+  "badge": "acknowledged",
+  "status_text": "Acknowledged by the data producer",
+  "significance": "High",
+  "reported": "2026-12-21",
+  "updated": "2026-11-22",
+  "summary": "Degree days measure how much heating or cooling a place needs. NOAA publishes them for nine US climate regions, but the regional numbers were worked out for the nine Census divisions instead, which are different groups of states. The row labeled Southeast holds the values for the West North Central states, from Minnesota to Kansas. For February 2023 it shows 1,031 heating degree days, while the highest of the six Southeast states was Virginia, at 534. The same numbers appear on NOAA's Climate at a Glance website. Values for states, counties, climate divisions and the whole country don't have this problem, and neither do the regional temperatures.",
+  "verdict": "Real error (Census division values labeled as climate regions)",
+  "about": "NOAA's monthly record of how much heating and cooling different parts of the United States need, back to 1895.",
+  "dispute": "",
+  "fixed": "",
+  "target_doi": "",
+  "dois": [],
+  "topics": [
+   "temp",
+   "impacts"
+  ]
+ },
+ {
+  "id": "python-cmethods",
+  "title": "python-cmethods (bias adjustment of climate model data)",
+  "target": "python-cmethods (bias adjustment of climate model data)",
+  "type": "code",
+  "status": "acknowledged",
+  "status_label": "Acknowledged",
+  "badge": "acknowledged",
+  "status_text": "Acknowledged by the developers",
+  "significance": "Medium",
+  "reported": "2026-12-12",
+  "updated": "2026-11-22",
+  "summary": "This Python package adjusts climate model output so that it matches observations. Three of its steps go wrong. (1) In quantile delta mapping, a future value outside the range of the past data comes back with no adjustment at all. In our test, with a model that ran 2 °C too warm and 6 °C of warming, that left the hottest 1% of days about 1.8 °C too warm. (2) In the version for rainfall, the limit meant to stop runaway values doesn't work, and the setting that controls it is ignored because of a typing slip. A test with many dry days gave up to 312 mm in a day when the highest input was 54 mm. That was an extreme case, with far fewer wet days in the model's past than in its future. (3) Since version 2.2.5, detrended quantile mapping returns nearly the same number every day when given ordinary temperatures.",
+  "verdict": "Real error",
+  "about": "A Python package that adjusts climate model output to match observations.",
+  "dispute": "",
+  "fixed": "",
+  "target_doi": "",
+  "dois": [],
+  "topics": [
+   "tools/bias",
+   "extreme"
+  ]
+ },
+ {
   "id": "pyextremes-gaps",
   "title": "pyextremes: missing data biased return values low",
   "target": "pyextremes (Python extreme-value analysis library), v2.6.1",

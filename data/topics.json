@@ -1243,6 +1243,14 @@
   "row:150": [
    "land",
    "trend"
+  ],
+  "row:151": [
+   "temp",
+   "impacts"
+  ],
+  "row:152": [
+   "tools/bias",
+   "extreme"
   ]
  }
 }

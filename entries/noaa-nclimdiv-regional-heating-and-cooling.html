@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head><link rel="canonical" href="https://climateerrata.org/entries/noaa-nclimdiv-regional-heating-and-cooling.html">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOAA nClimDiv regional heating and cooling degree days (values for the wrong part of the country): Degree days measure how much heating or cooling a place needs — Climate Errata</title>
+<meta name="description" content="Acknowledged by the data producer. Degree days measure how much heating or cooling a place needs. NOAA publishes them for nine US climate regions, but…">
+<link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
+<body>
+<header class="site"><div class="banner"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><path d="M7 27 L13 22 L18 25 L24 15 L29 18 L34 10" fill="none" stroke="#7cc4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 31 L34 31" stroke="currentColor" stroke-opacity=".35" stroke-width="1.6"/><circle cx="24" cy="15" r="5.2" fill="none" stroke="#f4c26b" stroke-width="2.4"/><path d="M27.8 18.8 L31.5 22.5" stroke="#f4c26b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="bt"><span class="bn">Climate Errata</span><span class="tag">Independent, reproducible checks of weather, climate and environmental papers, datasets and code</span><span class="sub">Every finding is tested, sent to the authors or producers first, and recorded openly with code to check it<span class="by"> · Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, University of Oklahoma</span></span></span></a></div></div>
+<nav class="site"><div class="wrap"><a href="/">Register</a><a href="/topics/">Topics</a><a href="/checked.html">What we checked</a><a href="/recommendations.html">Method recommendations</a><a href="/predictions.html">Did it come true?</a><a href="/classics.html">Does it still hold?</a><a href="/records.html">How the record changed</a><a href="/datasets/">Datasets</a><a href="/search.html">Search</a><a href="/doi.html">Discuss a DOI</a><a href="/report.html">Write to us</a><a href="/about.html">How it works</a><a href="/policies.html">Policies</a><a href="/updates.html">Updates</a><a href="https://github.com/klemmeri/climate-errata/discussions">Discussions</a><a href="/subscribe.html">Subscribe</a></div></nav></header>
+
+<main><div class="wrap">
+<p class="meta"><a href="/">← Register</a></p>
+<h1>NOAA nClimDiv regional heating and cooling degree days (values for the wrong part of the country)</h1>
+<div class="meta"><span class="pill status st-acknowledged">Acknowledged by the data producer</span><span class="pill type">dataset</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: High</a></div>
+<h2>What it is</h2>
+<p>NOAA&#x27;s monthly record of how much heating and cooling different parts of the United States need, back to 1895.</p>
+<h2>Finding</h2>
+<p>Degree days measure how much heating or cooling a place needs. NOAA publishes them for nine US climate regions, but the regional numbers were worked out for the nine Census divisions instead, which are different groups of states. The row labeled Southeast holds the values for the West North Central states, from Minnesota to Kansas. For February 2023 it shows 1,031 heating degree days, while the highest of the six Southeast states was Virginia, at 534. The same numbers appear on NOAA&#x27;s Climate at a Glance website. Values for states, counties, climate divisions and the whole country don&#x27;t have this problem, and neither do the regional temperatures.</p>
+
+<table class="facts">
+<tr><th>Verdict</th><td>Real error (Census division values labeled as climate regions)</td></tr>
+<tr><th>Significance</th><td><strong>High</strong> (Size 2 · Reach 2 · Consequence 2 = 6 of 6)<div class="meta" style="margin-top:4px">Basis: The labeled region&#x27;s value is up to about six times too high (Northwest cooling) or about a third of the right value (Northern Rockies and Plains heating) (S2); a national NOAA dataset, also shown on a public NOAA website (R2); the released files are wrong, and the producer confirms it (C2)</div></td></tr>
+<tr><th>Outcome</th><td>Acknowledged</td></tr>
+
+<tr><th>Where reported</th><td>Email to NOAA&#x27;s National Centers for Environmental Information (NCEI), 21 Dec 2026. NCEI confirmed the problem on 28 Dec 2026 and expects to release corrected files in early January<br><a href="https://www.ncei.noaa.gov/pub/data/cirs/climdiv/">https://www.ncei.noaa.gov/pub/data/cirs/climdiv/</a></td></tr>
+<tr><th>Date</th><td>2026-12-30</td></tr>
+</table>
+<h2>What goes wrong</h2>
+<p>NOAA's nClimDiv files use the codes 101 to 109 for its nine climate regions. In the regional heating and cooling degree day files (hddcst and cddcst), those codes hold values for the nine Census divisions instead. The regional normals files (climdiv-norm-hddcst and climdiv-norm-cddcst) have the same problem. Both sets have nine members, but the states in them differ.</p>
+<table class="data">
+<tr><th>Code</th><th>Label in the documentation</th><th>What the values match</th></tr>
+<tr><td>101</td><td>Northeast</td><td>New England</td></tr>
+<tr><td>102</td><td>East North Central (Upper Midwest)</td><td>Middle Atlantic</td></tr>
+<tr><td>103</td><td>Central (Ohio Valley)</td><td>East North Central</td></tr>
+<tr><td>104</td><td>Southeast</td><td>West North Central</td></tr>
+<tr><td>105</td><td>West North Central (Northern Rockies and Plains)</td><td>South Atlantic</td></tr>
+<tr><td>106</td><td>South</td><td>East South Central</td></tr>
+<tr><td>107</td><td>Southwest</td><td>West South Central</td></tr>
+<tr><td>108</td><td>Northwest</td><td>Mountain</td></tr>
+<tr><td>109</td><td>West</td><td>Pacific</td></tr>
+</table>
+
+<h2>Size</h2>
+<ul>
+<li>A regional average has to lie between its highest and lowest state. The "Southeast" heating value falls outside the range of the six Southeast states in 1,563 of 1,572 months from 1895 to 2025. It falls outside the range of the seven West North Central Census states in none.</li>
+<li>Average heating degree days a year, 1991 to 2020: 6,554 for "Southeast". The six states run from 646 (Florida) to 4,259 (Virginia).</li>
+<li>The label for the Northern Rockies and Plains shows 2,632. Its five states run from 6,281 (Nebraska) to 9,184 (North Dakota).</li>
+<li>A separate AI review worked out what the climate regions should show, using population weights. The published cooling value is about six times too high for the Northwest. The heating value for the Northern Rockies and Plains is about a third of what it should be. Most other regions are off by 10% to 50%.</li>
+</ul>
+<p>We checked the files dated 7 December 2026.</p>
+
+<h2>What is not affected</h2>
+<p>State, county, climate division and national degree days are not affected, and neither are the regional temperature files. The four National Weather Service regions (codes 121 to 124) are also correct.</p>
+
+<h2>Leap-year Februaries</h2>
+<p>We also asked why degree days for February in leap years use 28 days, which makes them about 3.4% low. World Climate Service pointed this out in 2021. NCEI says it is deliberate and will add a note to its documentation. Anyone who wants the full 29 days can multiply by 29/28. We don't count this as an error.</p>
+
+<h2>Response</h2>
+<p>We wrote to NCEI on 21 December 2026. On 28 December NCEI confirmed that the Census division definitions had been used by mistake. It is revising the code and expects to release corrected files in early January 2027. We will check the new files and update this entry.</p>
+
+<h2>What users can do</h2>
+<p>Until the corrected files are out, don't use the regional degree days under their climate region names. State values are fine, and can be combined with population weights for any group of states.</p>
+
+<section id="affected" data-entry="noaa-nclimdiv-regional-heating-and-cooling"></section><script src="/assets/affected.js" defer></script>
+<section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=NOAA%20nClimDiv%20regional%20heating%20and%20cooling%20degree%20days%20%28values%20for%20the%20wrong%20part%20of%20the%20country%29">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>
+<section class="comments"><h2>Discussion</h2><p class="meta" style="display:block">Questions and discussion are welcome: ask other readers, the authors or the maintainer. Authors and developers are especially welcome to reply. Comments use GitHub Discussions (sign in with GitHub). No GitHub account? <a href="/report.html">Write to us</a>.</p>
+<div class="policy"><b>Found a new error?</b> Please tell the authors or data producers first, or <a href="/report.html">report it to us privately</a>. New error claims posted here may be hidden until the responsible party has been contacted. <a href="/about.html#posting">Posting policy</a></div>
+
+<script src="https://giscus.app/client.js" data-repo="klemmeri/climate-errata" data-repo-id="R_kgDOV30cyQ" data-category="Announcements" data-category-id="DIC_kwDOV30cyc4DLu90" data-mapping="pathname" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="preferred_color_scheme" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script></section>
+</div></main>
+<footer class="site"><div class="wrap">Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, School of Meteorology, University of Oklahoma. Content CC BY 4.0; code MIT. Corrections to our own entries are made openly and dated. · <a href="/policies.html">Policies and privacy</a> · <a href="/updates.html">Site updates</a> · <a href="/stats.html">Site statistics</a> · <a href="/report.html">Write to us</a> · <a href="/subscribe.html">Monthly email update</a></div></footer>
+</body></html>

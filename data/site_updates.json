@@ -2,6 +2,11 @@
  "_about": "Changes to the Climate Errata website itself (not errata). Newest first. Rendered to updates.html and site-updates.xml by tools/build.py.",
  "updates": [
   {
+   "date": "2026-12-30",
+   "title": "Two new entries: NOAA degree days and python-cmethods",
+   "text": "NOAA's regional heating and cooling degree days were worked out for Census divisions but labeled as climate regions. NOAA confirmed it and expects corrected files in early January. The developer of python-cmethods, a package for adjusting climate model data, confirmed three faults and plans to fix them."
+  },
+  {
    "date": "2026-12-29",
    "title": "New entry: Arshad et al. 2024, Water Resources Research",
    "text": "We added a paper on water loss in the Indus Basin. Its yearly rates are about 12 times larger than its own monthly graphs allow, as if twelve monthly values had been added together instead of averaged."

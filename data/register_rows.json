@@ -1465,7 +1465,7 @@
   "found": "The paper finds that the sea surface warms by 0.17 K per decade for each W/m² of the Earth's energy imbalance. It then converts this to a rate per W/m² of ocean and gets 0.24. The ocean covers less than the whole globe but takes up 89% of the heat, so each square meter of ocean receives more than the global average. The rate per W/m² of ocean must therefore be smaller than 0.17, not larger. With the paper's own figures of 63% and 89%, it is 0.12. Two results that follow from it are also off by a factor of about two: the depth of ocean that warms with the surface is about 640 m, not 323 m, and the share of ocean heat needed to warm the mixed layer is about 14%, not 28%.",
   "verdict": "Real error (conversion inverted)",
   "outcome": "Reported – no response (3 weeks)",
-  "reported": "Email to the corresponding author, 27 Nov 2026. No reply by 21 Dec 2026",
+  "reported": "Emails to the corresponding author, 27 Nov and 29 Dec 2026. No reply by 21 Dec 2026",
   "date": "2026-12-21",
   "S": 1,
   "R": 2,

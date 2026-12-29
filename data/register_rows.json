@@ -1346,7 +1346,7 @@
   "found": "The paper reports that the land area under multiyear drought grew by 49,279 ± 14,771 km² per year from 1980 to 2018. We rebuilt the series from the authors' published maps and got 49,582 km² per year, so the trend itself reproduces. The ± is one standard error, and it assumes that each year is independent of the last. These droughts last two years or more by definition, so neighboring years share the same droughts: the correlation from one year to the next, after removing the trend, is 0.65. Allowing for that gives p between about 0.08 and 0.21, depending on the method, instead of 0.002. One long drought in central Africa supplies about a third of the trend.",
   "verdict": "Real error (uncertainty understated; the trend is not significant at 5%)",
   "outcome": "Reported – no response (3 weeks)",
-  "reported": "Email to the co-author named as contact, 22 Nov 2026. No reply by 21 Dec 2026",
+  "reported": "Emails to the co-author named as contact, 22 Nov and 29 Dec 2026. No reply by 21 Dec 2026",
   "date": "2026-12-21",
   "S": 1,
   "R": 2,

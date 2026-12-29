@@ -1669,7 +1669,7 @@
   "found": "The paper gives the warming of the global sea surface from 1982 to 2022 as 0.07°C per decade, with a margin of 6%. Two standard NOAA records give 0.12 and 0.10 for the same years. We tried several ways of making the global average, with and without weighting by area and with and without sea ice removed. The results ran from 0.09 to 0.17, and none came down to 0.07. A later study that uses the same family of satellite data puts the rate at 0.06 for the late 1980s, rising to 0.27 by 2019 to 2023, so an average of 0.07 over all 41 years does not fit. The paper does not say how it formed the global average or compare its rate with other records.",
   "verdict": "Likely error (global rate too low; cause unknown)",
   "outcome": "Reported – no response (3 weeks)",
-  "reported": "Email to the corresponding author, 30 Nov 2026. No reply by 22 Dec 2026",
+  "reported": "Emails to the corresponding author, 30 Nov and 29 Dec 2026. No reply by 22 Dec 2026",
   "date": "2026-12-22",
   "S": 2,
   "R": 1,

@@ -15,11 +15,11 @@
 <h2>What it is</h2>
 <p>CDT, the Climate Data Tools, is an R package from the International Research Institute for Climate and Society at Columbia University. National weather services use it to check, combine and analyze their station data.</p>
 <h2>Finding</h2>
-<p>CDT has two problems. First, when it adds up rainfall over several months for a drought index, it counts a missing month as zero rain. A gap in the record then looks like a dry spell. In a test with 2% of months missing, the three-month index showed severe drought in 18% of the periods that contained a gap, against 5% in the complete data. Second, its bootstrap option for counting hot and cold days does not remove the jump at the end of the reference period, which is what the option is for.</p>
+<p>CDT has two problems. First, when it adds up rainfall over several months for a drought index, it counts a missing month as zero rain. A gap in the record then looks like a dry spell. In two tests with 2% of months missing, the three-month index showed severe drought in 18% and 28% of the periods that contained a gap, against 5% in the complete data. Second, its bootstrap option for counting hot and cold days does not remove the jump at the end of the reference period, which is what the option is for.</p>
 
 <table class="facts">
 <tr><th>Verdict</th><td>Real errors (missing rainfall counted as zero; bootstrap does not follow the published method)</td></tr>
-<tr><th>Significance</th><td><strong>Medium</strong> (Size 2 · Reach 1 · Consequence 1 = 4 of 6)<div class="meta" style="margin-top:4px">Basis: Severe drought shown about three times too often where there are gaps (S2); used by national weather services in many developing countries, but mainly a problem for station records with gaps (R1); shown with synthetic data, no published result rerun (C1)</div></td></tr>
+<tr><th>Significance</th><td><strong>Medium</strong> (Size 2 · Reach 1 · Consequence 1 = 4 of 6)<div class="meta" style="margin-top:4px">Basis: Severe drought shown two to five times too often where there are gaps (S2); used by national weather services in many developing countries, but mainly a problem for station records with gaps (R1); shown with synthetic data, no published result rerun (C1)</div></td></tr>
 <tr><th>Outcome</th><td>Reported – no response (3 weeks)</td></tr>
 
 <tr><th>Where reported</th><td>Emails to the package&#x27;s authors, 24 Nov 2026, with test scripts, and 29 Dec 2026. No reply by 21 Dec 2026<br><a href="https://github.com/rijaf-iri/CDT">https://github.com/rijaf-iri/CDT</a></td></tr>
@@ -39,7 +39,7 @@
 <tr><td>5%</td><td>16%</td><td>6%</td><td>13%</td><td>6%</td></tr>
 <tr><td>10%</td><td>14%</td><td>6%</td><td>11%</td><td>6%</td></tr>
 </table>
-<p>If the latest month has not arrived yet, the index for the current period will also come out too dry.</p>
+<p>The size depends on the rainfall. A second reviewer used separate made-up data and got 28, 25 and 21% for the three-month index at 2, 5 and 10% missing, against 5 to 6% in the complete data. For the six-month index it was 17, 15 and 12%, against 6%.</p>
 <p><b>Bootstrap.</b> Counting days above the 90th percentile gives slightly too few inside the reference period, because those years helped set the limit. The method of Zhang et al. (2005) fixes this by leaving each year out in turn and averaging the counts. CDT averages the limits instead, which gives almost the same limits as before. We followed CDT's steps in our own script with made-up daily temperatures that have no trend.</p>
 <table class="data">
 <tr><th>Share of days above the 90th percentile</th><th></th></tr>
@@ -48,10 +48,13 @@
 <tr><td>Inside the reference period, Zhang's method</td><td>10.79%</td></tr>
 <tr><td>After the reference period</td><td>10.60%</td></tr>
 </table>
-<p>The sampling error is about 0.2 points. CDT's bootstrap leaves a jump of about 0.7 points at the end of the reference period. It is small, but it adds to any trend measured across it.</p>
+<p>The sampling error is about 0.2 points. CDT's bootstrap leaves a jump of about 0.7 points at the end of the reference period. The size depends on how much one day's temperature carries over to the next. In a new test it was 0.3 points with no carry-over, 0.6 with a carry-over of 0.5 and 0.8 with 0.8. The jump is small, but it can bias a trend measured across it.</p>
 
 <h2>What users can do</h2>
-<p>Before computing an index over several months, check for missing months and set the index to missing for any period that contains one.</p>
+<p>Before computing an index over several months, check for missing months. A total that includes a missing month should be set to missing before the index is fitted, because the partial totals also affect the fit for the other periods.</p>
+
+<h2>Changes to this entry</h2>
+<p>30 December 2026, after a second review: we added a second test, which found a larger effect for the drought index, and showed that the jump in the hot and cold day counts depends on the data. We removed a sentence saying that the index comes out too dry when the latest month has not arrived, because CDT does not compute an index past the last date in the file. The advice to users now says to mark partial totals as missing before fitting.</p>
 
 <section id="affected" data-entry="cdt-drought-index-with-missing-months"></section><script src="/assets/affected.js" defer></script>
 <section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=CDT%20drought%20index%20with%20missing%20months%2C%20and%20its%20percentile%20bootstrap">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>

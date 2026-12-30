@@ -15,7 +15,7 @@ Steps
     times. Shuffling whole years keeps each storm's footprint in one piece.
 
 Differences from the paper: every third grid point, UTC dates, no area weighting,
-40 years of storm counts instead of 71 (28 storms here is about 50 in 71 years),
+40 years of storm counts instead of 71 (30 storms here is about 50 in 71 years),
 and only the largest rainfall is tested, not the mean.
 
 Needs numpy, pandas, scipy and netCDF4, plus curl. It downloads about 18 GB from

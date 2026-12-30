@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><link rel="canonical" href="https://climateerrata.org/entries/zhao-et-al-2025-npj-climate.html">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Zhao et al. 2025, npj Climate and Atmospheric Science (carbon and water in northern ecosystems: the map of change looks like chance) — Climate Errata</title>
+<title>Zhao et al. 2025, npj Climate and Atmospheric Science (carbon and water in northern ecosystems: the trend test finds change where there is none) — Climate Errata</title>
 <meta name="description" content="Reported to the authors, still open. The paper says that the link between carbon uptake and water loss by plants has weakened across the north, mainly…">
 <link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
 <body>
@@ -10,16 +10,16 @@
 
 <main><div class="wrap">
 <p class="meta"><a href="/">← Register</a></p>
-<h1>Zhao et al. 2025, npj Climate and Atmospheric Science (carbon and water in northern ecosystems: the map of change looks like chance)</h1>
+<h1>Zhao et al. 2025, npj Climate and Atmospheric Science (carbon and water in northern ecosystems: the trend test finds change where there is none)</h1>
 <div class="meta"><span class="pill status st-reported">Reported to the authors, still open</span><span class="pill type">paper</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: Medium</a></div>
 <h2>What it is</h2>
 <p>A paper that asks whether plants&#x27; carbon uptake and water loss are becoming less closely linked in northern lands.</p>
 <h2>Finding</h2>
-<p>The paper says that the link between carbon uptake and water loss by plants has weakened across the north, mainly because of rising CO2. It measures the link in five-year windows that slide one year at a time, then runs a trend test that treats each window as independent. We ran the same steps on made-up data where the link never changes. The test called 14% of places a significant weakening and 14% a significant strengthening. The paper reports 18.9% and 13.2%. We also repeated the step that picks the main cause. With no CO2 effect in the data at all, CO2 still came out on top in 30% of places, more than any other factor. The paper&#x27;s figure is 33.1%. Its map and its CO2 result are close to what no change would give.</p>
+<p>The paper says that the link between carbon uptake and water loss by plants has weakened across the north, mainly because of rising CO2. It measures the link in five-year windows that slide one year at a time, then runs a standard trend test, with no allowance described for the overlap. We ran the same steps on made-up data where the link never changes. The test called 14% of places a significant weakening and 14% a significant strengthening. The paper reports 18.9% and 13.2%. We also repeated the step that picks the main cause. With no CO2 effect in the data at all, CO2 still came out on top in 30% of places, more than any other factor. The paper&#x27;s figure is 33.1%. So most of the significant area, and CO2 coming first, would be expected even with no change. The paper does have more weakening than our test gives (18.9% against 14%). That extra could be chance or a real decline, and the map can&#x27;t settle which.</p>
 
 <table class="facts">
 <tr><th>Verdict</th><td>Method error (trend test and cause ranking applied to overlapping windows)</td></tr>
-<tr><th>Significance</th><td><strong>Medium</strong> (Size 2 · Reach 1 · Consequence 1 = 4 of 6)<div class="meta" style="margin-top:4px">Basis: The significance map and the ranking of CO2 are close to what unchanging data give (S2); recent paper in a specialist journal (R1); we tested the method on simulated data, not the authors&#x27; data (C1)</div></td></tr>
+<tr><th>Significance</th><td><strong>Medium</strong> (Size 2 · Reach 1 · Consequence 1 = 4 of 6)<div class="meta" style="margin-top:4px">Basis: Most of the significant area and the lead of CO2 also appear in unchanging data (S2); recent paper in a specialist journal (R1); we tested the method on simulated data, not the authors&#x27; data (C1)</div></td></tr>
 <tr><th>Outcome</th><td>Open</td></tr>
 
 <tr><th>Where reported</th><td>Emails to both corresponding authors, 1 Dec and 29 Dec 2026. The authors replied on 29 Dec 2026<br><a href="https://doi.org/10.1038/s41612-025-01059-z">https://doi.org/10.1038/s41612-025-01059-z</a></td></tr>
@@ -29,7 +29,7 @@
 <p>We wrote to both corresponding authors on 1 December 2026 and had no reply by 22 December. They did not receive that message, so we wrote again from a different address on 29 December. They replied the same day. We will add their response here if they wish.</p>
 
 <h2>What it does not change</h2>
-<p>The link may still have weakened. More places weaken than strengthen in the paper, and its average over the satellite products falls from 0.46 to 0.41. We did not test that average or the paper's computer model results. Our point is that the tests used cannot tell a real change from chance.</p>
+<p>The link may still have weakened. More places weaken than strengthen in the paper, and its average over the satellite products falls from 0.46 to 0.41. We did not test that average or the paper's computer model results. Our point is that these tests, used this way, are not good evidence of a real change or of its cause.</p>
 
 <h2>How we checked</h2>
 <p>We made pairs of yearly values with a fixed correlation of 0.45, removed the trend in each five-year window as the paper does, and computed the correlation in each window. We then applied the Mann-Kendall trend test. For the cause, we gave each place a steady rise in CO2, a noisy warming, and random rainfall and sunlight, none of them connected to the link.</p>
@@ -43,16 +43,23 @@
 <tr><td>Rainfall is the top factor</td><td>22.0%</td><td>24%</td></tr>
 <tr><td>Sunlight is the top factor</td><td>21.3%</td><td>24%</td></tr>
 </table>
+<p>Changing our assumptions about the strength of the link and about memory from one year to the next moved the 14% figures between about 12% and 15%.</p>
 <p>CO2 wins most often because it is the smoothest of the four, and sliding windows make the measured link smooth as well.</p>
-<p>The paper also reports a drop from 0.48 to 0.38 averaged over 80 ground stations. With 80 unrelated stations and no change, a drop at least that large happened 12% of the time. Real stations share weather, so the true chance is probably higher.</p>
+<p>The paper also reports a drop from 0.48 to 0.38 averaged over 80 ground stations. With 80 unrelated stations, all with full records, and no change, a drop at least that large happened about 11% of the time. Many of the paper's stations have shorter records, so fewer enter each window, and stations share weather. Both make a chance drop more likely.</p>
 
 <p>The script for these tests is <a href="/data_files/window_test.txt">window_test.txt</a>. Change the ending to .py to run it.</p>
+
+<p>The paper also supports its result with two other ways of ranking the causes, with vegetation indices, with longer windows and with a longer record. We repeated one of the rankings (LMG). With no CO2 effect in the data, CO2 still came first in about 33% of places, against 35.0% in the paper. Longer windows overlap more, which makes the trend test's problem worse. We did not repeat the random forest ranking or test the vegetation indices or the authors' data.</p>
 
 <h2>What would settle it</h2>
 <p>Run the same steps on data with a fixed link, and count only the places and the CO2 effect that stand out from it.</p>
 
+
+<h2>Changes to this entry</h2>
+<p>29 December 2026: reworded after a second review of our own work. We had said that the map looks like chance. It now says that most of the mapped change would be expected with no change, and that the extra weakening could be real. We also describe the paper's other evidence. The main numbers and the rating are unchanged.</p>
+
 <section id="affected" data-entry="zhao-et-al-2025-npj-climate"></section><script src="/assets/affected.js" defer></script>
-<section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=Zhao%20et%20al.%202025%2C%20npj%20Climate%20and%20Atmospheric%20Science%20%28carbon%20and%20water%20in%20northern%20ecosystems%3A%20the%20map%20of%20change%20looks%20like%20chance%29">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>
+<section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=Zhao%20et%20al.%202025%2C%20npj%20Climate%20and%20Atmospheric%20Science%20%28carbon%20and%20water%20in%20northern%20ecosystems%3A%20the%20trend%20test%20finds%20change%20where%20there%20is%20none%29">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>
 <section class="comments"><h2>Discussion</h2><p class="meta" style="display:block">Questions and discussion are welcome: ask other readers, the authors or the maintainer. Authors and developers are especially welcome to reply. Comments use GitHub Discussions (sign in with GitHub). No GitHub account? <a href="/report.html">Write to us</a>.</p>
 <div class="policy"><b>Found a new error?</b> Please tell the authors or data producers first, or <a href="/report.html">report it to us privately</a>. New error claims posted here may be hidden until the responsible party has been contacted. <a href="/about.html#posting">Posting policy</a></div>
 

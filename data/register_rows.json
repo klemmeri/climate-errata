@@ -1629,18 +1629,18 @@
  {
   "row": 136,
   "area": "Paper",
-  "target": "Uehling & Schreck 2024, Journal of Climate (hurricane rainfall: the increase is real evidence, but not at 99.9%)",
+  "target": "Uehling & Schreck 2024, Journal of Climate (hurricane rainfall: the increase is likely, but not at 99.9%)",
   "link": "https://doi.org/10.1175/JCLI-D-23-0327.1",
   "doi": null,
-  "found": "The paper compares the heaviest hurricane and tropical storm rainfall in 1951 to 1970 with 2001 to 2020 across the eastern and central United States. It rose over 70% of the area, and the paper says the chance of that happening by luck is infinitesimally small, with more than 99.9% confidence. It does not say how that was worked out. One storm soaks thousands of map points at once, so the points are not separate pieces of evidence. We rebuilt the comparison from the same rainfall data and got 68%. We then shuffled whole years between the two periods, which keeps each storm intact. Luck alone gave an area that large 2 to 4% of the time. The increase passes the usual 95% test, but not 99.9%.",
-  "verdict": "Overstated significance (nearby points are not independent)",
+  "found": "The paper compares the heaviest hurricane and tropical storm rainfall in 1951 to 1970 with 2001 to 2020 across the eastern and central United States. It rose over 70% of the area, and the paper says the chance of that happening by luck is infinitesimally small, with more than 99.9% confidence. It does not say how that was worked out. One storm soaks thousands of map points at once, so the points are not separate pieces of evidence. We rebuilt the comparison of the largest storm rainfall from the same data and got 68%. We then shuffled whole years between the two periods, which keeps each storm intact. Luck alone gave an area that large about 3 to 5% of the time, depending on which points are counted. That is borderline at the usual 95% level, and far from 99.9%.",
+  "verdict": "Overstated significance (we could not reproduce 99.9% when storms are kept whole)",
   "outcome": "Open",
   "reported": "Emails to the corresponding author, 28 Nov and 29 Dec 2026. The author replied on 29 Dec 2026",
   "date": "2026-12-22",
   "S": 1,
   "R": 1,
   "C": 1,
-  "basis": "The stated confidence is too high, but the result still passes the 95% test (S1); specialist journal, and proposed as a climate change indicator (R1); we rebuilt the comparison from public data, and the paper does not describe its test (C1)",
+  "basis": "The stated confidence is too high, and the result is borderline at 95% (S1); specialist journal, and proposed as a climate change indicator (R1); we rebuilt the comparison from public data, and the paper does not describe its test (C1)",
   "sd": "2026-11-28"
  },
  {
@@ -1697,10 +1697,10 @@
  {
   "row": 140,
   "area": "Paper",
-  "target": "Zhao et al. 2025, npj Climate and Atmospheric Science (carbon and water in northern ecosystems: the map of change looks like chance)",
+  "target": "Zhao et al. 2025, npj Climate and Atmospheric Science (carbon and water in northern ecosystems: the trend test finds change where there is none)",
   "link": "https://doi.org/10.1038/s41612-025-01059-z",
   "doi": null,
-  "found": "The paper says that the link between carbon uptake and water loss by plants has weakened across the north, mainly because of rising CO2. It measures the link in five-year windows that slide one year at a time, then runs a trend test that treats each window as independent. We ran the same steps on made-up data where the link never changes. The test called 14% of places a significant weakening and 14% a significant strengthening. The paper reports 18.9% and 13.2%. We also repeated the step that picks the main cause. With no CO2 effect in the data at all, CO2 still came out on top in 30% of places, more than any other factor. The paper's figure is 33.1%. Its map and its CO2 result are close to what no change would give.",
+  "found": "The paper says that the link between carbon uptake and water loss by plants has weakened across the north, mainly because of rising CO2. It measures the link in five-year windows that slide one year at a time, then runs a standard trend test, with no allowance described for the overlap. We ran the same steps on made-up data where the link never changes. The test called 14% of places a significant weakening and 14% a significant strengthening. The paper reports 18.9% and 13.2%. We also repeated the step that picks the main cause. With no CO2 effect in the data at all, CO2 still came out on top in 30% of places, more than any other factor. The paper's figure is 33.1%. So most of the significant area, and CO2 coming first, would be expected even with no change. The paper does have more weakening than our test gives (18.9% against 14%). That extra could be chance or a real decline, and the map can't settle which.",
   "verdict": "Method error (trend test and cause ranking applied to overlapping windows)",
   "outcome": "Open",
   "reported": "Emails to both corresponding authors, 1 Dec and 29 Dec 2026. The authors replied on 29 Dec 2026",
@@ -1708,7 +1708,7 @@
   "S": 2,
   "R": 1,
   "C": 1,
-  "basis": "The significance map and the ranking of CO2 are close to what unchanging data give (S2); recent paper in a specialist journal (R1); we tested the method on simulated data, not the authors' data (C1)",
+  "basis": "Most of the significant area and the lead of CO2 also appear in unchanging data (S2); recent paper in a specialist journal (R1); we tested the method on simulated data, not the authors' data (C1)",
   "sd": "2026-12-01"
  },
  {

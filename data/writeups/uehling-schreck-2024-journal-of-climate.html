@@ -5,16 +5,21 @@
 <p>The direction of the result stands: the heaviest storm rainfall went up over more of the country than it went down. The paper also says plainly that most individual points are not significant on their own.</p>
 
 <h2>How we checked</h2>
-<p>We used NOAA's daily rainfall grids for May to December in the 40 years, and NOAA's storm tracks. For each storm we took the wetter of the two-day totals within 500 km of its position. We kept every third grid point, and only points reached by enough storms. The paper asks for more than 50 storms in 71 years, which is about 28 in our 40. We then compared the largest value in each period at every point.</p>
+<p>We used NOAA's daily rainfall grids for May to December in the 40 years, and NOAA's storm tracks. For each storm we took the wetter of the two-day totals within 500 km of its position. We kept every third grid point, and only points reached by enough storms. The paper asks for more than 50 storms in 71 years, which is about 30 in our 40; the table shows 20, 28 and 35. We then compared the largest value in each period at every point.</p>
 <table class="data">
 <tr><th>Storms needed at a point</th><th>Area with an increase</th><th>Shuffled years: 95% of results fall below</th><th>Chance of a result this large</th></tr>
 <tr><td>20</td><td>67.2%</td><td>64.8%</td><td>2.8%</td></tr>
 <tr><td>28</td><td>68.0%</td><td>65.9%</td><td>3.0%</td></tr>
 <tr><td>35</td><td>67.9%</td><td>67.2%</td><td>4.3%</td></tr>
 </table>
-<p>To reach 99.9%, about 77% of the area would have to show an increase. A test that treats all of our 14,877 points as independent gives a chance of practically zero, which would match the paper's wording. We don't know whether that is what the authors did. We did not rerun their second measure, average storm rainfall, where the paper's figure is 73.6%.</p>
+<p>To reach 99.9%, about 77% of the area would have to show an increase. A test that treats all of our 14,877 points as independent gives a chance of practically zero, but we don't know how the authors did their test, so we can't say whether that explains the difference. </p>
+<p>A second review of our work repeated the test with all 71 years of storm counts, the paper's rule of more than 50 storms, and every sixth grid point. The largest rainfall rose at 67% of the points, with a 5% chance from luck. Average storm rainfall rose at 65%, with a 12% chance. We did not reproduce the paper's 73.6% for its average measure. Our figures count grid points and are not weighted by area; weighting them moves the 67% by about half a point.</p>
 
 <p>The script for this comparison is <a href="/data_files/tc_rain_test.txt">tc_rain_test.txt</a>. Change the ending to .py to run it.</p>
 
 <h2>What would settle it</h2>
 <p>Say how the 99.9% was calculated, and repeat it by shuffling whole years or whole storms.</p>
+
+
+<h2>Changes to this entry</h2>
+<p>29 December 2026: corrected after a second review of our own work. We had said that the increase passes the usual 95% test. With the paper's own rule for which points to count it is borderline, so we now say that. We also added a test of average storm rainfall. The rating is unchanged.</p>

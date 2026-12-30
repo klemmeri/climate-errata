@@ -1,0 +1,102 @@
+"""
+No-change test for Zhao et al. (2025), npj Climate and Atmospheric Science 8:161,
+"Recent weakening of carbon-water coupling in northern ecosystems".
+
+Question: if the coupling between carbon uptake and water loss never changes, how
+often do five-year windows that slide one year at a time give a "significant" trend,
+and how often does CO2 come out as the main cause?
+
+No real data are used. Each made-up place has 18 years of paired yearly values with
+a constant correlation of 0.45. As in the paper, both series are detrended inside
+each five-year window and their correlation is taken, which gives 14 windows.
+  Part 1: Mann-Kendall trend test (two-sided, p < 0.05) on the 14 window values.
+  Part 2: partial correlation of the window values with window averages of CO2
+          (a straight rise from 370 to 410 ppm), temperature (0.03 a year plus noise),
+          rainfall and sunlight (noise). None of the four affects the coupling.
+  Part 3: 80 unrelated sites with 14 years each (10 windows): how often does the
+          average coupling drop by 0.10 or more from the first window to the last?
+
+Assumptions to question: years are independent, places are independent, the true
+correlation is 0.45 everywhere, and the climate series are simple stand-ins.
+
+Needs numpy and scipy. Runs in under a minute.
+Run:  python window_test.py
+Written and run with AI tools (Claude) for climateerrata.org.
+"""
+import numpy as np
+from scipy import stats
+
+RNG = np.random.default_rng(20261229)
+W = 5
+
+
+def windows(x):
+    """Sliding five-year windows, one year apart: (places, windows, 5)."""
+    return np.lib.stride_tricks.sliding_window_view(x, W, axis=1)
+
+
+def coupling(places, years, rho=0.45):
+    a = RNG.normal(size=(places, years))
+    b = rho * a + np.sqrt(1 - rho**2) * RNG.normal(size=(places, years))
+    t = np.arange(W) - (W - 1) / 2
+
+    def detrend(x):
+        x = windows(x)
+        x = x - x.mean(-1, keepdims=True)
+        return x - (x @ t / (t @ t))[..., None] * t
+
+    a, b = detrend(a), detrend(b)
+    return (a * b).sum(-1) / np.sqrt((a**2).sum(-1) * (b**2).sum(-1))
+
+
+def mann_kendall(r):
+    n = r.shape[1]
+    i, j = np.triu_indices(n, 1)
+    s = np.sign(r[:, j] - r[:, i]).sum(1)
+    z = np.sign(s) * np.maximum(np.abs(s) - 1, 0) / np.sqrt(n * (n - 1) * (2 * n + 5) / 18)
+    return s, 2 * stats.norm.sf(np.abs(z))
+
+
+def part1(places=20000):
+    s, p = mann_kendall(coupling(places, 18))
+    print(f"1. Significant weakening {100*np.mean((p<.05)&(s<0)):.1f}% of places, "
+          f"strengthening {100*np.mean((p<.05)&(s>0)):.1f}% (should be about 2.5% each; paper 18.9% and 13.2%)")
+    s, p = mann_kendall(RNG.normal(size=(places, 14)))
+    print(f"   Same test on 14 independent values: {100*np.mean((p<.05)&(s<0)):.1f}% and {100*np.mean((p<.05)&(s>0)):.1f}%")
+
+
+def part2(places=20000, years=18):
+    r = coupling(places, years)
+    n = r.shape[1]
+    co2 = np.linspace(370, 410, years)
+    names, top, sig = ["temperature", "rainfall", "sunlight", "CO2"], np.zeros(4), np.zeros(4)
+    df = n - 5
+    for k in range(places):
+        yearly = np.stack([0.03 * np.arange(years) + RNG.normal(0, 0.5, years),
+                           RNG.normal(size=years), RNG.normal(size=years), co2])
+        X = windows(yearly).mean(-1)
+        M = np.linalg.inv(np.corrcoef(np.vstack([X, r[k]])))
+        pc = -M[:4, 4] / np.sqrt(np.diag(M)[:4] * M[4, 4])
+        t = np.abs(pc) * np.sqrt(df / (1 - pc**2))
+        i = np.argmax(np.abs(pc))
+        top[i] += 1
+        sig[i] += 2 * stats.t.sf(t[i], df) < 0.05
+    paper = ["23.7%", "22.0%", "21.3%", "33.1% (significant 16.7%)"]
+    print("2. Main cause when nothing has an effect:")
+    for i in range(4):
+        print(f"   {names[i]:<12} {100*top[i]/places:.1f}% of places (significant {100*sig[i]/places:.1f}%); paper {paper[i]}")
+
+
+def part3(sets=5000, sites=80):
+    drop = np.empty(sets)
+    for k in range(sets):
+        m = coupling(sites, 14).mean(0)
+        drop[k] = m[0] - m[-1]
+    print(f"3. Average of 80 unrelated sites drops by 0.10 or more {100*np.mean(drop>=0.10):.0f}% of the time "
+          f"(paper: 0.48 to 0.38)")
+
+
+if __name__ == "__main__":
+    part1()
+    part2()
+    part3()

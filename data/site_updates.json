@@ -2,7 +2,12 @@
  "_about": "Changes to the Climate Errata website itself (not errata). Newest first. Rendered to updates.html and site-updates.xml by tools/build.py.",
  "updates": [
   {
-   "date": "2026-12-30",
+   "date": "2026-12-29",
+   "title": "Second messages to authors, and three entries revised",
+   "text": "We wrote again, from a different address, to the authors of 27 entries where we had heard nothing, because our first messages may not have arrived. Those entries now give the date of the new message. We corrected the Scafetta 2024 entry, which was too strong, and updated the Moore and climextRemes entries after hearing back."
+  },
+  {
+   "date": "2026-12-29",
    "title": "Two new entries: NOAA degree days and python-cmethods",
    "text": "NOAA's regional heating and cooling degree days were worked out for Census divisions but labeled as climate regions. NOAA confirmed it and expects corrected files in early January. The developer of python-cmethods, a package for adjusting climate model data, confirmed three faults and plans to fix them."
   },

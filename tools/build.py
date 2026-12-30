@@ -272,6 +272,7 @@ body = f"""<h1>What we checked</h1>
 <p class="meta" style="display:block">When we find a possible error, the authors, data producers or developers hear about it first. Until they reply or three weeks pass, such items are counted here but not named; then they are added by name with a link to their register entry. <a href="#papers">Papers</a> · <a href="#datasets">Datasets</a> · <a href="#code">Code</a></p>
 <h2 id="papers">Papers</h2>
 <p>Papers taken up in our systematic screening since 22 November 2026. Papers questioning mainstream climate findings are tested with the same methods and standards as the rest. The numbers are small, so the proportions say little yet. "Method reviewed, not rerun" means we read the methods and found nothing that called for a rerun; it is a lighter check than "no error found", which means we reproduced or tested the result.</p>
+<p>The table covers that screening only. {sum(1 for x in entries if x["type"]=="paper")-_cnt(papers,["flagged"])} more papers on the register were checked separately, so the home page shows a higher total.</p>
 <table class="facts">{HDR}{_row(SIDE["mainstream"], papers, "mainstream")}{_row(SIDE["questioning"], papers, "questioning")}</table>
 {plis}
 <h2 id="datasets">Datasets</h2>
@@ -355,15 +356,31 @@ def _activity_line():
     reg = _j.loads((ROOT / "data" / "register_rows.json").read_text())
     ck = _j.loads((ROOT / "data" / "checked.json").read_text())
     n = lambda xs: sum(int(x.get("count", 1)) for x in xs)
-    # 'flagged' items in checked.json are also register rows: count them once
-    both = sum(1 for k in ("papers", "datasets", "code") for x in ck[k] if x.get("outcome") == "flagged")
-    checks = n(ck["papers"]) + n(ck["datasets"]) + n(ck["code"]) + len(reg) - both
     ents = _j.loads((ROOT / "entries.json").read_text())
-    probs = sum(1 for x in ents if x.get("status") not in ("clean", "known"))
+    # Every check ends up in exactly one row. Problems are counted from the register itself, so the
+    # 'flagged' items in checked.json (the same problems, listed by name) are left out here.
+    kinds = (("papers", "paper"), ("datasets", "dataset"), ("code", "code"))
+    cnt = lambda k, outs: n([x for x in ck[k] if x.get("outcome") in outs])
+    lines = [("No error, or none that mattered", ("clean", "nomaterial", "reviewed")),
+             ("Already known, corrected or challenged in print", ("inprint",)),
+             ("A small error, not enough for the register", ("minor",)),
+             ("Sent to the authors and waiting, or not finished", ("withauthors", "inprogress"))]
+    grid = [(lab, [cnt(k, outs) for k, _ in kinds]) for lab, outs in lines]
+    prob = [sum(1 for x in ents if x["type"] == t) for _, t in kinds]
+    known = {"clean", "nomaterial", "reviewed", "inprint", "minor", "withauthors", "inprogress", "flagged"}
+    assert all(x.get("outcome") in known for k, _ in kinds for x in ck[k]) and sum(prob) == len(ents)
+    grid.append(("<strong>A problem, listed on the register below</strong>", prob))
+    total = [sum(v[i] for _, v in grid) for i in range(3)]
+    tr = lambda lab, v, t="td": f"<tr><th>{lab}</th>" + "".join(f"<{t}>{x}</{t}>" for x in v) + "</tr>"
     fixed = sum(1 for x in ents if x.get("status") == "fixed")
-    return (f'<!--ACTIVITY--><p class="note activity">Since November 2026 we have recorded {checks} checks of papers, '
-            f'datasets and code (<a href="/checked.html">what we checked</a>). {probs} problems are on the register, '
-            f'{fixed} of them since fixed by the developers or producers.</p><!--/ACTIVITY-->')
+    return (f'<!--ACTIVITY--><p class="note activity">Since November 2026 we have started {sum(total)} checks of papers, '
+            f'datasets and code. So far, {grid[0][1][0] + grid[0][1][1] + grid[0][1][2]} turned up no error, or none that mattered. '
+            f'Another {len(ents)} turned up a problem that is on the register, and {fixed} of those have since been fixed.</p>'
+            '<div class="tablewrap"><table class="facts counts">'
+            + tr("What we found", ["Papers", "Datasets", "Code", "All"], "th")
+            + "".join(tr(lab, v + [sum(v)]) for lab, v in grid)
+            + tr("All checks", total + [sum(total)]) + '</table></div>'
+            '<p style="margin:0 0 8px"><a href="/checked.html">What we checked</a> has the results, including the ones with no error.</p><!--/ACTIVITY-->')
 
 import re as _re
 _idx = ROOT / "index.html"

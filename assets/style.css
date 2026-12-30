@@ -131,3 +131,6 @@ nav.home .cards span{font-weight:400;font-size:14px;line-height:1.4;color:var(--
 @media(max-width:600px){nav.home .cards a{padding:8px 10px}nav.home .cards b{font-size:15px}nav.home .cards span{display:none}}
 
 #sofar .activity{padding:0;margin:0;background:none}
+#sofar .counts{margin:10px 0}
+#sofar .counts td,#sofar .counts tr:first-child th:not(:first-child){text-align:right}
+#sofar .counts th:first-child{width:46%}

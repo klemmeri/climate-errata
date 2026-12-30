@@ -1610,23 +1610,6 @@
   "sd": "2026-11-24"
  },
  {
-  "row": 135,
-  "area": "Paper",
-  "target": "Zhuang et al. 2026, AGU Advances (Singapore storms: the trend test counts overlapping five-year windows as separate evidence)",
-  "link": "https://doi.org/10.1029/2026AV002370",
-  "doi": null,
-  "found": "The paper reports that extreme storms over Singapore have grown larger and longer-lasting since 1980, and calls three of its four trends statistically significant. Each point in those trends comes from all the storms in a five-year window, and the window slides one year at a time. Neighboring points share four of their five years, but the trend test assumes that every point is independent. We ran the same test on made-up 45-year records with no trend at all. It called 37% of them significant, when it should flag 5%. For the ten-year averages used in another figure, it was 54%. The trends may be real, but this test cannot show it.",
-  "verdict": "Method error (trend test applied to overlapping windows)",
-  "outcome": "Open",
-  "reported": "Emails to the corresponding author, 27 Nov and 29 Dec 2026. The author replied on 29 Dec 2026",
-  "date": "2026-12-22",
-  "S": 1,
-  "R": 1,
-  "C": 1,
-  "basis": "The significance of the main trends is not established, but the estimated trends are unchanged (S1); recent paper on one city in a good journal (R1); we tested the method on simulated records, because the rain gauge data are not public (C1)",
-  "sd": "2026-11-27"
- },
- {
   "row": 136,
   "area": "Paper",
   "target": "Uehling & Schreck 2024, Journal of Climate (hurricane rainfall: the increase is likely, but not at 99.9%)",

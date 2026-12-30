@@ -2,6 +2,11 @@
  "_about": "Changes to the Climate Errata website itself (not errata). Newest first. Rendered to updates.html and site-updates.xml by tools/build.py.",
  "updates": [
   {
+   "date": "2026-12-30",
+   "title": "One more entry moved and one corrected after a second review",
+   "text": "We are going back through entries posted from 21 to 23 December that had not had a second review. Our entry on Samara et al. 2026 (Journal of Climate) was unfair, so we moved it to What we checked. Our entry on Dash et al. 2025 (Journal of Atmospheric and Oceanic Technology) had two wrong statements about how the global average could be made, and we corrected them. Its main point is stronger than before, because the paper's own map gives a different global rate from its table. The rating is unchanged."
+  },
+  {
    "date": "2026-12-29",
    "title": "One entry moved and two corrected after a second review",
    "text": "Three entries posted on 22 December had not had a second review. We gave them one. Our entry on Zhuang et al. 2026 (AGU Advances) was unfair: the test in the paper is flawed, but its main trend holds up when tested properly, so we moved it to What we checked. We corrected wording that was too strong on Zhao et al. 2025 (npj Climate and Atmospheric Science) and Uehling and Schreck 2024 (Journal of Climate). Their main points and ratings are unchanged."

@@ -1447,9 +1447,10 @@
    "cite": "Samara et al. 2026, Journal of Climate",
    "topic": "Agreement on drying trends in southern Australia",
    "side": "mainstream",
-   "outcome": "flagged",
-   "checked": "2026-12-22",
-   "entry": "/entries/samara-et-al-2026-journal-of.html"
+   "outcome": "minor",
+   "checked": "2026-12-30",
+   "doi": "10.1175/JCLI-D-25-0342.1",
+   "note": "One of the paper's five drought records, soil moisture from NASA's MERRA-2, has a known fault in southern Australia: the rainfall behind it drops artificially after 2015. By our estimate, roughly half to most of the MERRA-2 drying averaged over that region comes from the drop. But the abstract says four or more records agree on drying there, so three would probably still agree without MERRA-2. The map in the paper also counts places where three agree, and we have not recounted those. Some of the drying looks real: southwest Western Australia has dried in two other rainfall records. The paper's main results, on global drought, are not affected. This was on the register from 22 to 30 December, rated Medium, and it was unfair. It counted two records based on CRU rainfall as part of the problem, but the stations lost there do not create false drying. It also left out the abstract's statement that four or more records agree. A second review rated the point Low."
   },
   {
    "cite": "Zhao et al. 2025, npj Climate and Atmospheric Science",

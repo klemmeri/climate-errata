@@ -1170,10 +1170,6 @@
    "ocean",
    "trend"
   ],
-  "row:139": [
-   "land",
-   "precip"
-  ],
   "row:140": [
    "land",
    "trend"
@@ -1251,6 +1247,10 @@
   "paper:Zhuang et al. 2026, AGU Advances": [
    "trend",
    "extreme"
+  ],
+  "paper:Samara et al. 2026, Journal of Climate": [
+   "land",
+   "precip"
   ]
  }
 }

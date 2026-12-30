@@ -169,7 +169,7 @@
 },
 {
 "path": "/entries/dash-et-al-2025-journal-of.html",
-"title": "Dash et al. 2025, Journal of Atmospheric and Oceanic Technology (global sea surface warming: the published rate is well below other records)"
+"title": "Dash et al. 2025, Journal of Atmospheric and Oceanic Technology (global sea surface warming: the table gives 0.07°C per decade, the paper's own map averages 0.13)"
 },
 {
 "path": "/entries/e-obs-v34-0e-precipitation-greece.html",
@@ -390,10 +390,6 @@
 {
 "path": "/entries/rwwa-projected-change-in-intensity.html",
 "title": "rwwa projected change in intensity"
-},
-{
-"path": "/entries/samara-et-al-2026-journal-of.html",
-"title": "Samara et al. 2026, Journal of Climate (drying in southern Australia: three of the five records have a known data problem there)"
 },
 {
 "path": "/entries/satpy-compute-relative-azimuth.html",

@@ -199,5 +199,22 @@
   "C": 1,
   "basis": "Reviewed again 29 Dec 2026: the main trend, in storm size, stays significant when tested properly on the authors' public rainfall maps (S0); recent paper on one city in a good journal (R1); the test is wrong in principle, but no main result is shown to change (C1)",
   "sd": "2026-11-27"
+ },
+ {
+  "row": 139,
+  "area": "Paper",
+  "target": "Samara et al. 2026, Journal of Climate (drying in southern Australia: three of the five records have a known data problem there)",
+  "link": "https://doi.org/10.1175/JCLI-D-25-0342.1",
+  "doi": null,
+  "found": "The paper compares five drought records for 1982 to 2023 and marks where three or more agree on drying. Parts of southern Australia are on that list. One of the five, soil moisture from NASA's MERRA-2, is driven by rainfall that drops artificially after 2015, when most of the Australian rain gauges behind it were lost. NASA has confirmed that problem. When we adjusted for the drop, about 70% of the MERRA-2 drying in southern Australia went away. A separate rainfall record shows almost no trend there. Two of the other four records use rainfall from CRU, which also lost Australian stations after 2010. That loss mutes wet and dry years and may hide some recent drying. So the agreement on southern Australia needs another look. The paper's global results do not depend on it.",
+  "verdict": "Data problem (inherited from input records)",
+  "outcome": "Open",
+  "reported": "Emails to the authors, 1 Dec and 29 Dec 2026. No reply by 22 Dec 2026",
+  "date": "2026-12-22",
+  "S": 0,
+  "R": 1,
+  "C": 1,
+  "basis": "Reviewed again 30 Dec 2026: the drying the paper reports in southern Australia probably stands with one fewer record (S0); recent paper in a leading specialist journal (R1); one of its five records has a known rainfall fault there, but the agreement was not recounted (C1)",
+  "sd": "2026-12-01"
  }
 ]

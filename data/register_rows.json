@@ -1525,23 +1525,6 @@
   "sd": "2026-11-28"
  },
  {
-  "row": 130,
-  "area": "Paper",
-  "target": "Mohamed et al. 2025, Ocean Science (North Sea warming: the \"doubled\" rate after 2013 depends on starting in a cold year)",
-  "link": "https://doi.org/10.5194/os-21-2505-2025",
-  "doi": null,
-  "found": "The abstract says that North Sea warming has doubled, from 0.4°C per decade before 2013 to 0.8°C per decade after. We used the same public data set and got nearly the same numbers, 0.41 and 0.76. But 2013 was the coldest year there since 1996. Starting one year later, in 2014, gives 0.47°C per decade, close to the long-term rate of 0.39. Twelve years is also a short record for a sea this variable. If the sea had warmed steadily at the long-term rate, a stretch like the last 12 years would still show a trend this large about 14% of the time. The paper gives no uncertainty for the two rates and no test of the difference.",
-  "verdict": "Method weakness (the doubling is not tested and depends on the starting year)",
-  "outcome": "Reported – no response (3 weeks)",
-  "reported": "Emails to the corresponding author, 29 Nov and 29 Dec 2026. No reply by 21 Dec 2026",
-  "date": "2026-12-21",
-  "S": 1,
-  "R": 1,
-  "C": 1,
-  "basis": "The doubling is not significant, but the long-term warming stands (S1); regional paper in a specialist journal (R1); we reproduced the published rates, but the authors have not commented (C1)",
-  "sd": "2026-11-29"
- },
- {
   "row": 131,
   "area": "Code",
   "target": "climextRemes risk ratios from two samples of different size",
@@ -1675,23 +1658,6 @@
   "R": 2,
   "C": 1,
   "basis": "The headline difference is not shown to be more than chance, and one of its two numbers does not match the posted data (S1); Nature paper, widely cited and covered in the press (R2); the drought losses and partly the time pattern stand (C1)",
-  "sd": "2026-11-25"
- },
- {
-  "row": 142,
-  "area": "Paper",
-  "target": "Wu, Zhang & Sterling 2021, IEEE Access (global power grid: the turbine library it cites has a physically impossible power curve)",
-  "link": "https://doi.org/10.1109/ACCESS.2021.3104167",
-  "doi": null,
-  "found": "The paper works out what a worldwide grid run entirely on renewable energy would cost. All of its onshore wind power comes from one turbine model, the Enercon E-101, with a power curve taken from a public online library in 2020. The library's curve for that turbine is wrong. At wind speeds from 6.5 to 8.5 meters per second it produces more power than any turbine can take from the wind. At 8 meters per second it gives 1,549 kilowatts, where the maker's figure is about 1,200. If the paper used that curve as posted, its onshore wind output is 8% to 23% too high, depending on the region, and most in places with light winds. That makes onshore wind look cheaper than it should. We did not rerun the paper's cost model.",
-  "verdict": "Data problem (inherited from a turbine library)",
-  "outcome": "Reported – no response (3 weeks)",
-  "reported": "Email to one of the authors, 25 Nov 2026. No reply by 23 Dec 2026",
-  "date": "2026-12-23",
-  "S": 1,
-  "R": 1,
-  "C": 1,
-  "basis": "Onshore wind output 8 to 23% too high if the library's power curve was used (S1); about 50 citing papers (R1); effect on output estimated by us, effect on the cost results not tested (C1)",
   "sd": "2026-11-25"
  },
  {

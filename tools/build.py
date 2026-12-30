@@ -363,21 +363,24 @@ def _activity_line():
     cnt = lambda k, outs: n([x for x in ck[k] if x.get("outcome") in outs])
     lines = [("No error, or none that mattered", ("clean", "nomaterial", "reviewed")),
              ("Already known, corrected or challenged in print", ("inprint",)),
-             ("A small error, not enough for the register", ("minor",)),
+             ("A small error, too minor to publish as a problem", ("minor",)),
              ("Sent to the authors and waiting, or not finished", ("withauthors", "inprogress"))]
     grid = [(lab, [cnt(k, outs) for k, _ in kinds]) for lab, outs in lines]
     prob = [sum(1 for x in ents if x["type"] == t) for _, t in kinds]
     known = {"clean", "nomaterial", "reviewed", "inprint", "minor", "withauthors", "inprogress", "flagged"}
     assert all(x.get("outcome") in known for k, _ in kinds for x in ck[k]) and sum(prob) == len(ents)
-    grid.append(("<strong>A problem, listed on the register below</strong>", prob))
+    grid.append(("<strong>A problem we found and published</strong>", prob))
     total = [sum(v[i] for _, v in grid) for i in range(3)]
+    papers_ = [x["target"].split("(")[0].strip() for x in ents if x["type"] == "paper"]
+    assert len(set(papers_)) == len(papers_), "two entries on one paper: change the home page sentence"
     tr = lambda lab, v, t="td": f"<tr><th>{lab}</th>" + "".join(f"<{t}>{x}</{t}>" for x in v) + "</tr>"
     fixed = sum(1 for x in ents if x.get("status") == "fixed")
     return (f'<!--ACTIVITY--><p class="note activity">Since November 2026 we have started {sum(total)} checks of papers, '
-            f'datasets and code. So far, {grid[0][1][0] + grid[0][1][1] + grid[0][1][2]} turned up no error, or none that mattered. '
-            f'Another {len(ents)} turned up a problem that is on the register, and {fixed} of those have since been fixed.</p>'
+            f'datasets and software. So far, {grid[0][1][0] + grid[0][1][1] + grid[0][1][2]} turned up no error, or none that mattered. '
+            f'We found and published {len(ents)} problems: one each in {prob[0]} papers, {prob[1]} in datasets and {prob[2]} in software. '
+            f'{fixed} of the {len(ents)} have since been fixed.</p>'
             '<div class="tablewrap"><table class="facts counts">'
-            + tr("What we found", ["Papers", "Datasets", "Code", "All"], "th")
+            + tr("What we found", ["Papers", "Datasets", "Software", "All"], "th")
             + "".join(tr(lab, v + [sum(v)]) for lab, v in grid)
             + tr("All checks", total + [sum(total)]) + '</table></div>'
             '<p style="margin:0 0 8px"><a href="/checked.html">What we checked</a> has the results, including the ones with no error.</p><!--/ACTIVITY-->')

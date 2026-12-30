@@ -1137,10 +1137,6 @@
    "extreme",
    "precip"
   ],
-  "row:130": [
-   "ocean",
-   "trend"
-  ],
   "row:131": [
    "tools/evt",
    "extreme"
@@ -1173,10 +1169,6 @@
   "row:141": [
    "land",
    "trend"
-  ],
-  "row:142": [
-   "wind",
-   "impacts"
   ],
   "row:143": [
    "temp"
@@ -1251,6 +1243,14 @@
   "paper:Wodzicki et al. 2024, Journal of Applied Meteorology and Climatology": [
    "extreme",
    "temp"
+  ],
+  "paper:Mohamed et al. 2025, Ocean Science": [
+   "ocean",
+   "trend"
+  ],
+  "paper:Wu, Zhang & Sterling 2021, IEEE Access": [
+   "wind",
+   "impacts"
   ]
  }
 }

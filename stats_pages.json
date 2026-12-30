@@ -292,10 +292,6 @@
 "title": "modifiedmk (R) mmky(): Same all-lags flaw since v1.1.0 (2018)"
 },
 {
-"path": "/entries/mohamed-et-al-2025-ocean-science.html",
-"title": "Mohamed et al. 2025, Ocean Science (North Sea warming: the \"doubled\" rate after 2013 depends on starting in a cold year)"
-},
-{
 "path": "/entries/moore-et-al-2024-pnas.html",
 "title": "Moore et al. 2024, PNAS (social cost of carbon: the shares of variance depend on the order in which the factors were entered)"
 },
@@ -430,10 +426,6 @@
 {
 "path": "/entries/wrf-python-updraft-helicity.html",
 "title": "wrf-python updraft helicity: Divides by the map factor instead of multiplying (bias 1/m²)"
-},
-{
-"path": "/entries/wu-zhang-sterling-2021-ieee-access.html",
-"title": "Wu, Zhang & Sterling 2021, IEEE Access (global power grid: the turbine library it cites has a physically impossible power curve): The paper works out what a worldwide grid run entirely on renewable energy would cost"
 },
 {
 "path": "/entries/xcdat-custom-seasons-that-cross-the.html",

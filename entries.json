@@ -1939,32 +1939,6 @@
   ]
  },
  {
-  "id": "mohamed-et-al-2025-ocean-science",
-  "title": "Mohamed et al. 2025, Ocean Science (North Sea warming: the \"doubled\" rate after 2013 depends on starting in a cold year)",
-  "target": "Mohamed et al. 2025, Ocean Science (North Sea warming: the \"doubled\" rate after 2013 depends on starting in a cold year)",
-  "type": "paper",
-  "status": "reported",
-  "status_label": "Reported – no response",
-  "badge": "noreply",
-  "status_text": "Reported to the authors, no reply after 3 weeks",
-  "significance": "Medium",
-  "reported": "2026-11-29",
-  "updated": "2026-11-22",
-  "summary": "The abstract says that North Sea warming has doubled, from 0.4°C per decade before 2013 to 0.8°C per decade after. We used the same public data set and got nearly the same numbers, 0.41 and 0.76. But 2013 was the coldest year there since 1996. Starting one year later, in 2014, gives 0.47°C per decade, close to the long-term rate of 0.39. Twelve years is also a short record for a sea this variable. If the sea had warmed steadily at the long-term rate, a stretch like the last 12 years would still show a trend this large about 14% of the time. The paper gives no uncertainty for the two rates and no test of the difference.",
-  "verdict": "Method weakness (the doubling is not tested and depends on the starting year)",
-  "about": "A paper that looks at how fast the North Sea is warming and how marine heatwaves there have changed since 1982.",
-  "dispute": "",
-  "fixed": "",
-  "target_doi": "",
-  "dois": [
-   "10.5194/os-21-2505-2025"
-  ],
-  "topics": [
-   "ocean",
-   "trend"
-  ]
- },
- {
   "id": "climextremes-risk-ratios-from-two-samples",
   "title": "climextRemes risk ratios from two samples of different size",
   "target": "climextRemes risk ratios from two samples of different size",
@@ -2163,32 +2137,6 @@
   "topics": [
    "land",
    "trend"
-  ]
- },
- {
-  "id": "wu-zhang-sterling-2021-ieee-access",
-  "title": "Wu, Zhang & Sterling 2021, IEEE Access (global power grid: the turbine library it cites has a physically impossible power curve)",
-  "target": "Wu, Zhang & Sterling 2021, IEEE Access (global power grid: the turbine library it cites has a physically impossible power curve)",
-  "type": "paper",
-  "status": "reported",
-  "status_label": "Reported – no response",
-  "badge": "noreply",
-  "status_text": "Reported to the authors, no reply after 3 weeks",
-  "significance": "Medium",
-  "reported": "2026-11-25",
-  "updated": "2026-11-22",
-  "summary": "The paper works out what a worldwide grid run entirely on renewable energy would cost. All of its onshore wind power comes from one turbine model, the Enercon E-101, with a power curve taken from a public online library in 2020. The library's curve for that turbine is wrong. At wind speeds from 6.5 to 8.5 meters per second it produces more power than any turbine can take from the wind. At 8 meters per second it gives 1,549 kilowatts, where the maker's figure is about 1,200. If the paper used that curve as posted, its onshore wind output is 8% to 23% too high, depending on the region, and most in places with light winds. That makes onshore wind look cheaper than it should. We did not rerun the paper's cost model.",
-  "verdict": "Data problem (inherited from a turbine library)",
-  "about": "A study of how much a power grid linking the whole world, supplied only by renewable energy, would cost.",
-  "dispute": "",
-  "fixed": "",
-  "target_doi": "",
-  "dois": [
-   "10.1109/access.2021.3104167"
-  ],
-  "topics": [
-   "wind",
-   "impacts"
   ]
  },
  {

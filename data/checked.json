@@ -1406,9 +1406,10 @@
    "cite": "Mohamed et al. 2025, Ocean Science",
    "topic": "Speed of warming in the North Sea",
    "side": "mainstream",
-   "outcome": "flagged",
-   "checked": "2026-12-21",
-   "entry": "/entries/mohamed-et-al-2025-ocean-science.html"
+   "outcome": "minor",
+   "checked": "2026-12-30",
+   "doi": "10.5194/os-21-2505-2025",
+   "note": "The abstract says that North Sea warming doubled, from 0.4 to 0.8°C per decade, after 2013. We get nearly the same rates from the same public data set. The paper gives no uncertainty for the two rates and doesn't test the difference. By our estimate the difference is not significant: with steady warming, 12 years this steep would still turn up about 15% of the time. The long-term warming of about 0.4°C per decade is clear. This was on the register in December, rated Medium, and its main point was unfair. We said the high rate depends on starting in a cold year, 2013. A second review found, and we confirmed, that every other start from 2009 to 2015 except 2014 also gives a high rate, 0.7 to 0.8. The second look rated the point Low."
   },
   {
    "cite": "Zhuang et al. 2026, AGU Advances",
@@ -1473,9 +1474,10 @@
    "cite": "Wu, Zhang & Sterling 2021, IEEE Access",
    "topic": "Cost of a global power grid run on renewable energy",
    "side": "mainstream",
-   "outcome": "flagged",
-   "checked": "2026-12-23",
-   "entry": "/entries/wu-zhang-sterling-2021-ieee-access.html"
+   "outcome": "minor",
+   "checked": "2026-12-30",
+   "doi": "10.1109/ACCESS.2021.3104167",
+   "note": "The paper takes its onshore wind power from one turbine, the Enercon E-101, and says the power curves can be obtained from a public online library. That library's power curve for this turbine is wrong. At 8 meters per second it gives 1,549 kilowatts, where the maker's figure is about 1,200. If the paper used it, its onshore wind output is too high, by very roughly 10 to 30% depending on the region. The paper doesn't say which curve it used, and we have not heard from the authors. This was on the register in December, rated Medium. A second review showed that we had no evidence of an error in the paper itself. The fault is in the library, and we have reported it to the developers of software that carries the same curve."
   },
   {
    "cite": "Mauritsen 2025 (energy imbalance doubled); Nerem 2018 (sea-level acceleration); Dangendorf 2026 (coastal extremes); Xu 2026, Communications Earth & Environment (drought); IGCC 2025 marine-heatwave indicator",

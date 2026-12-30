@@ -2,19 +2,26 @@
 <p>We have not heard from the authors. We wrote to two of the lead authors on 22 November 2026 and had no reply by 21 December. That message may not have arrived, so we wrote again from a different address on 29 December. If they reply, we will add their response here.</p>
 
 <h2>What it does not change</h2>
-<p>The trend itself, 0.22% per year, reproduces. Six of the seven models, carrying about 91% of the weight, show an increase. The paper's main figure, that climate change raised burned area by 15.8% (13.1 to 18.7) in 2003–2019, is calculated in a way that does include the spread between models.</p>
+<p>The trend itself, 0.22 percentage points per year, reproduces. Six of the seven models, carrying about 91% of the weight, show an increase, and leaving out any one model keeps it positive. The paper's Supplementary Figure 3 does show how far the models spread in the size of the effect, though not in the trend.</p>
+
+<h2>The same problem in the main figure</h2>
+<p>The paper's main figure is that climate change raised burned area by 15.8% (13.1 to 18.7) in 2003 to 2019. The central value reproduces. The range is again the spread of repeated pooled results, not the disagreement between models. Taken one at a time, the models run from about 5% less burned area to about 40% more. If the choice of models is counted, the range is roughly 6 to 28.</p>
 
 <h2>How we checked</h2>
-<p>We used the monthly burned area for each model, with and without climate change, and the 1,000 sets of model weights in the authors' code repository (<a href="https://github.com/vub-hydr/global-burned-area-increasingly-explained-by-climate-change">GitHub</a>). We smoothed over 20 years as the paper does and fitted trends for 1980–2019. We reran everything on 21 December 2026.</p>
+<p>We used the monthly burned area for each model, with and without climate change, and the 1,000 sets of model weights in the authors' code repository (<a href="https://github.com/vub-hydr/global-burned-area-increasingly-explained-by-climate-change">GitHub</a>). We smoothed over 21 years as the authors' code does and fitted trends for 1980 to 2019.</p>
 <table class="data">
-<tr><th>Fire model</th><th>Trend (% per year)</th></tr>
+<tr><th>Fire model</th><th>Trend (percentage points per year)</th></tr>
 <tr><td>CLASSIC</td><td>0.06</td></tr>
-<tr><td>JULES</td><td>0.13</td></tr>
-<tr><td>LPJ-GUESS-SIMFIRE-BLAZE</td><td>0.26</td></tr>
+<tr><td>JULES</td><td>0.13 to 0.14</td></tr>
+<tr><td>LPJ-GUESS-SIMFIRE-BLAZE</td><td>0.25</td></tr>
 <tr><td>LPJ-GUESS-SPITFIRE</td><td>−0.13</td></tr>
 <tr><td>ORCHIDEE-MICT-SPITFIRE</td><td>0.56</td></tr>
-<tr><td>SSiB4</td><td>0.44</td></tr>
+<tr><td>SSiB4</td><td>0.43 to 0.45</td></tr>
 <tr><td>VISIT</td><td>0.25</td></tr>
 </table>
-<p>The paper's code fits one line through all seven models together and repeats this 1,000 times with slightly different weights and added noise. The range is the spread of those 1,000 lines. To count the disagreement between models, we drew seven models at random, with replacement and in proportion to their weights, and averaged their trends, 20,000 times. The middle 95% ran from 0.08 to 0.36.</p>
-<p>The regional trends in the paper's Table S1 appear to be calculated the same way. We did not redo them.</p>
+<p>Where two values are given, they come from two separate calculations that handle the smoothing window slightly differently.</p>
+<p>The paper's code fits one line through all seven models together and repeats this 1,000 times with slightly different weights and added noise. The range is the spread of those 1,000 lines. To count the disagreement between models, we drew seven models at random, with replacement and in proportion to their weights, and averaged their trends. The middle 95% ran from 0.08 to 0.36. Methods made for small samples give wider ranges, from about 0.03 to 0.40 up to −0.02 to 0.47.</p>
+<p>The regional trends in the paper's Table S1 are calculated the same way. We did not redo them.</p>
+
+<h2>Changes to this entry</h2>
+<p>30 December 2026: corrected after a second review of our own work. We had said that the 15.8% figure's range does include the spread between models. It does not. We also made clear that the 0.22 is in percentage points, corrected the smoothing window, and added that stricter methods give ranges that nearly reach zero or just include it. The reach score went from 1 to 2 because the paper now has more than 100 citations. The significance is still Medium.</p>

@@ -2,7 +2,7 @@
 <p>We have not heard from the authors. We wrote to both corresponding authors on 25 November and 9 December 2026 and had no reply by 23 December. If they reply, we will add their response here.</p>
 
 <h2>What it does not change</h2>
-<p>Drought cut plant growth on both continents. The paper also says the losses built up faster over the four years in Eurasia. That holds in our test between sites (p = 0.03). Eurasian grasslands may well be more sensitive. Six sites on each continent are too few to show it for the average loss.</p>
+<p>Drought cut plant growth on both continents. The paper also says the losses built up faster over the four years in Eurasia. Our test between sites supports this (p = 0.03), though it is not clear when the changes are measured on a log scale (p = 0.2 to 0.3). Eurasian grasslands may well be more sensitive. Six sites on each continent are too few to show it for the average loss. The authors say themselves that they have one site for each type of grassland.</p>
 
 <h2>How we checked</h2>
 <p>We used the data and code the authors posted on <a href="https://doi.org/10.5281/zenodo.14004857">Zenodo</a>. The table gives the average change in plant growth at each site over the four years.</p>
@@ -18,7 +18,12 @@
 </table>
 <p>Comparing the six averages on each side gives p = 0.30 with a t-test and p = 0.24 with a rank test. Shuffling the 12 sites between the continents in every possible way gives a difference at least this large 30% of the time.</p>
 <p>The difference looks far stronger (p = 0.0007) if each of the 380 plot-by-year values is treated as separate evidence. They are not separate. Plots at the same site share the same soil, plants and weather, so the site is the right unit for comparing continents.</p>
-<p>For North America, averaging over plots and years gives a loss of 31.3%, and averaging over sites gives 31.1%. Neither is 25.2%.</p>
+<p>The result depends on one site. Without SBK, a black grama grassland at Sevilleta in New Mexico, the difference would be p = 0.04. The authors point out that their two Sevilleta sites responded much like the Eurasian ones.</p>
+<p>The authors' code tests changes over time separately for each continent. Two other models include both continents, but they are about the number of plant species, not the average loss.</p>
+<p>For North America, averaging over plots and years gives a loss of 31.3%, and averaging over sites gives 31.1%. Neither is 25.2%. We tried thousands of other combinations of sites, years and ways of averaging, and none gave 25.2% for North America while keeping 43.6% for Eurasia.</p>
 
 <h2>What would settle it</h2>
 <p>Add a test of the difference between the continents that treats the site as the unit, and explain how the 25.2% was calculated.</p>
+
+<h2>Changes to this entry</h2>
+<p>30 December 2026: corrected after a second review of our own work. We had said that the authors' code never tests the difference between the continents, but two of their models include both. We had called this a method error, which was too strong, because the paper does not claim the difference is significant. We added that the data give some support to the faster build-up of losses in Eurasia, and that our result depends on one site. The rating is unchanged.</p>

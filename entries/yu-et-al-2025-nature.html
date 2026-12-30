@@ -15,11 +15,11 @@
 <h2>What it is</h2>
 <p>A field experiment that cut rainfall at 12 grassland sites on two continents to compare how much drought reduces plant growth.</p>
 <h2>Finding</h2>
-<p>The paper cut growing-season rain at six grassland sites in Eurasia and six in North America for four years. It says plant growth fell more in Eurasia, by 43.6% against 25.2%. The authors&#x27; code models each continent on its own and never tests the difference between them. We ran that test on their data. With each site counted once, the difference could easily be chance (p = 0.30). The sites on each continent vary a great deal: one in Eurasia hardly responded, and one in North America lost more growth than any other site in the study. We also could not reproduce the 25.2%. The posted data give 31.3% for North America, while the Eurasian figure matches exactly.</p>
+<p>The paper cut growing-season rain at six grassland sites in Eurasia and six in North America for four years. It says plant growth fell more in Eurasia, by 43.6% against 25.2%. It gives no test of that difference and does not call it significant. We ran one on the authors&#x27; data. With each site counted once, six sites on each continent are too few to separate the difference from the variation between sites (p = 0.30). We also could not reproduce the 25.2%. The posted data give 31.3% for North America, while the Eurasian figure matches exactly. The data do give some support to the paper&#x27;s other point, that losses built up faster in Eurasia.</p>
 
 <table class="facts">
-<tr><th>Verdict</th><td>Method error (difference between two groups not tested)</td></tr>
-<tr><th>Significance</th><td><strong>Medium</strong> (Size 1 · Reach 2 · Consequence 1 = 4 of 6)<div class="meta" style="margin-top:4px">Basis: The headline difference is not significant when tested between sites (S1); Nature paper with about 90 citing papers and wide press coverage (R2); rerun on the authors&#x27; posted data, but the paper&#x27;s other results stand (C1)</div></td></tr>
+<tr><th>Verdict</th><td>Headline difference not tested; one figure not reproduced</td></tr>
+<tr><th>Significance</th><td><strong>Medium</strong> (Size 1 · Reach 2 · Consequence 1 = 4 of 6)<div class="meta" style="margin-top:4px">Basis: The headline difference is not shown to be more than chance, and one of its two numbers does not match the posted data (S1); Nature paper, widely cited and covered in the press (R2); the drought losses and partly the time pattern stand (C1)</div></td></tr>
 <tr><th>Outcome</th><td>Reported – no response (3 weeks)</td></tr>
 
 <tr><th>Where reported</th><td>Email to both corresponding authors, 25 Nov 2026. No reply by 23 Dec 2026<br><a href="https://doi.org/10.1038/s41586-024-08478-7">https://doi.org/10.1038/s41586-024-08478-7</a></td></tr>
@@ -29,7 +29,7 @@
 <p>We have not heard from the authors. We wrote to both corresponding authors on 25 November and 9 December 2026 and had no reply by 23 December. If they reply, we will add their response here.</p>
 
 <h2>What it does not change</h2>
-<p>Drought cut plant growth on both continents. The paper also says the losses built up faster over the four years in Eurasia. That holds in our test between sites (p = 0.03). Eurasian grasslands may well be more sensitive. Six sites on each continent are too few to show it for the average loss.</p>
+<p>Drought cut plant growth on both continents. The paper also says the losses built up faster over the four years in Eurasia. Our test between sites supports this (p = 0.03), though it is not clear when the changes are measured on a log scale (p = 0.2 to 0.3). Eurasian grasslands may well be more sensitive. Six sites on each continent are too few to show it for the average loss. The authors say themselves that they have one site for each type of grassland.</p>
 
 <h2>How we checked</h2>
 <p>We used the data and code the authors posted on <a href="https://doi.org/10.5281/zenodo.14004857">Zenodo</a>. The table gives the average change in plant growth at each site over the four years.</p>
@@ -45,10 +45,15 @@
 </table>
 <p>Comparing the six averages on each side gives p = 0.30 with a t-test and p = 0.24 with a rank test. Shuffling the 12 sites between the continents in every possible way gives a difference at least this large 30% of the time.</p>
 <p>The difference looks far stronger (p = 0.0007) if each of the 380 plot-by-year values is treated as separate evidence. They are not separate. Plots at the same site share the same soil, plants and weather, so the site is the right unit for comparing continents.</p>
-<p>For North America, averaging over plots and years gives a loss of 31.3%, and averaging over sites gives 31.1%. Neither is 25.2%.</p>
+<p>The result depends on one site. Without SBK, a black grama grassland at Sevilleta in New Mexico, the difference would be p = 0.04. The authors point out that their two Sevilleta sites responded much like the Eurasian ones.</p>
+<p>The authors' code tests changes over time separately for each continent. Two other models include both continents, but they are about the number of plant species, not the average loss.</p>
+<p>For North America, averaging over plots and years gives a loss of 31.3%, and averaging over sites gives 31.1%. Neither is 25.2%. We tried thousands of other combinations of sites, years and ways of averaging, and none gave 25.2% for North America while keeping 43.6% for Eurasia.</p>
 
 <h2>What would settle it</h2>
 <p>Add a test of the difference between the continents that treats the site as the unit, and explain how the 25.2% was calculated.</p>
+
+<h2>Changes to this entry</h2>
+<p>30 December 2026: corrected after a second review of our own work. We had said that the authors' code never tests the difference between the continents, but two of their models include both. We had called this a method error, which was too strong, because the paper does not claim the difference is significant. We added that the data give some support to the faster build-up of losses in Eurasia, and that our result depends on one site. The rating is unchanged.</p>
 
 <section id="affected" data-entry="yu-et-al-2025-nature"></section><script src="/assets/affected.js" defer></script>
 <section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=Yu%20et%20al.%202025%2C%20Nature%20%28drought%20in%20Eurasian%20and%20North%20American%20grasslands%3A%20the%20difference%20between%20the%20continents%20was%20not%20tested%29">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>

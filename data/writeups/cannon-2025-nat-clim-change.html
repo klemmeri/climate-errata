@@ -34,4 +34,7 @@
 <p>This entry is listed, and he is quoted, with his permission.</p>
 
 <h2>Reproduce</h2>
-<p>Data and functions: <a href="https://doi.org/10.5281/zenodo.14640213">Zenodo 14640213</a> (monthly GSAT anomalies for each CMIP6 model and CESM2-LE member, with the ECS weights). The conditional table bins each member's first 12-month run by the ensemble-mean forced warming (10-year smoothed) at that time, pooling thresholds 1.0–2.0 °C. Real-world forced warming: Forster et al. (2025), Indicators of Global Climate Change 2024. Our script is available on request through the register.</p>
+<p>Data and functions: <a href="https://doi.org/10.5281/zenodo.14640213">Zenodo 14640213</a> (monthly GSAT anomalies for each CMIP6 model and CESM2-LE member, with the ECS weights). The conditional table bins each member's first 12-month run by the ensemble-mean forced warming (10-year smoothed) at that time, pooling thresholds 1.0–2.0 °C. Real-world forced warming: Forster et al. (2025), Indicators of Global Climate Change 2024. Our script is below.</p>
+
+<h2 id="code">Run it yourself</h2>
+<p><a href="/data_files/cannon2025_forced_warming_test.py">cannon2025_forced_warming_test.py</a> (Python, tested 30 December 2026). It downloads the author&rsquo;s CESM2 data and rebuilds the 0.88 and the table by forced warming. A few of the bins differ from ours by one to three cases, probably because the smoothing windows are placed slightly differently.</p>

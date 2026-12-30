@@ -129,3 +129,5 @@ nav.home .cards b::after{content:"\00A0\203A"}
 nav.home .cards span{font-weight:400;font-size:14px;line-height:1.4;color:var(--fg)}
 @media(max-width:860px){nav.home .cards{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){nav.home .cards a{padding:8px 10px}nav.home .cards b{font-size:15px}nav.home .cards span{display:none}}
+
+#sofar .activity{padding:0;margin:0;background:none}

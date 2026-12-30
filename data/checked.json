@@ -1414,9 +1414,10 @@
    "cite": "Zhuang et al. 2026, AGU Advances",
    "topic": "Size and duration of extreme storms over Singapore",
    "side": "mainstream",
-   "outcome": "flagged",
-   "checked": "2026-12-22",
-   "entry": "/entries/zhuang-et-al-2026-agu-advances.html"
+   "outcome": "minor",
+   "checked": "2026-12-29",
+   "doi": "10.1029/2026AV002370",
+   "note": "The paper tests its trends on five-year windows that slide one year at a time, as if each window were separate evidence. On records with no trend, that calls 37% significant instead of 5%. But the main trend holds. We ran a proper test on the authors' public rainfall maps, and the growth in storm size was about 2.8% per decade (the paper gives 2.9%) and still significant with separate years or separate five-year blocks. A second trend, in how sharply rainfall falls off with distance, is borderline. We could not reproduce the two trends in time, so we draw no conclusion about them. This was on the register from 22 to 29 December, rated Medium, and said that the test could not show whether the trends were real. A second review rated the point Low."
   },
   {
    "cite": "Uehling & Schreck 2024, Journal of Climate",

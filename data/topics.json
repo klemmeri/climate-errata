@@ -1158,10 +1158,6 @@
    "tools/evt",
    "extreme"
   ],
-  "row:135": [
-   "trend",
-   "extreme"
-  ],
   "row:136": [
    "tc",
    "trend"
@@ -1250,6 +1246,10 @@
   ],
   "row:152": [
    "tools/bias",
+   "extreme"
+  ],
+  "paper:Zhuang et al. 2026, AGU Advances": [
+   "trend",
    "extreme"
   ]
  }

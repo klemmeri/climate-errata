@@ -1627,23 +1627,6 @@
   "sd": "2026-11-28"
  },
  {
-  "row": 137,
-  "area": "Paper",
-  "target": "Wodzicki et al. 2024, Journal of Applied Meteorology and Climatology (heat stress in the Southeast: airport wind instruments changed, and lower wind readings raise the daytime trend)",
-  "link": "https://doi.org/10.1175/JAMC-D-24-0009.1",
-  "doi": null,
-  "found": "The paper measures trends in heat stress at 39 airports in the southeastern United States from 1950 to 2023. Its measure, wet-bulb globe temperature, goes up when the wind drops. The paper says the weather records are quality controlled for instrument changes. That control catches bad values, but it does not adjust for new instruments. Airport wind sensors were replaced in the 1990s and again in the 2000s, and the readings fell by about 15% in all. We estimate that this alone adds about 0.05 to 0.07°F per decade to afternoon heat stress. At Daytona Beach, which has the paper's largest daytime trend at 0.45°F per decade, summer afternoon wind readings fell by 30%. That would account for about a third of the trend.",
-  "verdict": "Data problem (instrument changes not removed)",
-  "outcome": "Open",
-  "reported": "Emails to the authors, 30 Nov and 29 Dec 2026. The authors replied on 30 Dec 2026",
-  "date": "2026-12-22",
-  "S": 1,
-  "R": 1,
-  "C": 1,
-  "basis": "Up to about a third of the largest daytime trend, while the nighttime results stand (S1); regional paper in a specialist journal (R1); we estimated the effect for typical afternoons and did not rerun the paper's trends (C1)",
-  "sd": "2026-11-30"
- },
- {
   "row": 138,
   "area": "Paper",
   "target": "Dash et al. 2025, Journal of Atmospheric and Oceanic Technology (global sea surface warming: the table gives 0.07°C per decade, the paper's own map averages 0.13)",

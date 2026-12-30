@@ -428,10 +428,6 @@
 "title": "Wang & Tian 2025, J. Hydrometeorology (hourly evaluation of eight gridded precipitation datasets over the CONUS)"
 },
 {
-"path": "/entries/wodzicki-et-al-2024-journal-of.html",
-"title": "Wodzicki et al. 2024, Journal of Applied Meteorology and Climatology (heat stress in the Southeast: airport wind instruments changed, and lower wind readings raise the daytime trend)"
-},
-{
 "path": "/entries/wrf-python-updraft-helicity.html",
 "title": "wrf-python updraft helicity: Divides by the map factor instead of multiplying (bias 1/m²)"
 },

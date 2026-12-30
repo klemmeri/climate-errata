@@ -1431,9 +1431,10 @@
    "cite": "Wodzicki et al. 2024, Journal of Applied Meteorology and Climatology",
    "topic": "Heat stress trends in the southeastern United States",
    "side": "mainstream",
-   "outcome": "flagged",
-   "checked": "2026-12-22",
-   "entry": "/entries/wodzicki-et-al-2024-journal-of.html"
+   "outcome": "minor",
+   "checked": "2026-12-30",
+   "doi": "10.1175/JAMC-D-24-0009.1",
+   "note": "Lower wind raises daytime heat stress, and summer afternoon wind readings fell by 16 to 30% at the four airports we checked. The weather records used are checked for bad values but not adjusted for new instruments or station changes. In our rough version for Daytona Beach, holding the wind constant takes away a third or more of the daytime trend, though a clear rise remains. The size depends on the minimum wind speed used. The cause of the fall in wind is not known. If the wind really weakened, the trend is real. The paper's main point, that heat stress rose faster at night, is not affected. This was on the register from 22 to 30 December, rated Medium, and it blamed the airport sensor changes of the 1990s and 2000s. A second review showed that this mostly fails: at Daytona Beach about 60% of the fall came before those changes, and at New Orleans and Tampa about 90%. Only at Raleigh-Durham did most of it come after. The second review rated the point Low."
   },
   {
    "cite": "Dash et al. 2025, Journal of Atmospheric and Oceanic Technology",

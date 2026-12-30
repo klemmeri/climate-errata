@@ -2088,32 +2088,6 @@
   ]
  },
  {
-  "id": "wodzicki-et-al-2024-journal-of",
-  "title": "Wodzicki et al. 2024, Journal of Applied Meteorology and Climatology (heat stress in the Southeast: airport wind instruments changed, and lower wind readings raise the daytime trend)",
-  "target": "Wodzicki et al. 2024, Journal of Applied Meteorology and Climatology (heat stress in the Southeast: airport wind instruments changed, and lower wind readings raise the daytime trend)",
-  "type": "paper",
-  "status": "reported",
-  "status_label": "Reported (open)",
-  "badge": "reported",
-  "status_text": "Reported to the authors, still open",
-  "significance": "Medium",
-  "reported": "2026-11-30",
-  "updated": "2026-11-22",
-  "summary": "The paper measures trends in heat stress at 39 airports in the southeastern United States from 1950 to 2023. Its measure, wet-bulb globe temperature, goes up when the wind drops. The paper says the weather records are quality controlled for instrument changes. That control catches bad values, but it does not adjust for new instruments. Airport wind sensors were replaced in the 1990s and again in the 2000s, and the readings fell by about 15% in all. We estimate that this alone adds about 0.05 to 0.07°F per decade to afternoon heat stress. At Daytona Beach, which has the paper's largest daytime trend at 0.45°F per decade, summer afternoon wind readings fell by 30%. That would account for about a third of the trend.",
-  "verdict": "Data problem (instrument changes not removed)",
-  "about": "A paper on how summer heat stress has changed since 1950 in the southeastern United States, by day and by night.",
-  "dispute": "",
-  "fixed": "",
-  "target_doi": "",
-  "dois": [
-   "10.1175/jamc-d-24-0009.1"
-  ],
-  "topics": [
-   "extreme",
-   "temp"
-  ]
- },
- {
   "id": "dash-et-al-2025-journal-of",
   "title": "Dash et al. 2025, Journal of Atmospheric and Oceanic Technology (global sea surface warming: the table gives 0.07°C per decade, the paper's own map averages 0.13)",
   "target": "Dash et al. 2025, Journal of Atmospheric and Oceanic Technology (global sea surface warming: the table gives 0.07°C per decade, the paper's own map averages 0.13)",

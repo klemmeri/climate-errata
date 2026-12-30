@@ -1162,10 +1162,6 @@
    "tc",
    "trend"
   ],
-  "row:137": [
-   "extreme",
-   "temp"
-  ],
   "row:138": [
    "ocean",
    "trend"
@@ -1251,6 +1247,10 @@
   "paper:Samara et al. 2026, Journal of Climate": [
    "land",
    "precip"
+  ],
+  "paper:Wodzicki et al. 2024, Journal of Applied Meteorology and Climatology": [
+   "extreme",
+   "temp"
   ]
  }
 }

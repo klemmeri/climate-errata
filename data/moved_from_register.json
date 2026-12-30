@@ -216,5 +216,22 @@
   "C": 1,
   "basis": "Reviewed again 30 Dec 2026: the drying the paper reports in southern Australia probably stands with one fewer record (S0); recent paper in a leading specialist journal (R1); one of its five records has a known rainfall fault there, but the agreement was not recounted (C1)",
   "sd": "2026-12-01"
+ },
+ {
+  "row": 137,
+  "area": "Paper",
+  "target": "Wodzicki et al. 2024, Journal of Applied Meteorology and Climatology (heat stress in the Southeast: airport wind instruments changed, and lower wind readings raise the daytime trend)",
+  "link": "https://doi.org/10.1175/JAMC-D-24-0009.1",
+  "doi": null,
+  "found": "The paper measures trends in heat stress at 39 airports in the southeastern United States from 1950 to 2023. Its measure, wet-bulb globe temperature, goes up when the wind drops. The paper says the weather records are quality controlled for instrument changes. That control catches bad values, but it does not adjust for new instruments. Airport wind sensors were replaced in the 1990s and again in the 2000s, and the readings fell by about 15% in all. We estimate that this alone adds about 0.05 to 0.07°F per decade to afternoon heat stress. At Daytona Beach, which has the paper's largest daytime trend at 0.45°F per decade, summer afternoon wind readings fell by 30%. That would account for about a third of the trend.",
+  "verdict": "Data problem (instrument changes not removed)",
+  "outcome": "Open",
+  "reported": "Emails to the authors, 30 Nov and 29 Dec 2026. The authors replied on 30 Dec 2026",
+  "date": "2026-12-22",
+  "S": 1,
+  "R": 1,
+  "C": 0,
+  "basis": "Reviewed again 30 Dec 2026: falling wind readings account for a third or more of the largest daytime trend (S1); regional paper in a specialist journal (R1); most of the fall came before the sensor changes we blamed, so we have not shown an error, and the nighttime results stand (C0)",
+  "sd": "2026-11-30"
  }
 ]

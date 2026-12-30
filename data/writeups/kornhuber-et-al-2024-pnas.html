@@ -2,19 +2,29 @@
 <p>We have not heard from the authors. We wrote to the corresponding author on 22 November 2026 and had no reply by 21 December. That message may not have arrived, so we wrote again from a different address on 29 December. If they reply, we will add their response here.</p>
 
 <h2>What it does not change</h2>
-<p>The observed trends in the hotspots are not in question. The paper also compares the total land area with strong trends in the observations and the models, and finds about four times as much in the observations. That comparison does not pick regions, so this problem does not touch it. It does compare one record with a pool of runs, so it would help to see how much the area varies from run to run.</p>
-<p>The paper lists eight hotspots. If that is more than chance would give, it is evidence in itself, but we did not find a test of it in the paper.</p>
+<p>The observed trends in the hotspots are not in question. The paper also says that the uncertainty ranges on the observed trends overlap the spread of the models.</p>
+<p>The paper has a second comparison that does not pick regions, so this problem does not touch it. It finds about four times as much land with strong trends in ERA5 as in the models. That is a small share of the land in both, and it compares one record with a pool of runs, so it would help to see how much the area varies from run to run. A larger share of ERA5's rising trends is also significant than in the models.</p>
 
 <h2>How we checked</h2>
-<p>For each region we drew 50 trends from the same normal distribution, one standing for the observations and 49 for the model runs. We kept the regions where the observed trend was positive and significant (above 1.96 standard deviations), and counted how often it beat all 49 runs. We ran 400,000 regions for each case and repeated the calculation on 21 December 2026.</p>
+<p>The figures stored with the authors' code hold the trend of each of the 49 runs in each hotspot. We read those values off the figures. For each hotspot we asked how often a model run would pass the paper's test of significance, and how often a run that passed would lie above all the others. We did this with the plotted runs themselves and with made-up runs that have the same average and spread. We kept the regions fixed. We did not pick new ones for each run.</p>
 <table class="data">
-<tr><th>Underlying trend</th><th>Average rank among the runs</th><th>Above all 49 runs</th></tr>
-<tr><td>None</td><td>99%</td><td>57%</td></tr>
-<tr><td>0.5 standard deviations</td><td>96%</td><td>27%</td></tr>
-<tr><td>1 standard deviation</td><td>92%</td><td>12%</td></tr>
-<tr><td>Any, region picked in advance</td><td></td><td>2%</td></tr>
+<tr><th>Hotspot</th><th>Runs above ERA5, of 49</th><th>Chance of topping every run, once selected</th></tr>
+<tr><td>Northwestern Europe</td><td>1</td><td>6%</td></tr>
+<tr><td>Central China</td><td>2</td><td>25%</td></tr>
+<tr><td>Southern South America</td><td>1, almost tied</td><td>7%</td></tr>
+<tr><td>Arabian Peninsula</td><td>0</td><td>10%</td></tr>
+<tr><td>Eastern Australia</td><td>3</td><td>33%</td></tr>
+<tr><td>Japan and Korea</td><td>1</td><td>50%</td></tr>
+<tr><td>High Arctic</td><td>0</td><td>50%</td></tr>
+<tr><td>Northwestern Canada</td><td>1</td><td>25%</td></tr>
 </table>
+<p>Together that predicts about two of the eight above every run, with about a one in three chance of three or more. How far above the models a region lies also matters. In the High Arctic, a gap as large as ERA5's would turn up in only about 0.3% of selected runs. For northwestern Europe it is about 3%, and for the other six it is between 8% and 71%. In JRA-55, no hotspot lies above every run.</p>
+<p>A simpler simulation shows how the effect works. We drew 50 trends from one normal distribution, one for the observations and 49 for the runs, and kept only the significant ones. With no underlying trend, the observations beat all 49 runs 57% of the time. With an underlying trend of 0.5 or 1 standard deviation, it was 27% or 12%. For a region picked in advance it is 2%. The paper's own values fit the smaller numbers better.</p>
 <p>The paper also asks that the trend be positive in JRA-55 and in all the reanalyses after 1980. This does not remove the effect, because those records describe the same weather as ERA5.</p>
+<p>We could not open the paper's supplement for this review, and the main text doesn't say how the outlines of the regions were first drawn.</p>
 
 <h2>What would settle it</h2>
 <p>Treat each model run in turn as if it were the observations, pick its hotspots by the paper's rules, and see how often they fall outside the other 48.</p>
+
+<h2>Changes to this entry</h2>
+<p>30 December 2026: corrected after a second review of our own work. We had led with the 57%, which is the most extreme case and does not fit the paper's values. We now use the run values plotted in the paper. We added that three of the eight hotspots are said to lie above every run, that the High Arctic stands out even after allowing for the selection, and that the paper states its selection rule and the overlap with the models. The rating is unchanged.</p>

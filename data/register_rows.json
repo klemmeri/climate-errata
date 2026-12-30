@@ -1752,7 +1752,7 @@
   "found": "The National Weather Service is replacing the temperature sensors at its automated airport stations, about 880 of them on its own list. When the new sensor goes in, the airport's reported temperature drops by about half a degree Celsius (0.48 °C, or 0.9 °F) compared with the nearest climate reference station. We measured this at 285 airports, using the Weather Service's own installation dates. Airports still waiting for the new sensor barely changed over the same months. The replacement was announced, but we found no public notice that it shifts the readings. The old sensors may have read too warm and the new ones may be right. We can't tell which. Either way, temperatures from before and after the change at these airports can't be compared directly.",
   "verdict": "Real step (change of instrument)",
   "outcome": "Reported – no response (3 weeks)",
-  "reported": "Email to the NWS ASOS program office, 22 Nov 2026. No reply by 23 Dec 2026",
+  "reported": "Emails to the NWS ASOS program office, 22 Nov, 2 Dec and 29 Dec 2026. No reply by 23 Dec 2026",
   "date": "2026-12-23",
   "link": null,
   "doi": null,

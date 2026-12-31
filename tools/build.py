@@ -109,7 +109,7 @@ def respond_box(target):
 
 entries, seen = [], set()
 for r in rows:
-    sid = slug(r["target"])
+    sid = r.get("slug") or slug(r["target"])
     while sid in seen:
         sid += "-2"
     seen.add(sid)

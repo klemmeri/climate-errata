@@ -1,5 +1,5 @@
 <h2>Summary</h2>
-<p>Zeng et al. (2019, <i>Nature Climate Change</i> 9:979) reported a global decline in land wind speeds ("stilling") that reversed around 2010. Two documented US equipment changes (see the <a href="/entries/asos-wind-sensors.html">ASOS wind sensors entry</a>) sit inside their station record. Removing only these steps erases most of the North American decline and about 30% of the global 1978–2010 decline. The post-2010 rise is not caused by the steps, though it is smaller over a longer window.</p>
+<p>Zeng et al. (2019, <i>Nature Climate Change</i> 9:979) reported that a long decline in land wind speeds ("stilling") reversed around 2010. <b>The reversal, the paper's main finding, holds up.</b> The size of the decline before it does not. Two documented US equipment changes (see the <a href="/entries/asos-wind-sensors.html">ASOS wind sensors entry</a>) sit inside the station record. Removing them erases most of the North American decline and about 30% of the global 1978–2010 decline.</p>
 
 <h2>What we found</h2>
 <p>We replicated the paper's method (GSOD stations complete for 1978–2017, annual station means, one-break piecewise regression). The replication reproduces the published numbers closely: 1,257 stations, turning point 2010, −0.088 m/s per decade over 1978–2010.</p>
@@ -7,14 +7,16 @@
 <tr><th>Series</th><th>Turning point</th><th>Before</th><th>After</th></tr>
 <tr><td>North America, clean subset, raw</td><td>2012</td><td>−3.6 %/decade</td><td>+7.9 %/decade</td></tr>
 <tr><td>Same, both US steps removed</td><td>2012</td><td><b>+0.3 %/decade</b></td><td>+8.2 %/decade</td></tr>
-<tr><td>Global, raw</td><td>2010</td><td>−2.7 %/decade</td><td></td></tr>
-<tr><td>Global, US steps removed</td><td>2006</td><td><b>−1.9 %/decade</b></td><td></td></tr>
+<tr><td>Global, raw</td><td>2010</td><td>−2.7 %/decade*</td><td></td></tr>
+<tr><td>Global, US steps removed</td><td>2006*</td><td>−1.9 %/decade*</td><td></td></tr>
 </table>
+<p>*The global figures are straight-line trends for 1978–2010. The best-fitting turning point moves to 2006, but any year from 2006 to 2010 fits almost as well. The cut in the global decline is about 30% (22–41%), and could be closer to half if stations with no known commissioning date are corrected too.</p>
 <ul>
-<li>A natural control supports the result: 41 US stations outside the NWS/FAA program (mostly military) show −0.5% per decade for 1978–2009, against −4.6% for the NWS/FAA ASOS stations.</li>
-<li>Extended to 2025, the North American rise after the turning point is about +2% per decade rather than +8%: much of the published reversal slope comes from a short window starting at the trough years 2010–12.</li>
-<li>The paper's homogeneity checks (a check that automation does not affect the result, and dropping stations with Pettitt change points) cannot remove two staggered steps of 6–9%, and the automation flag misses the 2005–09 sensor swap at stations that were already automated.</li>
-<li>Monerie et al. (2026, <i>Climate Dynamics</i>) use HadISD. In a HadISD-based hemispheric design like theirs, removing the two steps cuts the North American 1980–2010 decline by about 64% and the Northern Hemisphere decline by about 24% (a lower bound). Their main conclusion, a hemispheric decline, survives.</li>
+<li><b>The recovery looks stronger, not weaker.</b> In the raw data, global wind in 2017 had made up 58% of the loss since 1978–82. With the steps removed, it had made up about 90%.</li>
+<li>US stations outside the NWS/FAA program (mostly military) show −0.6% per decade for 1978–2009, against −4.6% for the NWS/FAA stations. This supports the 1990s step. It does not test the 2005–09 sensor swap, because these stations also fell sharply from 2000 to 2010.</li>
+<li>Extended to 2024, the North American rise after the turning point is about +2% per decade rather than +8%. Much of the slope up to 2017 comes from a short window that starts in the calmest years.</li>
+<li>The paper checked that automation did not affect the result, and dropped stations with sudden shifts found by a Pettitt test. The automation check would not show the 2005–09 sensor swap at stations that were already automated. The paper gives too little detail on the Pettitt test for us to repeat it, and results differ a lot with how it is applied.</li>
+<li><b>Monerie et al. (2026, <i>Climate Dynamics</i>)</b> use HadISD, which carries the same US steps. Their main conclusion, a decline across the Northern Hemisphere, survives, and we do not list it as an error. In a design like theirs, removing the steps cuts the North American 1980–2010 decline by about 64% and the hemispheric decline by roughly 13–24%, depending on the stations used elsewhere.</li>
 </ul>
 
 <h2>What it does not show</h2>
@@ -24,4 +26,5 @@
 <p>Preprint (Sections 4.6–4.7), code and derived data: <a href="https://doi.org/10.5281/zenodo.24357793">doi:10.5281/zenodo.24357793</a>.</p>
 
 <h2>Changes to this entry</h2>
+<p>31 December 2026: corrected after a second review. We had not said that the paper's main finding, the reversal, holds up and looks stronger with the steps removed. We also relied too much on the military stations as a control, called 24% a lower bound when it was not, and mixed two kinds of trend in one table. Monerie et al. (2026) no longer appears in the title, because its conclusion survives. The rating went from High (6) to Medium (4).</p>
 <p>28 November 2026: the description of the paper's homogeneity checks was revised to match the paper (a check that automation does not affect the result, and dropping stations with Pettitt change points), where it had said “a single Pettitt test per station”. The finding is unchanged.</p>

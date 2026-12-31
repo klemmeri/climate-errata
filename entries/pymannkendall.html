@@ -19,14 +19,14 @@
 
 <table class="facts">
 <tr><th>Verdict</th><td>Real error</td></tr>
-<tr><th>Significance</th><td><strong>High</strong> (Size 2 · Reach 2 · Consequence 2 = 6 of 6)<div class="meta" style="margin-top:4px">Basis: 47% false-positive rate vs nominal 5% (S); ~17 high-impact papers and very widely downloaded (R); German Bight paper rerun 55%-&gt;23% (C)</div></td></tr>
+<tr><th>Significance</th><td><strong>High</strong> (Size 2 · Reach 2 · Consequence 1 = 5 of 6)<div class="meta" style="margin-top:4px">Basis: About 47% false alarms against a nominal 5% (S); widely used package, about 17 published analyses appear to rest on the default (R); one study rerun, its significant area fell from 55% to 24–25% but its main conclusion held (C)</div></td></tr>
 <tr><th>Outcome</th><td>Open</td></tr>
 
 <tr><th>Where reported</th><td>GitHub #41 + Zenodo preprint<br><a href="https://github.com/mmhs013/pyMannKendall/issues/41">https://github.com/mmhs013/pyMannKendall/issues/41</a><br>Our write-up on Zenodo (latest version): <a href="https://doi.org/10.5281/zenodo.24015742">doi:10.5281/zenodo.24015742</a></td></tr>
 <tr><th>Date</th><td>2026-11-06</td></tr>
 </table>
 <h2>Summary</h2>
-<p>The Yue–Wang modified Mann–Kendall trend test is meant to correct for autocorrelation. In pyMannKendall (<code>yue_wang_modification_test</code> with its default <code>lag=None</code>) and in R's modifiedmk (<code>mmky()</code>), it uses the sample autocorrelation at every lag with no screening. That shrinks the variance instead of correcting it: <b>about 47% of pure-noise series are declared to have a significant trend at the 5% level.</b></p>
+<p>The Yue–Wang modified Mann–Kendall trend test is meant to correct for autocorrelation. In pyMannKendall (<code>yue_wang_modification_test</code> with its default <code>lag=None</code>) and in R's modifiedmk (<code>mmky()</code>), it uses the sample autocorrelation at every lag with no screening. That usually shrinks the variance instead of correcting it: <b>about 47% of pure-noise series are declared to have a significant trend at the 5% level.</b></p>
 
 <h2>What we found</h2>
 <ul>
@@ -44,23 +44,25 @@
 <ul>
 <li>Larger samples do not help, and at p &lt; 0.001 a quarter of white-noise series are still "significant".</li>
 <li>The Sen slope itself is unaffected; only the variance, p-values and significance labels change.</li>
-<li>pyMannKendall's <code>lag=1</code> option keeps only the lag-1 term and behaves far better (6–7%).</li>
+<li>pyMannKendall's <code>lag=1</code> option keeps only the lag-1 term. It gives about 6–7% false alarms when the series is long (100 values or more) and only weakly autocorrelated. It gives about 10% with 20 values, 14–15% at φ = 0.6, and <b>about 45% at φ = 0.9</b> (n = 100).</li>
 </ul>
 
 <h2>Prior work</h2>
-<p>The problem is not wholly new: O'Brien et al. (2021, <i>Water Resources Research</i>) reported "unacceptably high" type I errors for the all-lags form, and Militino et al. (2020, <i>Remote Sensing</i>) found a mean type I error of 0.49. What is new here is the exact algebraic diagnosis, the defaults in the two most-used packages, and a rerun of a published study.</p>
+<p>The problem is not wholly new: O'Brien et al. (2021, <i>Water Resources Research</i>) reported "unacceptably high" type I errors for the all-lags form, and Militino et al. (2020, <i>Remote Sensing</i>) found a mean type I error of 0.49. What is new here is the exact algebraic diagnosis, the defaults in two widely used packages, and a rerun of a published study.</p>
 
 <h2>Why it matters</h2>
-<p>Both packages are widely used for hydrological and climate trend studies. In a rerun of a published German Bight sea-surface-temperature trend study, the share of grid cells with a significant decline fell from 55% to 23–25% under calibrated tests, and to 14–18% after field-significance control. The main offshore decline holds.</p>
+<p>Both packages are widely used for hydrological and climate trend studies. We reran a published study of chlorophyll trends in the German Bight, using the authors' public lower-resolution data. The share of grid cells with a significant decline fell from 55% to 24–25% with <code>lag=1</code> or the Hamed–Rao test, and to 15–18% after allowing for testing many cells at once. With no correction at all it was 30%. The main offshore decline holds.</p>
 
 <h2>Response</h2>
-<p>Reported as <a href="https://github.com/mmhs013/pyMannKendall/issues/41">pyMannKendall #41</a> and <a href="https://github.com/patakamuri/modifiedmk/issues/4">modifiedmk #4</a> on 6 November 2026. The modifiedmk maintainer asked for a pull request, which adds a lag limit and documents the type I error (PR #5). No pyMannKendall response yet.</p>
+<p>Reported as <a href="https://github.com/mmhs013/pyMannKendall/issues/41">pyMannKendall #41</a> and <a href="https://github.com/patakamuri/modifiedmk/issues/4">modifiedmk #4</a> on 6 November 2026. The modifiedmk maintainer asked for a pull request, which adds a lag limit and documents the type I error (PR #5). On pyMannKendall #41, a contributor confirmed the problem on 29 November and proposed making <code>lag=1</code> the default (PR #42). As of 31 December neither fix has been merged, so both packages still use every lag by default.</p>
 
 <h2>What users can do</h2>
-<p>Use <code>lag=1</code>, an AR(1)-based correction, or a block bootstrap instead of the all-lags default, and recheck significance in published results that used it.</p>
+<p>Don't use the all-lags default. <code>lag=1</code> is good enough only when autocorrelation is weak. With stronger autocorrelation, use the AR(1) form (<code>mmky1lag()</code> in R), pre-whitening (which can miss some real trends) or a block bootstrap. None of these is reliable for a short, strongly autocorrelated series: with 20 values at φ = 0.9, all of them gave 14% false alarms or more. Avoid trend-free pre-whitening, which gave 13–17% at φ = 0.3 and far more above that. The current release of <code>mmky()</code> has no lag option. Recheck significance in published results that used the default.</p>
 
 <h2>Reproduce</h2>
 <p>Preprint: <a href="https://doi.org/10.5281/zenodo.24015743">doi:10.5281/zenodo.24015743</a>. Code: <a href="https://doi.org/10.5281/zenodo.23987225">doi:10.5281/zenodo.23987225</a>.</p>
+<h2>Changes to this entry</h2>
+<p>31 December 2026: corrected after a second review. We had told users to switch to <code>lag=1</code> without saying that it fails when autocorrelation is strong. We had also said the German Bight study was about sea surface temperature. It is about chlorophyll. We added the November confirmation and proposed fix, and lowered the consequence score from 2 to 1, because the one study we reran kept its main conclusion. The main finding is unchanged.</p>
 
 <section id="affected" data-entry="pymannkendall"></section><script src="/assets/affected.js" defer></script>
 <section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=pyMannKendall%20%28Python%29">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>

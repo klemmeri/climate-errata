@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head><link rel="canonical" href="https://climateerrata.org/entries/noaa-hourly-precipitation-dataset.html">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>NOAA hourly precipitation dataset (HPD): Step at the 2012 digital upgrade (~+9–10% in hourly maxima) — Climate Errata</title>
-<meta name="description" content="Published as a preprint. Step at the 2012 digital upgrade (~+9–10% in hourly maxima)">
+<title>NOAA hourly precipitation dataset (HPD): Step at the 2005–2014 digital upgrade, mostly 2010–2013 (about +9–10% in hourly maxima) — Climate Errata</title>
+<meta name="description" content="Published as a preprint. Step at the 2005–2014 digital upgrade, mostly 2010–2013 (about +9–10% in hourly maxima)">
 <link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
 <body>
 <header class="site"><div class="banner"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><path d="M7 27 L13 22 L18 25 L24 15 L29 18 L34 10" fill="none" stroke="#7cc4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 31 L34 31" stroke="currentColor" stroke-opacity=".35" stroke-width="1.6"/><circle cx="24" cy="15" r="5.2" fill="none" stroke="#f4c26b" stroke-width="2.4"/><path d="M27.8 18.8 L31.5 22.5" stroke="#f4c26b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="bt"><span class="bn">Climate Errata</span><span class="tag">Independent, reproducible checks of weather, climate and environmental papers, datasets and code</span><span class="sub">Every finding is tested, sent to the authors or producers first, and recorded openly<span class="by"> · Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, University of Oklahoma</span></span></span></a></div></div>
@@ -15,24 +15,24 @@
 <h2>What it is</h2>
 <p>NOAA&#x27;s Hourly Precipitation Data (HPD) is the US archive of hourly rain-gauge totals from about 2,000 stations, used to study short-duration extreme rainfall and design storms (for example NOAA Atlas 14/15).</p>
 <h2>Finding</h2>
-<p>Step at the 2012 digital upgrade (~+9–10% in hourly maxima)</p>
+<p>Step at the 2005–2014 digital upgrade, mostly 2010–2013 (about +9–10% in hourly maxima)</p>
 
 <table class="facts">
-<tr><th>Verdict</th><td>Real error (instrument step)</td></tr>
-<tr><th>Significance</th><td><strong>High</strong> (Size 2 · Reach 2 · Consequence 1 = 5 of 6)<div class="meta" style="margin-top:4px">Basis: +9-10% step in hourly maxima, larger than trend signal (S); NOAA HPD feeds Atlas 15 (R); exposure traced, not fully rerun (C)</div></td></tr>
+<tr><th>Verdict</th><td>Real inhomogeneity (change of recording system)</td></tr>
+<tr><th>Significance</th><td><strong>High</strong> (Size 2 · Reach 2 · Consequence 1 = 5 of 6)<div class="meta" style="margin-top:4px">Basis: +9–10% step in hourly maxima, larger than trend signal (S); standard US hourly gauge record, widely used (R); exposure traced, not fully rerun (C)</div></td></tr>
 <tr><th>Outcome</th><td>Published</td></tr>
 
 <tr><th>Where reported</th><td>Zenodo preprint<br>Our write-up on Zenodo (latest version): <a href="https://doi.org/10.5281/zenodo.24327949">doi:10.5281/zenodo.24327949</a></td></tr>
 <tr><th>Date</th><td>2026-11-17</td></tr>
 </table>
 <h2>Summary</h2>
-<p>NCEI's COOP Hourly Precipitation Data (HPD v2) comes from Fischer &amp; Porter weighing gauges that were converted from punched-tape recorders to digital loggers, mostly in 2012. At each station's conversion, hourly maxima jump by about 9–10% relative to the co-located daily gauge, which shows no change. The step is not flagged in the dataset, and it is as large as the trends that sub-daily studies report.</p>
+<p>NCEI's COOP Hourly Precipitation Data (HPD v2) comes from Fischer &amp; Porter weighing gauges that were converted from punched-tape recorders to digital loggers, mostly in 2010–2013. At the conversion, hourly maxima jump by about 9–10% relative to the co-located daily gauge, which shows no comparable step. A second review, with its own code and 835 stations across the country, got +9.5% (7.4 to 11.7%). The step is as large as the trends that sub-daily studies report. NCEI documents the change of recorder and gives each hour a source flag, but we found no NCEI assessment of what the change does to long records. We have not established the cause.</p>
 
 <h2>What we found</h2>
 <ul>
-<li>The conversion date of each station can be read from HPD's own source flags. Of the stations converted, 123 switched in 2012; the digital share of station-hours rises from 7% (2007) to 89% (2013).</li>
+<li>The conversion date of each station can be read from HPD's own source flags. The table and the shares here are for stations in 11 western states. Of the 170 there, 123 switched in 2012, and the digital share of station-hours rises from 7% (2007) to 89% (2013).</li>
 <li>Legacy values are mostly whole tenths of an inch; digital values are in hundredths.</li>
-<li>Step at the switch (±6 years, station fixed effects, against co-located GHCN-Daily totals at 114 stations):</li>
+<li>Step at the switch (±6 years, station fixed effects, against co-located GHCN-Daily totals at 114 western stations):</li>
 </ul>
 <table class="data">
 <tr><th>Series</th><th>Step at conversion</th><th>p</th></tr>
@@ -41,10 +41,12 @@
 <tr><td>Same, with legacy-resolution emulation (cumulative 0.1 in)</td><td><b>+9.9%</b></td><td>0.008</td></tr>
 <tr><td>HPD maximum daily sum ÷ GHCN max day</td><td>+5.3%</td><td>0.006</td></tr>
 </table>
+<p><b>How sure is the size?</b> It depends on the method. Allowing for changes shared by all stations in a year, the second review got +6.5% (2.8 to 10.3%). Dates chosen at random within the old or new years showed no step.</p>
+<p><b>Totals behave differently.</b> About 200 stations converted by 2008. Their totals ran about 30% above the daily gauges from 2006 to 2009, then came back to about 2% above by 2013–14. A single adjustment at the conversion date is wrong for totals at those stations.</p>
 <p>The preprint also reports the step in the 15-minute data and its effect on the frequency of heavy hours.</p>
 
 <h2>Who is affected</h2>
-<p>Any analysis that uses HPD hourly or 15-minute data across the conversion years: sub-daily trend and scaling studies, non-stationary intensity–duration–frequency work, and NOAA Atlas 15. How much a study is affected depends on how it handles resolution: coarsening each hour to 0.1 in can hide the step, while native or cumulative resolution keeps it.</p>
+<p>Any analysis that uses HPD hourly or 15-minute data across the conversion years: sub-daily trend and scaling studies, non-stationary intensity–duration–frequency work, and possibly NOAA Atlas 15, depending on how it combines these records. How much a study is affected depends on how it handles resolution: coarsening each hour to 0.1 in reduces or hides the step, while native or cumulative resolution keeps it.</p>
 
 <h2>Response</h2>
 <p>The NOAA Atlas 15 team has replied, and we are still discussing it with them. The preprint has been revised once at an author's request (version 3 corrects how one paper's data screening is described).</p>
@@ -54,6 +56,9 @@
 
 <h2>Reproduce</h2>
 <p>Preprint and code: <a href="https://doi.org/10.5281/zenodo.24406978">doi:10.5281/zenodo.24406978</a> (version 3; all versions: <a href="https://doi.org/10.5281/zenodo.24327949">10.5281/zenodo.24327949</a>). Data: HPD v2 from NCEI (<a href="https://doi.org/10.25921/p7j8-2170">doi:10.25921/p7j8-2170</a>) and GHCN-Daily.</p>
+
+<h2>Changes to this entry</h2>
+<p>31 December 2026: corrected after a second review. The table covers only western stations, and we had not said so. We had said the step is not flagged, which was unfair to NCEI: each hour carries a source flag and the change of recorder is documented. We added the national result, the uncertainty, and a separate problem with totals at the stations that converted first. The main finding and the rating are unchanged.</p>
 
 <section id="affected" data-entry="noaa-hourly-precipitation-dataset"></section><script src="/assets/affected.js" defer></script>
 <section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=NOAA%20hourly%20precipitation%20dataset%20%28HPD%29">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>

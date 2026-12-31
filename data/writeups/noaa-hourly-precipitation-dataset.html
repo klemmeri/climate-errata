@@ -1,11 +1,11 @@
 <h2>Summary</h2>
-<p>NCEI's COOP Hourly Precipitation Data (HPD v2) comes from Fischer &amp; Porter weighing gauges that were converted from punched-tape recorders to digital loggers, mostly in 2012. At each station's conversion, hourly maxima jump by about 9–10% relative to the co-located daily gauge, which shows no change. The step is not flagged in the dataset, and it is as large as the trends that sub-daily studies report.</p>
+<p>NCEI's COOP Hourly Precipitation Data (HPD v2) comes from Fischer &amp; Porter weighing gauges that were converted from punched-tape recorders to digital loggers, mostly in 2010–2013. At the conversion, hourly maxima jump by about 9–10% relative to the co-located daily gauge, which shows no comparable step. A second review, with its own code and 835 stations across the country, got +9.5% (7.4 to 11.7%). The step is as large as the trends that sub-daily studies report. NCEI documents the change of recorder and gives each hour a source flag, but we found no NCEI assessment of what the change does to long records. We have not established the cause.</p>
 
 <h2>What we found</h2>
 <ul>
-<li>The conversion date of each station can be read from HPD's own source flags. Of the stations converted, 123 switched in 2012; the digital share of station-hours rises from 7% (2007) to 89% (2013).</li>
+<li>The conversion date of each station can be read from HPD's own source flags. The table and the shares here are for stations in 11 western states. Of the 170 there, 123 switched in 2012, and the digital share of station-hours rises from 7% (2007) to 89% (2013).</li>
 <li>Legacy values are mostly whole tenths of an inch; digital values are in hundredths.</li>
-<li>Step at the switch (±6 years, station fixed effects, against co-located GHCN-Daily totals at 114 stations):</li>
+<li>Step at the switch (±6 years, station fixed effects, against co-located GHCN-Daily totals at 114 western stations):</li>
 </ul>
 <table class="data">
 <tr><th>Series</th><th>Step at conversion</th><th>p</th></tr>
@@ -14,10 +14,12 @@
 <tr><td>Same, with legacy-resolution emulation (cumulative 0.1 in)</td><td><b>+9.9%</b></td><td>0.008</td></tr>
 <tr><td>HPD maximum daily sum ÷ GHCN max day</td><td>+5.3%</td><td>0.006</td></tr>
 </table>
+<p><b>How sure is the size?</b> It depends on the method. Allowing for changes shared by all stations in a year, the second review got +6.5% (2.8 to 10.3%). Dates chosen at random within the old or new years showed no step.</p>
+<p><b>Totals behave differently.</b> About 200 stations converted by 2008. Their totals ran about 30% above the daily gauges from 2006 to 2009, then came back to about 2% above by 2013–14. A single adjustment at the conversion date is wrong for totals at those stations.</p>
 <p>The preprint also reports the step in the 15-minute data and its effect on the frequency of heavy hours.</p>
 
 <h2>Who is affected</h2>
-<p>Any analysis that uses HPD hourly or 15-minute data across the conversion years: sub-daily trend and scaling studies, non-stationary intensity–duration–frequency work, and NOAA Atlas 15. How much a study is affected depends on how it handles resolution: coarsening each hour to 0.1 in can hide the step, while native or cumulative resolution keeps it.</p>
+<p>Any analysis that uses HPD hourly or 15-minute data across the conversion years: sub-daily trend and scaling studies, non-stationary intensity–duration–frequency work, and possibly NOAA Atlas 15, depending on how it combines these records. How much a study is affected depends on how it handles resolution: coarsening each hour to 0.1 in reduces or hides the step, while native or cumulative resolution keeps it.</p>
 
 <h2>Response</h2>
 <p>The NOAA Atlas 15 team has replied, and we are still discussing it with them. The preprint has been revised once at an author's request (version 3 corrects how one paper's data screening is described).</p>
@@ -27,3 +29,6 @@
 
 <h2>Reproduce</h2>
 <p>Preprint and code: <a href="https://doi.org/10.5281/zenodo.24406978">doi:10.5281/zenodo.24406978</a> (version 3; all versions: <a href="https://doi.org/10.5281/zenodo.24327949">10.5281/zenodo.24327949</a>). Data: HPD v2 from NCEI (<a href="https://doi.org/10.25921/p7j8-2170">doi:10.25921/p7j8-2170</a>) and GHCN-Daily.</p>
+
+<h2>Changes to this entry</h2>
+<p>31 December 2026: corrected after a second review. The table covers only western stations, and we had not said so. We had said the step is not flagged, which was unfair to NCEI: each hour carries a source flag and the change of recorder is documented. We added the national result, the uncertainty, and a separate problem with totals at the stations that converted first. The main finding and the rating are unchanged.</p>

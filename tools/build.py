@@ -237,6 +237,15 @@ def _tab(t):
     row = lambda c, r: "<tr>" + "".join(f"<{c}>{e(x)}</{c}>" for x in r) + "</tr>"
     return (f'<div class="tablewrap"><table class="data"><caption>{e(t["caption"])}</caption>' + row("th", t["head"])
             + "".join(row("td", r) for r in t["rows"]) + "</table></div>")
+_ids = {}
+def _anchor(p):
+    """Stable link target for an item on What we checked, e.g. checked.html#zhuang-et-al-2026-agu-advances."""
+    if id(p) not in _ids:
+        k = "-".join(re.sub(r"[^a-z0-9]+", "-", p["cite"].lower()).strip("-").split("-")[:7]); n = 2; base = k
+        while k in _ids.values():
+            k = f"{base}-{n}"; n += 1
+        _ids[id(p)] = k
+    return _ids[id(p)]
 def _li(p):
     link = f'<a href="https://doi.org/{e(p["doi"])}">{e(p["cite"])}</a>' if p.get("doi") else (f'<a href="{e(p["entry"])}">{e(p["cite"])}</a>' if p.get("entry") else e(p["cite"]))
     rep = p.get("reporting")
@@ -244,7 +253,7 @@ def _li(p):
     if rep:
         reps = (f' <span class="rep rep-{e(rep["verdict"])}"><strong>How it was reported: {REP[rep["verdict"]]}.</strong>'
                 f'{(" " + e(rep["note"])) if rep.get("note") else ""}</span>')
-    return (f'<li>{link}: {e(p["topic"])}. <strong>{OUT[p["outcome"]]}</strong>'
+    return (f'<li{f' id="{_anchor(p)}"' if "cite" in p and p["outcome"] != "flagged" else ""}>{link}: {e(p["topic"])}. <strong>{OUT[p["outcome"]]}</strong>'
             f'{(". " + e(p["note"])) if p.get("note") else ""}{(' <a href="' + e(p["link"][1]) + '">' + e(p["link"][0][0].upper() + p["link"][0][1:]) + "</a>.") if p.get("link") else ""}{reps}{_tab(p.get("table"))}</li>')
 REP = {"accurate": "accurately", "mixed": "mixed (some coverage overstated or misread the result)", "misreported": "widely misreported", "understated": "understated in coverage"}
 HDR = '<tr><th></th><th>Finished checks</th><th>No error / no material error</th><th>Already known or in print</th><th>Error found or sent to authors</th><th>Not finished</th></tr>'
@@ -305,6 +314,11 @@ body = f"""<h1>What we checked</h1>
 (ROOT / "checked.html").write_text(
     HEAD.replace("%TITLE%", "What we checked — Climate Errata").replace("%DESC%", "Papers, datasets and code checked, with the outcome, including those with no error.")
     + "\n<main><div class=\"wrap\">\n" + body + "\n</div></main>\n" + FOOT)
+_page = (ROOT / "checked.html").read_text()
+_idx = [dict(id=_anchor(x), cite=x["cite"], topic=x.get("topic", ""), result=OUT[x["outcome"]], note=x.get("note", ""), doi=x.get("doi", ""), type=k)
+        for k, l in (("paper", CK["papers"]), ("dataset", CK["datasets"]), ("code", CK["code"])) for x in l
+        if "cite" in x and x["outcome"] != "flagged" and f'id="{_anchor(x)}"' in _page]   # only what the page itself shows
+json.dump(_idx, open(ROOT / "checked.json", "w"), indent=1, ensure_ascii=False)
 print(len(DS), "datasets,", len(CO), "code lines on checked.html")
 
 

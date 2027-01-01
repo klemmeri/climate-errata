@@ -9,7 +9,7 @@
 <nav class="site"><div class="wrap"><a href="/">Register</a><a href="/topics/">Topics</a><a href="/checked.html">What we checked</a><a href="/recommendations.html">Method recommendations</a><a href="/predictions.html">Did it come true?</a><a href="/classics.html">Does it still hold?</a><a href="/records.html">How the record changed</a><a href="/datasets/">Datasets</a><a href="/search.html">Search</a><a href="/doi.html">Discuss a DOI</a><a href="/report.html">Write to us</a><a href="/about.html">How it works</a><a href="/policies.html">Policies</a><a href="/updates.html">Updates</a><a href="https://github.com/klemmeri/climate-errata/discussions">Discussions</a><a href="/subscribe.html">Subscribe</a></div></nav></header>
 <main><div class="wrap">
 <h1>Search</h1>
-<p class="lede">Search the register and the community discussions by keyword (dataset, author, variable, region) or by DOI.</p>
+<p class="lede">Search the register, the papers, datasets and code we checked, and the community discussions by keyword (dataset, author, variable, region) or by DOI.</p>
 <form class="searchbar" id="f">
   <input id="q" type="search" placeholder="e.g. GPCC, Mann-Kendall, hurricane, 10.1038/…" aria-label="Search" autocomplete="off">
   <button type="submit">Search</button>
@@ -27,7 +27,7 @@ function terms(q){return fold(q).split(/\s+/).filter(Boolean);}
 function score(text,ts,titleText){const t=fold(text),ti=fold(titleText);let s=0;for(const w of ts){if(!t.includes(w))return 0;s+=1+(ti.includes(w)?3:0);}return s;}
 function mark(text,ts,max){let s=String(text??'');if(max&&s.length>max){const low=fold(s);let i=Math.min(...ts.map(w=>{const k=low.indexOf(w);return k<0?1e9:k;}));if(i===1e9)i=0;const st=Math.max(0,i-80);s=(st?'… ':'')+s.slice(st,st+max)+(st+max<s.length?' …':'');}
   let h=esc(s);for(const w of ts){if(w.length<2)continue;const re=new RegExp('('+w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig');h=h.replace(re,'<mark>$1</mark>');}return h;}
-let E=[],D=[],S=[],stamp='';
+let E=[],D=[],S=[],K=[],stamp='';
 function discPage(d){if(d.page)return d.page;return d.url;}
 function run(q,push){
   const ts=terms(q),res=document.getElementById('res'),hint=document.getElementById('doihint');
@@ -42,14 +42,18 @@ function run(q,push){
   let h=sh.length?`<h2>Datasets <span class="meta" style="display:inline">(${sh.length})</span></h2>`+sh.map(([,x])=>`<article class="entry hit"><h3><a href="${esc(x.url)}">${mark(x.name,qs)}</a></h3><div class="meta"><span class="pill type">${esc(x.kind)}</span><span>${esc(x.producer)}</span><span>${x.entries.length} entr${x.entries.length===1?'y':'ies'}</span><span>${x.threads} discussion${x.threads===1?'':'s'}</span></div><p style="margin:8px 0 0">${mark(x.full_name,qs)}</p></article>`).join(''):'';
   h+=`<h2>Register entries <span class="meta" style="display:inline">(${eh.length})</span></h2>`;
   h+=eh.length?eh.map(([,e])=>`<article class="entry hit"><h3><a href="/entries/${esc(e.id)}.html">${mark(e.title,qs)}</a></h3><div class="meta"><span class="pill status st-${esc(e.badge||e.status)}">${esc(e.status_text||e.status_label)}</span><span class="pill type">${esc(e.type)}</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: ${esc(e.significance)}</a><span>Reported ${esc(e.reported)}</span></div><p style="margin:8px 0 0">${mark(e.summary,qs)}</p></article>`).join(''):'<p class="empty">No register entries match.</p>';
+  const kh=K.map(k=>[score([k.cite,k.topic,k.result,k.note,k.doi].join(' '),qs,k.cite+' '+k.topic),k]).filter(x=>x[0]).sort((a,b)=>b[0]-a[0]);
+  h+=`<h2>What we checked <span class="meta" style="display:inline">(${kh.length})</span></h2>`;
+  h+=kh.length?kh.map(([,k])=>`<article class="entry hit"><h3><a href="/checked.html#${esc(k.id)}">${mark(k.cite,qs)}</a></h3><div class="meta"><span>${esc(k.result)}</span><span class="pill type">${esc(k.type)}</span></div><p style="margin:8px 0 0">${mark(k.topic,qs)}${k.note?'. '+mark(k.note,qs,260):''}</p></article>`).join(''):'<p class="empty">Nothing on What we checked matches.</p>';
   h+=`<h2>Discussions <span class="meta" style="display:inline">(${dh.length})</span></h2>`;
   h+=dh.length?dh.map(([,d])=>{const n=(d.comments||[]).length;const first=[d.body,...(d.comments||[]).map(c=>c.body)].find(t=>qs.every(w=>fold(t).includes(w)))||d.body||'';
     return `<article class="entry hit"><h3><a href="${esc(discPage(d))}">${mark(d.label||d.title,qs)}</a></h3><div class="meta"><span>${n} comment${n===1?'':'s'}</span><span>updated ${esc((d.updated||'').slice(0,10))}</span><a href="${esc(d.url)}">on GitHub</a></div><p style="margin:8px 0 0">${mark(first,qs,260)}</p></article>`;}).join(''):'<p class="empty">No discussions match.'+(doi?' Be the first: open the DOI page above.':'')+'</p>';
   res.innerHTML=h;
 }
-Promise.all([fetch('/entries.json').then(r=>r.json()).catch(()=>[]),fetch('/discussions.json').then(r=>r.json()).catch(()=>({discussions:[]})),fetch('/datasets/datasets.json').then(r=>r.json()).catch(()=>[])]).then(([e,d,s])=>{
+Promise.all([fetch('/entries.json').then(r=>r.json()).catch(()=>[]),fetch('/discussions.json').then(r=>r.json()).catch(()=>({discussions:[]})),fetch('/datasets/datasets.json').then(r=>r.json()).catch(()=>[]),fetch('/checked.json').then(r=>r.json()).catch(()=>[])]).then(([e,d,s,k])=>{
+  K=k;
   E=e;D=d.discussions||[];S=s;stamp=d.generated||'';
-  document.getElementById('stamp').textContent=`${S.length} datasets · ${E.length} register entries · ${D.length} discussion threads`+(stamp?` · discussion index updated ${stamp.slice(0,16).replace('T',' ')} UTC`:'');
+  document.getElementById('stamp').textContent=`${S.length} datasets · ${E.length} register entries · ${K.length} other checks · ${D.length} discussion threads`+(stamp?` · discussion index updated ${stamp.slice(0,16).replace('T',' ')} UTC`:'');
   const q=new URLSearchParams(location.search).get('q')||'';document.getElementById('q').value=q;run(q,false);
 });
 document.getElementById('f').addEventListener('submit',ev=>{ev.preventDefault();run(document.getElementById('q').value,true);});

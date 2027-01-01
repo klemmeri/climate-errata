@@ -67,6 +67,16 @@ def sig(r):
     t = r["S"] + r["R"] + r["C"]
     return ("High" if t >= 5 else "Medium" if t >= 3 else "Low"), t
 
+def why_box(r):
+    """Short box under the title: why the entry has its rating (rule of 1 January 2027)."""
+    w = r.get("why")
+    if not w:
+        return ""
+    line = lambda k, label: f"<p><b>{label}</b> {doi_links(e(w[k]))}</p>" if w.get(k) else ""
+    return (f'<aside class="whybox" aria-label="Why this rating"><p class="whyhead">Why it&rsquo;s rated {e(w["rating"])}</p>'
+            + line("error", "What&rsquo;s wrong:") + line("use", "How widely used:") + line("holds", "What still holds:")
+            + f'<p class="meta">Use checked {e(w["asof"])}. <a href="/about.html#significance">How we rate entries</a></p></aside>')
+
 def slug(s):
     s = re.sub(r"\(.*?\)", "", s).lower()
     s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
@@ -151,6 +161,7 @@ for r in rows:
 <p class="meta"><a href="/">← Register</a></p>
 <h1>{e(r['target'])}</h1>
 <div class="meta"><span class="pill status st-{badge(st, label)}">{e(status_text(TYPE[r["area"]], label))}</span><span class="pill type">{TYPE[r['area']]}</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: {cls}</a></div>
+{why_box(r)}
 {('<h2>What it is</h2>' + chr(10) + '<p>' + e(ABOUT[str(r["row"])]) + '</p>') if str(r["row"]) in ABOUT else ''}
 <h2>Finding</h2>
 <p>{e(r['found'])}</p>

@@ -134,3 +134,7 @@ nav.home .cards span{font-weight:400;font-size:14px;line-height:1.4;color:var(--
 #sofar .counts{margin:10px 0}
 #sofar .counts td,#sofar .counts tr:first-child th:not(:first-child){text-align:right}
 #sofar .counts th:first-child{width:46%}
+
+/* 1 Jan 2027: "why this rating" box (Mark) */
+.whybox{margin:16px 0 20px;padding:14px 18px;border:1px solid rgba(127,140,155,.4);border-left:4px solid #c98a1b;border-radius:8px;background:rgba(201,138,27,.07)}
+.whybox p{margin:6px 0}.whybox .whyhead{margin-top:0;font-weight:700;font-size:1.05em}

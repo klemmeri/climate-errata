@@ -3,6 +3,11 @@
  "updates": [
   {
    "date": "2026-12-31",
+   "title": "Stricter scoring, and clearer notes on papers we passed",
+   "text": "The top score for consequence now needs more. A main conclusion of a paper, or the main values of a released dataset, must be shown to change. A changed headline number is no longer enough. Nine entries were scored under the older rule and will be rescored. We also reworded six notes on the What we checked page. Some said more than we had tested, and they now say which parts we did not test. The NOAA degree-day entry now gives NCEI's explanation, with permission."
+  },
+  {
+   "date": "2026-12-31",
    "title": "Five more entries corrected; three go from High to Medium",
    "text": "The second round of rechecks covered four more High entries and one that depends on them. All of the findings hold at least in part, and all of the entries needed corrections. Kossin et al. 2020 (PNAS): we were too hard on the paper. We had not mentioned the authors' own correction or their second test, and the change we called not significant is borderline. ISIMIP3BASD: heat extremes are hardly affected, and in real data another error partly cancels this one. MetPy: our advice to drop only the rows at the pole was not enough, and mid-latitude work is not affected. Those three go from High to Medium. NOAA hourly precipitation: our table covered only western stations and we had not said so; a national rerun gives the same step, and the rating stays High. Wang and Tian 2025 (Journal of Hydrometeorology): the effect on the trend is less certain than we said. Each has a dated note."
   },

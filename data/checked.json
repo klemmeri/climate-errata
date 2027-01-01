@@ -16,9 +16,9 @@
    "topic": "Summer warming on the Mongolian Plateau, 1986–2004, boosted by internal variability",
    "doi": "10.1038/s41561-024-01377-6",
    "side": "mainstream",
-   "outcome": "clean",
+   "outcome": "inprogress",
    "checked": "2026-11-22",
-   "note": "Warming rate (about 3.6 times the Northern Hemisphere land average) reproduced in two CRUTEM5 versions; unchanged with unadjusted station data and a stable station network."
+   "note": "We tested only part of this paper. The observed warming rate (about 3.6 times the Northern Hemisphere land average) reproduces in two CRUTEM5 versions and doesn't change with unadjusted station data. The paper is behind a paywall and we read only its figure captions, so we did not test its explanation, that natural climate swings boosted the warming."
   },
   {
    "cite": "Wang et al. 2025, Science",
@@ -60,9 +60,9 @@
    "topic": "Carbon emissions from the 2023 Canadian wildfires",
    "doi": "10.1038/s41586-024-07878-z",
    "side": "mainstream",
-   "outcome": "clean",
+   "outcome": "nomaterial",
    "checked": "2026-11-22",
-   "note": "Warmest/driest and fossil-emission comparisons checked against independent datasets.",
+   "note": "Warmest/driest and fossil-emission comparisons checked against independent datasets, and they hold. The main emissions estimate (647 Tg C, from satellite carbon monoxide) could not be rerun, so we did not test it.",
    "reporting": {
     "verdict": "accurate",
     "note": "The press release and the main coverage (NBC, CBC, CTV, Springer Nature's release) carried the paper's comparison correctly: only China, India and the United States emit more fossil carbon in a year than the fires released from May to September. Axios went slightly further, saying the fires put Canada 'on par with' India's annual emissions; the paper's estimate (647 Tg C) is somewhat below India's. Few outlets noted that fire emissions are partly taken back up as forests regrow, though CBC and NBC discussed the forest carbon sink."
@@ -91,18 +91,18 @@
    "topic": "Anthropogenic influence on river-flow seasonality",
    "doi": "10.1126/science.adi9501",
    "side": "mainstream",
-   "outcome": "nomaterial",
+   "outcome": "reviewed",
    "checked": "2026-11-22",
-   "note": "Alaska stations agree with the paper."
+   "note": "River records from 17 Alaska stations agree with the paper: the seasonal cycle weakened at 16 of them over 1965–2014. We did not test other regions or rerun the global analysis that links the change to human influence."
   },
   {
    "cite": "Gottlieb & Mankin 2024, Nature",
    "topic": "Human influence on Northern Hemisphere snow loss",
    "doi": "10.1038/s41586-023-06794-y",
    "side": "mainstream",
-   "outcome": "nomaterial",
+   "outcome": "reviewed",
    "checked": "2026-11-22",
-   "note": ""
+   "note": "We read the authors' code but could not rerun the main result, because the archive has no processed data. The test for human influence compares unlike quantities (an average of models against single model runs), but in our simulation this changed the threshold very little."
   },
   {
    "cite": "Kannenberg et al. 2024, Nature Geoscience",
@@ -169,7 +169,7 @@
    "side": "mainstream",
    "outcome": "nomaterial",
    "checked": "2026-11-23",
-   "note": "Main analysis uses one satellite (GOES-16) over 2017–2020, so there is no sensor change inside it. We tested whether ranking the 2017–2020 events against a 2000–2020 baseline that contains those same drought seasons could create the reported shift toward conducive fire weather; in a no-trend simulation the effect is under one percentage point."
+   "note": "Main analysis uses one satellite (GOES-16) over 2017–2020, so there is no sensor change inside it. We tested whether ranking the 2017–2020 events against a 2000–2020 baseline that contains those same drought seasons could create the reported shift toward conducive fire weather; in a no-trend simulation the effect is under one percentage point. We did not rerun the main result, that drought drives overnight burning."
   },
   {
    "cite": "Nearing et al. 2024, Nature",
@@ -381,15 +381,6 @@
    }
   },
   {
-   "cite": "Abram et al. 2025, npj Climate Action",
-   "topic": "Quantifying the regional to global climate impacts of individual fossil fuel projects (Scarborough gas project: 0.00039 °C, 484 heat-related deaths in Europe)",
-   "doi": "10.1038/s44168-025-00296-5",
-   "side": "mainstream",
-   "outcome": "nomaterial",
-   "checked": "2026-11-27",
-   "note": "Using the authors' Zenodo archive (Python version, 10.5281/zenodo.17188670) we checked the chain from project emissions to impacts. The CO2 total (876 Mt from the proponent's CO2-equivalent figures and CO2 shares), the unit handling with the AR6 TCRE (0.45 °C per 1000 Gt CO2, giving 0.00039 °C), the shares of 2024 global and Australian emissions, and the European heat-death figure (484 heat-related deaths, 118 net of fewer cold deaths, from the slope of Masselot et al. 2025 cumulative deaths between the 1.5 and 2 °C warming levels under SSP2-4.5, climate change only) all follow from the stated inputs. The death figures are a linear marginal estimate at 1.5 °C and inherit the uncertainty of the warming-level results they are fitted to; the paper reports both the heat-only and net numbers. No material error found."
-  },
-  {
    "cite": "Frierson & Henrie 2026, PLOS Climate",
    "topic": "Centuries of global heating from Carbon Majors: dependence on future emissions pathways (FaIR to 2500; about 0.66 K attributable in 2025)",
    "doi": "10.1371/journal.pclm.0001036",
@@ -480,7 +471,7 @@
    "side": "mainstream",
    "outcome": "nomaterial",
    "checked": "2026-11-25",
-   "note": "Recomputed the 1990s-to-2010s biome changes and their uncertainties from Table 1 and the USDA data archive (RDS-2023-0051), treating decades as independent as the paper's own trend test does. The global sink result is unaffected. No material error found.",
+   "note": "Recomputed the 1990s-to-2010s biome changes and their uncertainties from Table 1 and the USDA data archive (RDS-2023-0051). The global sink result is unaffected. The uncertainties given for the biome changes look too small: treating decades as independent, as the paper's own trend test does, the rise in tropical regrowth (+29%) can't be told apart from no change at the 95% level. No material error found.",
    "reporting": {
     "verdict": "accurate",
     "note": "The USDA Forest Service and IIASA releases and the coverage (Phys.org, EurekAlert) reported the steady global forest sink (about 3.5 Pg C a year) together with the paper's regional losses in boreal and intact tropical forests, matching the paper."
@@ -577,7 +568,7 @@
   {
    "side": "mainstream",
    "outcome": "withauthors",
-   "count": 21
+   "count": 25
   },
   {
    "side": "mainstream",
@@ -587,7 +578,7 @@
   {
    "side": "questioning",
    "outcome": "withauthors",
-   "count": 3
+   "count": 4
   },
   {
    "cite": "Sloughter, Nicholls, Tang, Kleinen, Zhang & Rogelj 2026, GMD",
@@ -615,15 +606,6 @@
    "outcome": "reviewed",
    "checked": "2026-11-27",
    "note": "Released code (Zenodo 10.5281/zenodo.21599739) checked for unit handoffs (Mt/kt to Gt CO2-eq, GtC to GtCO2 at 3.664, CEDS kt inputs): consistent. The headline (10% CH4 cut ≈ 35 Mt/yr adds about 165 GtCO2 to the 2 °C budget) is of the expected size. Not rerun."
-  },
-  {
-   "cite": "Alexander, Ferguson, Glatzle, Happer & van Wijngaarden 2026, arXiv:2601.18522 (preprint)",
-   "topic": "Livestock, methane and climate: removing all cattle would change temperature by −0.04 °C",
-   "doi": "10.48550/arXiv.2601.18522",
-   "side": "questioning",
-   "outcome": "reviewed",
-   "checked": "2026-11-27",
-   "note": "Arithmetic checked: 1.6 billion cattle × 70 kg CH4/yr, 9.6-yr lifetime → 357 ppb and −0.209 W/m², close to standard estimates. The −0.04 °C then follows from dividing by an assumed response of 5.6 W m⁻² K⁻¹, several times the IPCC AR6 net feedback (about 1.2 W m⁻² K⁻¹; the paper cites 1.8). With the AR6 value the same forcing gives about −0.18 °C at equilibrium. The result rests on that assumption rather than on a calculation error. Not contacted."
   },
   {
    "cite": "Wheatley 2025, Methane (MDPI)",
@@ -758,15 +740,6 @@
    "outcome": "reviewed",
    "checked": "2026-11-28",
    "note": "Method read (arXiv 2412.16306). An idealized modelling study: near-surface humidity is lowered by raising surface evaporative resistance with free-tropospheric temperature held fixed, and the weakening of extremes is split into thermodynamic, dynamic and precipitation-efficiency parts. There is no observational trend or significance claim to rerun; the decomposition is standard and its terms are reported. No material error found."
-  },
-  {
-   "cite": "Solanki, Vegad, Kushwaha & Mishra 2025, Water Resources Research",
-   "topic": "Improving streamflow prediction with multiple hydrological models and machine-learning post-processing (Narmada basin)",
-   "doi": "10.1029/2024WR038192",
-   "side": "mainstream",
-   "outcome": "reviewed",
-   "checked": "2026-11-28",
-   "note": "Method and archived code read (Zenodo 11393403). We looked for leakage between training and evaluation data: the split is by time (evaluation 2011–2016), cross-validation for hyperparameters stays within the training years, and the LSTM's evaluation-period loss is only plotted, not used to choose settings. The input files are not in the archive, so nothing was rerun. No material error found."
   },
   {
    "cite": "Götte & Brunner 2024, Water Resources Research",
@@ -1883,7 +1856,7 @@
   },
   {
    "outcome": "withauthors",
-   "count": 2
+   "count": 3
   },
   {
    "outcome": "inprogress",

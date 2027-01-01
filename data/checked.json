@@ -1391,7 +1391,42 @@
    "outcome": "minor",
    "checked": "2026-12-29",
    "doi": "10.1029/2026AV002370",
-   "note": "The paper tests its trends on five-year windows that slide one year at a time, as if each window were separate evidence. On records with no trend, that calls 37% significant instead of 5%. But the main trend holds. We ran a proper test on the authors' public rainfall maps, and the growth in storm size was about 2.8% per decade (the paper gives 2.9%) and still significant with separate years or separate five-year blocks. A second trend, in how sharply rainfall falls off with distance, is borderline. We could not reproduce the two trends in time, so we draw no conclusion about them. This was on the register from 22 to 29 December, rated Medium, and said that the test could not show whether the trends were real. A second review rated the point Low."
+   "note": "The paper tests its trends on five-year windows that slide one year at a time, as if each window were separate evidence. On records with no trend, that calls 37% significant instead of 5%. But the main trend holds. We ran a proper test on the authors' public rainfall maps, and the growth in storm size was about 2.8% per decade (the paper gives 2.9%) and still significant with separate years or separate five-year blocks. A second trend, in how sharply rainfall falls off with distance, is borderline. We could not reproduce the two trends in time, so we draw no conclusion about them. This was on the register from 22 to 29 December, rated Medium, and said that the test could not show whether the trends were real. A second review rated the point Low. The author, Zhuang Qi, then reran the test with single years and with separate five-year blocks. Both spatial trends stayed significant. The trends in time did not, and the paper had already warned that they were less steady. The table is included with permission.",
+   "table": {
+    "caption": "Zhuang Qi's recheck: change per decade, with Mann–Kendall p-value",
+    "head": [
+     "Parameter",
+     "Overlapping 5-year windows (as published)",
+     "Single years",
+     "Separate 5-year blocks"
+    ],
+    "rows": [
+     [
+      "Temporal a",
+      "+1.03% (0.033)",
+      "+1.31% (0.368)",
+      "+1.41% (0.260)"
+     ],
+     [
+      "Spatial a",
+      "+2.89% (<0.001)",
+      "+2.57% (<0.001)",
+      "+2.66% (0.025)"
+     ],
+     [
+      "Temporal b",
+      "+0.66% (0.345)",
+      "+4.01% (0.282)",
+      "+0.97% (0.612)"
+     ],
+     [
+      "Spatial b",
+      "+1.94% (<0.001)",
+      "+1.75% (0.003)",
+      "+2.01% (0.006)"
+     ]
+    ]
+   }
   },
   {
    "cite": "Uehling & Schreck 2024, Journal of Climate",

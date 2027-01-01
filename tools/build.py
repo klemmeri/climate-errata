@@ -221,6 +221,11 @@ OUT = {"clean": "No error found", "nomaterial": "No material error found", "revi
 SIDE = {"mainstream": "Mainstream findings", "questioning": "Papers questioning mainstream findings"}
 def _cnt(items, outs, side=None):
     return sum(p.get("count", 1) for p in items if p["outcome"] in outs and (side is None or p.get("side") == side))
+def _tab(t):
+    if not t: return ""
+    row = lambda c, r: "<tr>" + "".join(f"<{c}>{e(x)}</{c}>" for x in r) + "</tr>"
+    return (f'<div class="tablewrap"><table class="data"><caption>{e(t["caption"])}</caption>' + row("th", t["head"])
+            + "".join(row("td", r) for r in t["rows"]) + "</table></div>")
 def _li(p):
     link = f'<a href="https://doi.org/{e(p["doi"])}">{e(p["cite"])}</a>' if p.get("doi") else (f'<a href="{e(p["entry"])}">{e(p["cite"])}</a>' if p.get("entry") else e(p["cite"]))
     rep = p.get("reporting")
@@ -229,7 +234,7 @@ def _li(p):
         reps = (f' <span class="rep rep-{e(rep["verdict"])}"><strong>How it was reported: {REP[rep["verdict"]]}.</strong>'
                 f'{(" " + e(rep["note"])) if rep.get("note") else ""}</span>')
     return (f'<li>{link}: {e(p["topic"])}. <strong>{OUT[p["outcome"]]}</strong>'
-            f'{(". " + e(p["note"])) if p.get("note") else ""}{(' <a href="' + e(p["link"][1]) + '">' + e(p["link"][0][0].upper() + p["link"][0][1:]) + "</a>.") if p.get("link") else ""}{reps}</li>')
+            f'{(". " + e(p["note"])) if p.get("note") else ""}{(' <a href="' + e(p["link"][1]) + '">' + e(p["link"][0][0].upper() + p["link"][0][1:]) + "</a>.") if p.get("link") else ""}{reps}{_tab(p.get("table"))}</li>')
 REP = {"accurate": "accurately", "mixed": "mixed (some coverage overstated or misread the result)", "misreported": "widely misreported", "understated": "understated in coverage"}
 HDR = '<tr><th></th><th>Finished checks</th><th>No error / no material error</th><th>Already known or in print</th><th>Error found or sent to authors</th><th>Not finished</th></tr>'
 def _row(label, items, side=None):

@@ -763,7 +763,7 @@
   "significance": "Not scored",
   "reported": "2026-11-11",
   "updated": "2026-11-22",
-  "summary": "We are rechecking this entry. We had said that the paper's main figure, 21% more rain per degree, could not be reproduced and that we got 12%. Our rebuild measured the size of each storm differently from the paper, so that comparison was not a fair test. Please don't rely on our earlier numbers until the rerun is finished.",
+  "summary": "We are rechecking this entry. We had said that the paper's main figure, 21% more rain per degree, could not be reproduced and that we got 12%. Our rebuild measured the size of each storm differently from the paper, so that comparison was not a fair test. In the first part of a rerun (2015 to 2019), the paper's figure falls inside our range. Please don't rely on our earlier numbers.",
   "verdict": "Withdrawn while we recheck it (our error)",
   "about": "Ali et al. (2026, npj Climate and Atmospheric Science) estimated how heavy rain in North Atlantic hurricanes varies with local temperature and moisture, reporting rainfall about 21% heavier per degree of dewpoint.",
   "dispute": "",

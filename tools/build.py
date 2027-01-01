@@ -237,6 +237,10 @@ def _tab(t):
     row = lambda c, r: "<tr>" + "".join(f"<{c}>{e(x)}</{c}>" for x in r) + "</tr>"
     return (f'<div class="tablewrap"><table class="data"><caption>{e(t["caption"])}</caption>' + row("th", t["head"])
             + "".join(row("td", r) for r in t["rows"]) + "</table></div>")
+import unicodedata as _ud
+def _az(p):
+    """Alphabetical key: ignores case and accents, and a leading symbol; same name goes by year."""
+    return re.sub(r"[^a-z0-9 ]+", "", _ud.normalize("NFD", p["cite"]).encode("ascii", "ignore").decode().lower()).strip()
 _ids = {}
 def _anchor(p):
     """Stable link target for an item on What we checked, e.g. checked.html#zhuang-et-al-2026-agu-advances."""
@@ -275,7 +279,7 @@ DS = _flagged("Observing data", "dataset") + CK["datasets"]
 CO = _flagged("Code", "code") + CK["code"]
 papers = CK["papers"]
 def _section(items, title):
-    named = [p for p in items if "cite" in p]
+    named = sorted((p for p in items if "cite" in p), key=_az)
     s = ""
     fl = [p for p in named if p["outcome"] == "flagged"]
     ok = [p for p in named if p["outcome"] not in ("flagged", "minor")]
@@ -290,7 +294,7 @@ def _section(items, title):
     return s
 plis = ""
 for sd in SIDE:
-    ps = [p for p in papers if "cite" in p and p.get("side") == sd]
+    ps = sorted((p for p in papers if "cite" in p and p.get("side") == sd), key=_az)
     if ps:
         plis += f"<h3>{SIDE[sd]}</h3><ul>" + "".join(_li(p) for p in ps) + "</ul>"
 body = f"""<h1>What we checked</h1>
@@ -298,8 +302,10 @@ body = f"""<h1>What we checked</h1>
 <p>Being on this page is not a criticism. We choose papers that contain something we can test, and most of the checks we have finished found no error, or none that mattered. Each paper's result is given beside it.</p>
 <p>For some papers we also compare the paper with its press release and the main news coverage, and note under <strong>How it was reported</strong> whether the headline claims matched what the paper\'s numbers support. We flag overstatement and understatement alike. This is a note on coverage, not a finding against the paper.</p>
 <p class="meta" style="display:block">When we find a possible error, the authors, data producers or developers hear about it first. Until they reply or three weeks pass, such items are counted here but not named; then they are added by name with a link to their register entry. <a href="#papers">Papers</a> · <a href="#datasets">Datasets</a> · <a href="#code">Code</a></p>
+<div class="searchbar" id="findbar" hidden><input id="find" type="search" placeholder="Find a name on this page, e.g. Zhuang or MetPy" aria-label="Find a name on this page" autocomplete="off"></div>
+<p class="meta" id="findn" aria-live="polite"></p>
 <h2 id="papers">Papers</h2>
-<p>Papers taken up in our systematic screening since 22 November 2026. Papers questioning mainstream climate findings are tested with the same methods and standards as the rest. The numbers are small, so the proportions say little yet. "Method reviewed, not rerun" means we read the methods and found nothing that called for a rerun; it is a lighter check than "no error found", which means we reproduced or tested the result.</p>
+<p>Each list is in alphabetical order. Papers taken up in our systematic screening since 22 November 2026. Papers questioning mainstream climate findings are tested with the same methods and standards as the rest. The numbers are small, so the proportions say little yet. "Method reviewed, not rerun" means we read the methods and found nothing that called for a rerun; it is a lighter check than "no error found", which means we reproduced or tested the result.</p>
 <p>The table covers that screening only. {sum(1 for x in entries if x["type"]=="paper")-_cnt(papers,["flagged"])} more papers on the register were checked separately, so the home page shows a higher total.</p>
 <table class="facts">{HDR}{_row(SIDE["mainstream"], papers, "mainstream")}{_row(SIDE["questioning"], papers, "questioning")}</table>
 {plis}
@@ -311,9 +317,19 @@ body = f"""<h1>What we checked</h1>
 <p>Climate software checked since our audits began in {e(CK["other_since"])}. A line may cover several related packages checked together. These checks were not a random sample either: we chose the most widely used packages and the parts of them most likely to go wrong, such as statistical defaults, edge cases and recently changed code. The share with errors therefore says nothing about how often climate software in general contains errors.</p>
 <table class="facts">{HDR}{_row("Code", CO)}</table>
 {_section(CO, "Code")}"""
+FIND = """<script>
+(()=>{const f=s=>s.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,''),b=document.getElementById('findbar'),q=document.getElementById('find'),n=document.getElementById('findn');
+const L=[...document.querySelectorAll('main h3+ul>li')].map(l=>[l,f(l.textContent)]),H=[...document.querySelectorAll('main h3+ul')].map(u=>[u,u.previousElementSibling]);
+b.hidden=false;q.addEventListener('input',()=>{const w=f(q.value).split(/\\s+/).filter(Boolean);let c=0;
+for(const [l,t] of L){const ok=w.every(x=>t.includes(x));l.hidden=!ok;c+=ok;}
+for(const [u,h] of H)h.hidden=u.hidden=![...u.children].some(l=>!l.hidden);
+document.querySelectorAll('main h2,main h2~p,main table.facts').forEach(x=>x.hidden=w.length>0);
+n.textContent=w.length?(c?c+(c===1?' match':' matches'):'No match on this page.'):'';});})();
+</script>
+"""
 (ROOT / "checked.html").write_text(
     HEAD.replace("%TITLE%", "What we checked — Climate Errata").replace("%DESC%", "Papers, datasets and code checked, with the outcome, including those with no error.")
-    + "\n<main><div class=\"wrap\">\n" + body + "\n</div></main>\n" + FOOT)
+    + "\n<main><div class=\"wrap\">\n" + body + "\n</div></main>\n" + FOOT.replace("</body>", FIND + "</body>"))
 _page = (ROOT / "checked.html").read_text()
 _idx = [dict(id=_anchor(x), cite=x["cite"], topic=x.get("topic", ""), result=OUT[x["outcome"]], note=x.get("note", ""), doi=x.get("doi", ""), type=k)
         for k, l in (("paper", CK["papers"]), ("dataset", CK["datasets"]), ("code", CK["code"])) for x in l

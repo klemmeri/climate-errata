@@ -1656,7 +1656,7 @@
   "type": "code"
  },
  {
-  "id": "py-art-2-3-0-arm-doe",
+  "id": "py-art-2-3-0-arm-doe-2",
   "cite": "Py-ART 2.3.0 (ARM-DOE/pyart), calculate_attenuation_zphi",
   "topic": "ZPHI rain attenuation correction",
   "result": "Already known, corrected or challenged in print",
@@ -1665,7 +1665,7 @@
   "type": "code"
  },
  {
-  "id": "py-art-2-3-0-arm-doe-2",
+  "id": "py-art-2-3-0-arm-doe",
   "cite": "Py-ART 2.3.0 (ARM-DOE/pyart), beam geometry and grid_from_radars",
   "topic": "Radar gate locations and gridding",
   "result": "No error found",

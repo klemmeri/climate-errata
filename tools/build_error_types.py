@@ -8,7 +8,7 @@ import json, html, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 e = html.escape
 T = json.loads((ROOT / "data/error_types.json").read_text())
-ENT = [x for x in json.loads((ROOT / "entries.json").read_text()) if x["status"] not in ("clean", "known") and x["status_label"] != "Clarified"]
+ENT = [x for x in json.loads((ROOT / "entries.json").read_text()) if x["status"] not in ("clean", "known") and x["status_label"] not in ("Clarified", "Being rechecked")]
 CLAR = [x for x in json.loads((ROOT / "entries.json").read_text()) if x["status_label"] == "Clarified"]
 LAB = T["labels"]
 bad = [f'{x["id"]} ({x["type"]})' for x in ENT if LAB.get(x["id"]) not in {k for k, *_ in T["types"][x["type"]]}]

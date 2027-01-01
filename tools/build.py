@@ -27,6 +27,8 @@ def status(r):
         return "reported", "Published (preprint)"
     if o == "Public comment":
         return "reported", "Public comment"
+    if o == "Being rechecked":
+        return "reported", "Being rechecked"
     if o.startswith("Reported – no response"):
         return "reported", "Reported – no response"
     return "reported", "Reported (open)"
@@ -56,6 +58,7 @@ def status_text(typ, label):
         "Reported – no response": f"Reported to the {who}, no reply after 3 weeks",
         "Published (preprint)": "Published as a preprint",
         "Public comment": "Posted as a public comment",
+        "Being rechecked": "Being rechecked by us",
     }.get(label, label)
 
 def sig(r):
@@ -132,7 +135,7 @@ for r in rows:
         scores = (f'<tr><th>Significance</th><td><strong>{cls}</strong> (Size {r["S"]} · Reach {r["R"]} · '
                   f'Consequence {r["C"]} = {tot} of 6)<div class="meta" style="margin-top:4px">Basis: {e(r["basis"])}</div></td></tr>')
     else:
-        scores = '<tr><th>Significance</th><td>Not scored (clean check or already-known issue)</td></tr>'
+        scores = f'<tr><th>Significance</th><td>{e(r.get("sig_note") or "Not scored (clean check or already-known issue)")}</td></tr>'
     fixrows = fix_rows(r.get("fix"))
     wf = ROOT / "data/writeups" / f"{sid}.html"
     writeup = (wf.read_text() if wf.exists() else

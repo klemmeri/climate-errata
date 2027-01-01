@@ -2,6 +2,11 @@
  "_about": "Changes to the Climate Errata website itself (not errata). Newest first. Rendered to updates.html and site-updates.xml by tools/build.py.",
  "updates": [
   {
+   "date": "2027-01-01",
+   "title": "Ali et al. 2026 (hurricane rainfall): withdrawn while we recheck it",
+   "text": "A second review found that our check did not follow the paper's method. We measured storm size from the total wind, and the paper uses only the rotating part. So we can't say that its main figure fails to reproduce. We have taken off the High rating and the verdict, and the page says what we got wrong. We will rerun it with the paper's definition and correct the page, our preprint and our PubPeer comment."
+  },
+  {
    "date": "2026-12-31",
    "title": "Stricter scoring, and clearer notes on papers we passed",
    "text": "The top score for consequence now needs more. A main conclusion of a paper, or the main values of a released dataset, must be shown to change. A changed headline number is no longer enough. Nine entries were scored under the older rule and will be rescored. We also reworded six notes on the What we checked page. Some said more than we had tested, and they now say which parts we did not test. The NOAA degree-day entry now gives NCEI's explanation, with permission."

@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head><link rel="canonical" href="https://climateerrata.org/entries/ali-et-al-2026-npj-cas.html">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ali et al. 2026, npj CAS (hurricane rainfall scaling): Headline 21%/K not reproduced (12%) — Climate Errata</title>
-<meta name="description" content="Posted as a public comment. Headline 21%/K not reproduced (12%); within-storm ~2%/K">
+<title>Ali et al. 2026, npj CAS (hurricane rainfall scaling): We are rechecking this entry — Climate Errata</title>
+<meta name="description" content="Being rechecked by us. We are rechecking this entry. We had said that the paper&#x27;s main figure, 21% more rain per degree, could not be reproduced and that…">
 <link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
 <body>
 <header class="site"><div class="banner"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><path d="M7 27 L13 22 L18 25 L24 15 L29 18 L34 10" fill="none" stroke="#7cc4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 31 L34 31" stroke="currentColor" stroke-opacity=".35" stroke-width="1.6"/><circle cx="24" cy="15" r="5.2" fill="none" stroke="#f4c26b" stroke-width="2.4"/><path d="M27.8 18.8 L31.5 22.5" stroke="#f4c26b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="bt"><span class="bn">Climate Errata</span><span class="tag">Independent, reproducible checks of weather, climate and environmental papers, datasets and code</span><span class="sub">Every finding is tested, sent to the authors or producers first, and recorded openly<span class="by"> · Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, University of Oklahoma</span></span></span></a></div></div>
@@ -11,47 +11,36 @@
 <main><div class="wrap">
 <p class="meta"><a href="/">← Register</a></p>
 <h1>Ali et al. 2026, npj CAS (hurricane rainfall scaling)</h1>
-<div class="meta"><span class="pill status st-reported">Posted as a public comment</span><span class="pill type">paper</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: High</a></div>
+<div class="meta"><span class="pill status st-reported">Being rechecked by us</span><span class="pill type">paper</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: Not scored</a></div>
 <h2>What it is</h2>
-<p>Ali et al. (2026, npj Climate and Atmospheric Science) estimated how hurricane rainfall increases with sea-surface temperature, reporting about 21% more rain per degree of warming.</p>
+<p>Ali et al. (2026, npj Climate and Atmospheric Science) estimated how heavy rain in North Atlantic hurricanes varies with local temperature and moisture, reporting rainfall about 21% heavier per degree of dewpoint.</p>
 <h2>Finding</h2>
-<p>Headline 21%/K not reproduced (12%); within-storm ~2%/K</p>
+<p>We are rechecking this entry. We had said that the paper&#x27;s main figure, 21% more rain per degree, could not be reproduced and that we got 12%. Our rebuild measured the size of each storm differently from the paper, so that comparison was not a fair test. Please don&#x27;t rely on our earlier numbers until the rerun is finished.</p>
 
 <table class="facts">
-<tr><th>Verdict</th><td>Real error (not reproducible)</td></tr>
-<tr><th>Significance</th><td><strong>High</strong> (Size 2 · Reach 1 · Consequence 2 = 5 of 6)<div class="meta" style="margin-top:4px">Basis: 21%/K not reproduced (12%) (S); recent npj paper (R); rerun (C)</div></td></tr>
-<tr><th>Outcome</th><td>Public comment</td></tr>
+<tr><th>Verdict</th><td>Withdrawn while we recheck it (our error)</td></tr>
+<tr><th>Significance</th><td>Not rated while we recheck it. It was rated High until 1 January 2027.</td></tr>
+<tr><th>Outcome</th><td>Being rechecked</td></tr>
 
 <tr><th>Where reported</th><td>Zenodo preprint + PubPeer<br>Our write-up on Zenodo (latest version): <a href="https://doi.org/10.5281/zenodo.24144930">doi:10.5281/zenodo.24144930</a></td></tr>
 <tr><th>Date</th><td>2026-11-11</td></tr>
 </table>
-<h2>Summary</h2>
-<p>Ali et al. (2026, <i>npj Climate and Atmospheric Science</i>) reported that North Atlantic tropical-cyclone rainfall intensity rises about 21% per degree of local dewpoint, three times the Clausius–Clapeyron rate, and a press release linked this to warming. Rebuilding their method for 2015–2024, we get 12.3% per K, well below their value. Within individual storms, after controlling for latitude, intensity and speed, the scaling is about 2% per K. We found no sign that warmer-than-usual seas give wetter storms.</p>
-
-<h2>What we found</h2>
-<p>172 storms, 3,006 six-hourly steps, 10 seasons (IMERG V07, ERA5, IBTrACS). 95% intervals from a storm bootstrap:</p>
-<table class="data">
-<tr><th>Test</th><th>%/K</th></tr>
-<tr><td>Paper's method, dewpoint under the heavy rain (paper: 21.3)</td><td><b>12.3</b> [9.2, 15.4]</td></tr>
-<tr><td>Same with 2-m temperature (paper: 19.6) / SST (paper: 15.7)</td><td>10.1 [7.6, 13.3] / 10.2 [7.8, 12.6]</td></tr>
-<tr><td>Dewpoint in the storm's environment (500–800 km)</td><td>9.0 [6.0, 11.3]</td></tr>
-<tr><td>Pooled regression with latitude, intensity and speed controls</td><td>7.3 [4.3, 10.5]</td></tr>
-<tr><td>Within storms, with controls</td><td><b>1.7</b> [−2.1, 5.3]</td></tr>
-<tr><td>Warmer-than-usual SST for place and season</td><td>0.7 [−7.6, 9.9]</td></tr>
-<tr><td>Trend in storm rain intensity</td><td>0.9 %/yr [−1.0, 2.7]</td></tr>
-</table>
-<ol>
-<li><b>The headline number did not reproduce.</b> Differences in method details (the storm-radius definition, sampling, and our shorter period) may explain part of the gap; the authors' code is not public, and we asked for the radius definition.</li>
-<li><b>The super-Clausius–Clapeyron scaling is a between-storm effect.</b> It disappears within storms once intensity and location are controlled.</li>
-<li><b>Where temperature is measured matters:</b> dewpoint under the heavy rain gives much higher scaling than the environmental dewpoint.</li>
-<li><b>No temporal signal:</b> the paper's scaling is cross-sectional ("apparent"), as the authors note; the data show no evidence that warming over time has made these storms wetter.</li>
-</ol>
-
+<h2>What we got wrong</h2>
+<p class="meta">Note added 1 January 2027, after a second review of this entry.</p>
+<ul>
+<li><b>Storm size.</b> The paper counts rain inside a storm radius set by the rotating part of the wind: the outermost distance at which it still averages 6 m/s. Our code used the total wind speed, which includes the trade winds, so many of our storms came out too large. We called the 21% figure &ldquo;not reproduced&rdquo;, but we had not followed the paper&rsquo;s method.</li>
+<li><b>The definition was there.</b> This page said we had asked the author how the radius was defined. The paper&rsquo;s Methods section gives it, and we missed it.</li>
+<li><b>Rain within single storms.</b> We reported an increase of about 2% per degree. That was the lowest of several reasonable versions of the calculation. Others, on the same data, run from about 2% to 10%, and we should have shown them.</li>
+</ul>
+<h2>What we can say for now</h2>
+<p>Rough estimates with smaller storm radii give about 14 to 18% per degree instead of 12%. They come from our existing data and are not a rerun, so we can&rsquo;t yet say how close the paper&rsquo;s own method would bring us to 21%.</p>
+<p>In our data, rain increases less with warmth within a single storm than it does from one storm to another. The paper compares storms at different temperatures. It does not measure a change over time, and its authors say so.</p>
+<h2>What happens next</h2>
+<p>We will rerun the analysis with the paper&rsquo;s storm radius and its full period, 2001 to 2024. This page will then be corrected, or moved to <a href="/checked.html">What we checked</a> if nothing is left of the finding. Our preprint on Zenodo and our PubPeer comment carry the same mistake and will be corrected too.</p>
 <h2>Response</h2>
-<p>The lead author was emailed on 11 November 2026 with the preprint and a question about the storm-radius definition. PubPeer comment posted 13 November 2026. No reply yet.</p>
-
+<p>The lead author was emailed on 11 November 2026, and a PubPeer comment was posted on 13 November 2026. We have had no reply.</p>
 <h2>Reproduce</h2>
-<p>Preprint: <a href="https://doi.org/10.5281/zenodo.24144931">doi:10.5281/zenodo.24144931</a>. Paper: <a href="/doi.html?doi=10.1038/s41612-026-01363-2">doi:10.1038/s41612-026-01363-2</a>.</p>
+<p>Preprint, with the mistake described above: <a href="https://doi.org/10.5281/zenodo.24144931">doi:10.5281/zenodo.24144931</a>. Paper: <a href="/doi.html?doi=10.1038/s41612-026-01363-2">doi:10.1038/s41612-026-01363-2</a>.</p>
 
 <section id="affected" data-entry="ali-et-al-2026-npj-cas"></section><script src="/assets/affected.js" defer></script>
 <section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=Ali%20et%20al.%202026%2C%20npj%20CAS%20%28hurricane%20rainfall%20scaling%29">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>

@@ -1,13 +1,16 @@
 <h2>Summary</h2>
 <p>Stefani (2026, <i>Atmosphere</i> 17(3), 252) fixes the weight of the geomagnetic aa index at about 0.04 K/nT, using regressions that end around 1990–2000. It removes that term from HadSST4 and regresses the remainder on log2(CO2/280), which gives 1.1–1.4 K per doubling, at the low end of the IPCC TCR range.</p>
 
+<h2>What we got wrong</h2>
+<p>The paper gets its aa weight from two kinds of fit: temperature on aa alone, and temperature on aa and CO2 together. We ran both, but reported only the first. With both fitted together, up to 1990, the model worlds give a weight of about 0.004 to 0.013 K/nT and the observations about 0.03 to 0.04. We are redoing the test and will rewrite or withdraw this entry. One question is still open: in the same fit to observations, the weight falls to about 0.01 K/nT when the years to 2024 are included.</p>
+
 <h2>What we did</h2>
 <ul>
 <li><b>Reproduction.</b> With HadSST4.2, the ISGI aa index and the IGCC CO2 record, and with an intercept, the fixed-weight step reproduces closely: an aa weight of 0.041 K/nT for fits to 1990, and 1.41 K per doubling at 2024 with the weight fixed at 0.04 (the paper's 1.26 K; the aa versions differ).</li>
-<li><b>Synthetic worlds.</b> We ran the same recipe on synthetic sea surface temperatures from a two-layer climate model driven by the IPCC AR6 forcings, in which aa has no effect at all. The recipe still found an aa weight of 0.03–0.04 K/nT, because aa rose in the early 20th century at the same time as the early warming and the aerosol-era plateau.</li>
+<li><b>Synthetic worlds.</b> We ran the same recipe on synthetic sea surface temperatures from a two-layer climate model driven by the IPCC AR6 forcings, in which aa has no effect at all. With aa fitted alone, the recipe still found an aa weight of 0.03–0.04 K/nT, because aa rose in the early 20th century at the same time as the early warming and the aerosol-era plateau.</li>
 <li><b>Calibration.</b> With the aa weight fixed at 0.04, the final step returned 1.10 K for a model world whose transient climate response (in air temperature) is 1.84 K, 1.30 K for 2.02 K and 1.48 K for 2.25 K. In those runs the paper's 1.26 K came from a model with a TCR of about 2.0–2.1 K. Part of the difference is the aa term removed, and part is that sea surface temperature warms less than the global air temperature used for the IPCC TCR range.</li>
 </ul>
-<p>In our assessment the regression cannot separate a solar effect from the timing of other forcings, and the low CO2 sensitivity follows from the fixed aa weight. The author agrees that there is no evidence outside the regression that the 0.04 K/nT weight is a real solar effect, and points instead to his solar dynamo model and the Lake Lisan record.</p>
+<p>The author agrees that there is no evidence outside the regression that the 0.04 K/nT weight is a real solar effect, and points instead to his solar dynamo model and the Lake Lisan record.</p>
 <p>Limits: one energy-balance model structure; the ratio of sea-surface to global air-temperature warming is assumed (0.8); the aa versions differ; the noise model is simple.</p>
 
 <h2>Author's view (F. Stefani, 10 December 2026)</h2>
@@ -18,3 +21,6 @@
 
 <h2>Reproduce</h2>
 <p>Data: HadSST4.2 annual means (Met Office Hadley Centre), the aa index (ISGI), and IGCC 2025 effective radiative forcing and CO2. Our script (stefani_test.py) reproduces the paper's fixed-weight step and runs the synthetic worlds; it is available on request through the register.</p>
+
+<h2>Changes to this entry</h2>
+<p>2 January 2027: marked as being rechecked, and the rating taken off. Our test of the paper's method was incomplete.</p>

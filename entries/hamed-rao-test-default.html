@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head><link rel="canonical" href="https://climateerrata.org/entries/hamed-rao-test-default.html">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Hamed–Rao test default (pyMannKendall, modifiedmk): About 2× the nominal false-positive rate on white noise — Climate Errata</title>
-<meta name="description" content="Reported to the developers, still open. About 2× the nominal false-positive rate on white noise">
+<title>Hamed–Rao test default (pyMannKendall, modifiedmk) — Climate Errata</title>
+<meta name="description" content="Reported to the developers, still open. With its default setting, which uses all lags, the Hamed-Rao function gives too many false alarms. On random data…">
 <link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
 <body>
 <header class="site"><div class="banner"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><path d="M7 27 L13 22 L18 25 L24 15 L29 18 L34 10" fill="none" stroke="#7cc4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 31 L34 31" stroke="currentColor" stroke-opacity=".35" stroke-width="1.6"/><circle cx="24" cy="15" r="5.2" fill="none" stroke="#f4c26b" stroke-width="2.4"/><path d="M27.8 18.8 L31.5 22.5" stroke="#f4c26b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="bt"><span class="bn">Climate Errata</span><span class="tag">Independent, reproducible checks of weather, climate and environmental papers, datasets and code</span><span class="sub">Every finding is tested, sent to the authors or producers first, and recorded openly<span class="by"> · Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, University of Oklahoma</span></span></span></a></div></div>
@@ -14,19 +14,21 @@
 <div class="meta"><span class="pill status st-reported">Reported to the developers, still open</span><span class="pill type">code</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: Medium</a></div>
 
 <h2>What it is</h2>
-<p>The Hamed–Rao test is a version of the Mann–Kendall trend test that inflates the test&#x27;s variance to allow for autocorrelation. It is implemented in pyMannKendall and modifiedmk.</p>
+<p>The Hamed–Rao test is a version of the Mann–Kendall trend test that adjusts the test&#x27;s variance for autocorrelation. It is implemented in pyMannKendall and modifiedmk.</p>
 <h2>Finding</h2>
-<p>About 2× the nominal false-positive rate on white noise</p>
+<p>With its default setting, which uses all lags, the Hamed-Rao function gives too many false alarms. On random data with no trend it finds one about 8 to 9% of the time where 5% is expected (50 to 100 values), because the correction can shrink the variance as well as enlarge it. Using only 3 lags brings this down to about 6%. In data with strong autocorrelation the test is still better than the plain Mann-Kendall test.</p>
 
 <table class="facts">
-<tr><th>Verdict</th><td>Real error (partly the method)</td></tr>
-<tr><th>Significance</th><td><strong>Medium</strong> (Size 1 · Reach 2 · Consequence 1 = 4 of 6)<div class="meta" style="margin-top:4px">Basis: About 2x nominal false-positive rate (S); default test in pyMannKendall/modifiedmk (R); no rerun (C)</div></td></tr>
+<tr><th>Verdict</th><td>Method weakness in the default setting</td></tr>
+<tr><th>Significance</th><td><strong>Medium</strong> (Size 1 · Reach 2 · Consequence 1 = 4 of 6)<div class="meta" style="margin-top:4px">Basis: False-positive rate 8 to 9% against a nominal 5% (S); default setting of the Hamed-Rao function in pyMannKendall/modifiedmk (R); no rerun (C)</div></td></tr>
 <tr><th>Outcome</th><td>Open</td></tr>
 
 <tr><th>Where reported</th><td>Comments on GitHub #41 and #4</td></tr>
 <tr><th>Date</th><td>2026-11-10</td></tr>
 </table>
-<p class="meta">A fuller write-up, with the evidence and reproduction code, will be added to this page. Questions and corrections are welcome below.</p>
+<h2>Changes to this entry</h2>
+<p>2 January 2027: the false-alarm rate had been given as about twice the nominal rate. It is 8 to 9% against 5%, and it comes from the default setting. The GitHub version of pyMannKendall has had a change since March 2025 that removes the excess; it is not in a release yet (latest 1.4.3). Verdict changed from "Real error".</p>
+
 <section id="affected" data-entry="hamed-rao-test-default"></section><script src="/assets/affected.js" defer></script>
 <section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=Hamed%E2%80%93Rao%20test%20default%20%28pyMannKendall%2C%20modifiedmk%29">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>
 <section class="comments"><h2>Discussion</h2><p class="meta" style="display:block">Questions and discussion are welcome: ask other readers, the authors or the maintainer. Authors and developers are especially welcome to reply. Comments use GitHub Discussions (sign in with GitHub). No GitHub account? <a href="/report.html">Write to us</a>.</p>

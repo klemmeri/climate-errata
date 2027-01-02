@@ -121,7 +121,7 @@
 },
 {
 "path": "/entries/cdo-etccdi-operators.html",
-"title": "CDO etccdi operators: Same missing bootstrap"
+"title": "CDO etccdi operators: WSDI and CSDI are computed without the bootstrap, as in climdex.pcic"
 },
 {
 "path": "/entries/cdt-drought-index-with-missing-months.html",
@@ -137,7 +137,7 @@
 },
 {
 "path": "/entries/climada-er11-hurricane-wind-profile.html",
-"title": "CLIMADA (ETH) ER11 hurricane wind profile: Missing −½fr term + translation counted twice"
+"title": "CLIMADA (ETH) ER11 hurricane wind profile"
 },
 {
 "path": "/entries/climate-indices.html",
@@ -145,7 +145,7 @@
 },
 {
 "path": "/entries/climdex-pcic-etccdi-indices.html",
-"title": "climdex.pcic ETCCDI indices (feeds HadEX3, CMIP6 index sets): WSDI/CSDI never got the Zhang et al"
+"title": "climdex.pcic ETCCDI indices (feeds HadEX3, CMIP6 index sets)"
 },
 {
 "path": "/entries/climextremes-risk-ratios-from-two-samples.html",
@@ -205,7 +205,7 @@
 },
 {
 "path": "/entries/hamed-rao-test-default.html",
-"title": "Hamed–Rao test default (pyMannKendall, modifiedmk): About 2× the nominal false-positive rate on white noise"
+"title": "Hamed–Rao test default (pyMannKendall, modifiedmk)"
 },
 {
 "path": "/entries/han-et-al-2024-geophysical-research.html",
@@ -221,7 +221,7 @@
 },
 {
 "path": "/entries/hydroeval-non-parametric-kge.html",
-"title": "hydroeval non-parametric KGE: Tied values (zero flows) ranked by time order, biasing KGE_NP for intermittent rivers"
+"title": "hydroeval non-parametric KGE"
 },
 {
 "path": "/entries/hydrostats-crps-hersbach.html",
@@ -233,11 +233,11 @@
 },
 {
 "path": "/entries/ibtracs-tropical-cyclone-archive.html",
-"title": "IBTrACS tropical cyclone archive: Provisional seasons run low with blank WMO winds"
+"title": "IBTrACS tropical cyclone archive"
 },
 {
 "path": "/entries/icoads-r3-1-marine-observations.html",
-"title": "ICOADS R3.1 marine observations: ~295,000 position-error duplicates"
+"title": "ICOADS R3.1 marine observations"
 },
 {
 "path": "/entries/isimip3basd-v3-0-2-bias-adjustment.html",
@@ -425,7 +425,7 @@
 },
 {
 "path": "/entries/wrf-python-updraft-helicity.html",
-"title": "wrf-python updraft helicity: Divides by the map factor instead of multiplying (bias 1/m²)"
+"title": "wrf-python updraft helicity: Updraft helicity is divided by the map factor squared where it should be multiplied"
 },
 {
 "path": "/entries/xcdat-custom-seasons-that-cross-the.html",

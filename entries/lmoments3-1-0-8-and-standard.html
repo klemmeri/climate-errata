@@ -2,7 +2,7 @@
 <html lang="en"><head><link rel="canonical" href="https://climateerrata.org/entries/lmoments3-1-0-8-and-standard.html">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>lmoments3 1.0.8 (Ouranos; L-moment engine behind xclim PWM fits) and standard_precip SPI — Climate Errata</title>
-<meta name="description" content="Reported to the developers, still open. Wakeby distribution: quantile/CDF/PDF use the scale-dependent γ unscaled and reject valid δ&lt;0, so 77–85% of…">
+<meta name="description" content="Reported to the developers, still open. Wakeby distribution: quantile/CDF/PDF use the scale-dependent γ unscaled and reject valid δ&lt;0, so most fitted…">
 <link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
 <body>
 <header class="site"><div class="banner"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><path d="M7 27 L13 22 L18 25 L24 15 L29 18 L34 10" fill="none" stroke="#7cc4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 31 L34 31" stroke="currentColor" stroke-opacity=".35" stroke-width="1.6"/><circle cx="24" cy="15" r="5.2" fill="none" stroke="#f4c26b" stroke-width="2.4"/><path d="M27.8 18.8 L31.5 22.5" stroke="#f4c26b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="bt"><span class="bn">Climate Errata</span><span class="tag">Independent, reproducible checks of weather, climate and environmental papers, datasets and code</span><span class="sub">Every finding is tested, sent to the authors or producers first, and recorded openly<span class="by"> · Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, University of Oklahoma</span></span></span></a></div></div>
@@ -14,9 +14,9 @@
 <div class="meta"><span class="pill status st-reported">Reported to the developers, still open</span><span class="pill type">code</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: Medium</a></div>
 
 <h2>What it is</h2>
-<p>lmoments3 is the Python library (maintained by Ouranos) that fits extreme-value distributions by L-moments; it is the engine behind xclim&#x27;s distribution fits. standard_precip is a Python package for computing the Standardized Precipitation Index.</p>
+<p>lmoments3 is the Python library (maintained by Ouranos) that fits extreme-value distributions by L-moments; xclim can use it for its distribution fits. standard_precip is a Python package for computing the Standardized Precipitation Index.</p>
 <h2>Finding</h2>
-<p>Wakeby distribution: quantile/CDF/PDF use the scale-dependent γ unscaled and reject valid δ&lt;0, so 77–85% of fitted 100-yr values are NaN or off by ~50×; standard_precip SPI with dist_type=&#x27;wak&#x27; inherits it (half of months NaN, 78% &#x27;severe drought&#x27; vs 5%)</p>
+<p>Wakeby distribution: quantile/CDF/PDF use the scale-dependent γ unscaled and reject valid δ&lt;0, so most fitted 100-year values are missing or wrong (80 to 92% in our tests on annual maxima). The size of the error depends on the units of the data, typically 30 to 300 times for rain in millimetres; standard_precip SPI with dist_type=&#x27;wak&#x27; inherited it before version 2.0.1 (in one example, half the months were missing and 78% of the rest counted as severe drought, against 5% expected)</p>
 
 <table class="facts">
 <tr><th>Verdict</th><td>Real error</td></tr>
@@ -26,7 +26,9 @@
 <tr><th>Where reported</th><td>GitHub lmoments3 #34 (open); standard_precip #35 (fixed by the maintainer in 2.0.1, 24 Nov 2026)<br><a href="https://github.com/Ouranosinc/lmoments3/issues/34">https://github.com/Ouranosinc/lmoments3/issues/34</a></td></tr>
 <tr><th>Date</th><td>2026-11-19</td></tr>
 </table>
-<p class="meta">A fuller write-up, with the evidence and reproduction code, will be added to this page. Questions and corrections are welcome below.</p>
+<h2>Changes to this entry</h2>
+<p>2 January 2027: the size of the error depends on the units of the data, which the entry had not said. Fixed in standard_precip 2.0.1; still open in lmoments3.</p>
+
 <section id="affected" data-entry="lmoments3-1-0-8-and-standard"></section><script src="/assets/affected.js" defer></script>
 <section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=lmoments3%201.0.8%20%28Ouranos%3B%20L-moment%20engine%20behind%20xclim%20PWM%20fits%29%20and%20standard_precip%20SPI">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>
 <section class="comments"><h2>Discussion</h2><p class="meta" style="display:block">Questions and discussion are welcome: ask other readers, the authors or the maintainer. Authors and developers are especially welcome to reply. Comments use GitHub Discussions (sign in with GitHub). No GitHub account? <a href="/report.html">Write to us</a>.</p>

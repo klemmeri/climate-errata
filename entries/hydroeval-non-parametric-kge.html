@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head><link rel="canonical" href="https://climateerrata.org/entries/hydroeval-non-parametric-kge.html">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>hydroeval non-parametric KGE: Tied values (zero flows) ranked by time order, biasing KGE_NP for intermittent rivers — Climate Errata</title>
-<meta name="description" content="Reported to the developers, still open. Tied values (zero flows) ranked by time order, biasing KGE_NP for intermittent rivers">
+<title>hydroeval non-parametric KGE — Climate Errata</title>
+<meta name="description" content="Reported to the developers, still open. Tied values, such as days with zero flow, get different ranks where they should share an average rank. The…">
 <link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
 <body>
 <header class="site"><div class="banner"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><path d="M7 27 L13 22 L18 25 L24 15 L29 18 L34 10" fill="none" stroke="#7cc4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 31 L34 31" stroke="currentColor" stroke-opacity=".35" stroke-width="1.6"/><circle cx="24" cy="15" r="5.2" fill="none" stroke="#f4c26b" stroke-width="2.4"/><path d="M27.8 18.8 L31.5 22.5" stroke="#f4c26b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="bt"><span class="bn">Climate Errata</span><span class="tag">Independent, reproducible checks of weather, climate and environmental papers, datasets and code</span><span class="sub">Every finding is tested, sent to the authors or producers first, and recorded openly<span class="by"> · Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, University of Oklahoma</span></span></span></a></div></div>
@@ -16,17 +16,19 @@
 <h2>What it is</h2>
 <p>hydroeval is a Python package of goodness-of-fit scores for hydrological models. The non-parametric Kling–Gupta efficiency (KGE_NP) compares simulated and observed river flows using ranks.</p>
 <h2>Finding</h2>
-<p>Tied values (zero flows) ranked by time order, biasing KGE_NP for intermittent rivers</p>
+<p>Tied values, such as days with zero flow, get different ranks where they should share an average rank. The correlation term in KGE_NP is then not a Spearman correlation. In our simulations the effect was about 0.02 or less with up to 30% zeros, could go either way with half to 70% zeros, and raised the correlation by 0.1 to 0.6 with 90% zeros.</p>
 
 <table class="facts">
 <tr><th>Verdict</th><td>Real error</td></tr>
-<tr><th>Significance</th><td><strong>Medium</strong> (Size 1 · Reach 1 · Consequence 1 = 3 of 6)<div class="meta" style="margin-top:4px">Basis: Spearman r biased ~+0.08 with many zeros (S); hydroeval ~1,250 downloads/month (R); no rerun (C)</div></td></tr>
+<tr><th>Significance</th><td><strong>Medium</strong> (Size 1 · Reach 1 · Consequence 1 = 3 of 6)<div class="meta" style="margin-top:4px">Basis: Spearman r off by up to about 0.02 with 30% zeros, 0.1 to 0.6 with 90% zeros (S); hydroeval ~1,250 downloads/month (R); no rerun (C)</div></td></tr>
 <tr><th>Outcome</th><td>Open</td></tr>
 
-<tr><th>Where reported</th><td>GitHub issue</td></tr>
+<tr><th>Where reported</th><td>GitHub issue. An option that fixes it (ties_rank_method=&#x27;average&#x27;) was merged to the development branch on 29 December 2026; the default is unchanged and it is not yet released. An earlier pull request by another contributor (#5, September 2026) proposed a similar fix</td></tr>
 <tr><th>Date</th><td>2026-11-18</td></tr>
 </table>
-<p class="meta">A fuller write-up, with the evidence and reproduction code, will be added to this page. Questions and corrections are welcome below.</p>
+<h2>Changes to this entry</h2>
+<p>2 January 2027: we had given one size and direction for the error (about +0.08). It depends on the share of zeros and can go either way. Until a release has the fix, take the correlation from scipy.stats.spearmanr.</p>
+
 <section id="affected" data-entry="hydroeval-non-parametric-kge"></section><script src="/assets/affected.js" defer></script>
 <section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=hydroeval%20non-parametric%20KGE">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>
 <section class="comments"><h2>Discussion</h2><p class="meta" style="display:block">Questions and discussion are welcome: ask other readers, the authors or the maintainer. Authors and developers are especially welcome to reply. Comments use GitHub Discussions (sign in with GitHub). No GitHub account? <a href="/report.html">Write to us</a>.</p>

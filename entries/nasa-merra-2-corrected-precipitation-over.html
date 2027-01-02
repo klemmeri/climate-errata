@@ -16,7 +16,7 @@
 <h2>What it is</h2>
 <p>MERRA-2 is NASA&#x27;s global atmospheric reanalysis. Its corrected precipitation (PRECTOTCORR), which drives the land surface, is adjusted toward NOAA&#x27;s CPC Unified daily gauge analysis over land.</p>
 <h2>Finding</h2>
-<p>About a 20% dry step from 2016 in PRECTOTCORR over Australia, inherited from the CPC Unified gauge analysis (CPCU) that MERRA-2 uses to correct land precipitation. CPCU&#x27;s own gauge-count field shows Australia lost about 95% of its gauges in two steps (2007–08 and 2015–16, e.g. E Australia ~590 → 90). GPCP and GPCC do not show the step, and a gauge-independent reanalysis (NCEP R1) confirms it sits in CPCU.</p>
+<p>About a 20% dry step from 2016 in PRECTOTCORR over Australia, inherited from the CPC Unified gauge analysis (CPCU) that MERRA-2 uses to correct land precipitation. CPCU&#x27;s own gauge-count field shows Australia lost about 95% of its gauges in two steps, in 2007–08 and 2015–16. GPCP and GPCC do not show the step, and a gauge-independent reanalysis (NCEP R1) confirms it sits in CPCU.</p>
 
 <table class="facts">
 <tr><th>Verdict</th><td>Real error (input-data step)</td></tr>
@@ -27,11 +27,11 @@
 <tr><th>Date</th><td>2026-11-20</td></tr>
 </table>
 <h2>Summary</h2>
-<p>MERRA-2 corrects the precipitation that reaches its land surface (PRECTOTCORR) towards the CPC Unified gauge analysis. Over Australia, CPC's gauge input collapsed in 2015–16, and its analysis became about 20% too dry. MERRA-2 PRECTOTCORR tracks CPC to within 1–4% in every year, so it inherits the step, and with it everything the land model computes from that rainfall: soil moisture, runoff and evaporation.</p>
+<p>MERRA-2 corrects the precipitation that reaches its land surface (PRECTOTCORR) towards the CPC Unified gauge analysis. Over Australia, CPC's gauge input collapsed in 2015–16, and its analysis became about 20% too dry. MERRA-2 PRECTOTCORR tracks CPC to within about 4% in every year, so it inherits the step, and with it everything the land model computes from that rainfall: soil moisture, runoff and evaporation.</p>
 
 <h2>What we found</h2>
 <ul>
-<li>CPC's own gauge-count field shows Australia losing about 95% of its daily gauge reports in two steps, 2007–08 and 2015–16 (for example eastern Australia, about 590 → 90). The rain gauges still exist; their reports stopped reaching CPC's analysis.</li>
+<li>CPC's own gauge-count field shows Australia losing about 95% of its daily gauge reports in two steps, 2007–08 and 2015–16 (eastern Australia fell by about 85%, from about 590 to 90). The rain gauges still exist; their reports stopped reaching CPC's analysis.</li>
 <li>Against GPCP, which agrees with the Bureau of Meteorology's national totals to within a few percent, both CPC and MERRA-2 drop sharply in 2016:</li>
 </ul>
 <table class="data">
@@ -41,7 +41,7 @@
 <tr><td>2016–25</td><td>0.805</td><td><b>0.825</b></td></tr>
 </table>
 <ul>
-<li>The step is about <b>−21.5%</b> nationally and largest in the interior (central cells roughly 240–300 → 110–150 mm per year, −40 to −60%). It is smallest on the south-east and south-west coasts.</li>
+<li>The step is about <b>−21.5%</b> nationally compared with 2007–14, and about −14% compared with 2000–06. It is largest in the interior (central cells fell from roughly 240–300 to 110–150 mm per year in 2016–18, a drop of 40 to 60%). It is smallest on the south-east and south-west coasts.</li>
 <li>GPCP and GPCC do not show the step, and a gauge-independent reanalysis (NCEP R1) confirms that it sits in the CPC analysis.</li>
 </ul>
 
@@ -60,6 +60,9 @@
 
 <h2>Reproduce</h2>
 <p>MERRA-2 M2TMNXFLX v5.12.4 monthly PRECTOTCORR (GES DISC, Earthdata login), land points with FRLAND &gt; 0.5, aggregated to GPCP 2.5° cells over 44–10°S, 112–155°E; CPC Unified daily (NOAA PSL) with its gauge-count field; GPCP v2.3 monthly. Each annual total is the cos-latitude-weighted mean over the 115 cells; period values are means of the annual ratios. The year-by-year totals and ratios are in <a href="/data_files/merra2-australia-annual-2000-2025.csv">merra2-australia-annual-2000-2025.csv</a>. The original analysis was run in a browser session that has not been kept; a tested script that rebuilds this file from the public data will be archived here.</p>
+
+<h2>Changes to this entry</h2>
+<p>2 January 2027: added the years the 21.5% is measured from, and limited the figure for the interior to 2016–18. The finding is the same.</p>
 
 <section id="affected" data-entry="nasa-merra-2-corrected-precipitation-over"></section><script src="/assets/affected.js" defer></script>
 <section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=NASA%20MERRA-2%20corrected%20precipitation%20%28PRECTOTCORR%29%20over%20Australia">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>

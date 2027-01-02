@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head><link rel="canonical" href="https://climateerrata.org/entries/climdex-pcic-etccdi-indices.html">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>climdex.pcic ETCCDI indices (feeds HadEX3, CMIP6 index sets): WSDI/CSDI never got the Zhang et al — Climate Errata</title>
-<meta name="description" content="Reported to the developers, still open. WSDI/CSDI never got the Zhang et al. (2005) in-base bootstrap, leaving a spurious base-period step">
+<title>climdex.pcic ETCCDI indices (feeds HadEX3, CMIP6 index sets) — Climate Errata</title>
+<meta name="description" content="Reported to the developers, still open. The warm-spell and cold-spell indices (WSDI and CSDI) are computed without the bootstrap of Zhang et al. (2005)…">
 <link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
 <body>
 <header class="site"><div class="banner"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><path d="M7 27 L13 22 L18 25 L24 15 L29 18 L34 10" fill="none" stroke="#7cc4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 31 L34 31" stroke="currentColor" stroke-opacity=".35" stroke-width="1.6"/><circle cx="24" cy="15" r="5.2" fill="none" stroke="#f4c26b" stroke-width="2.4"/><path d="M27.8 18.8 L31.5 22.5" stroke="#f4c26b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="bt"><span class="bn">Climate Errata</span><span class="tag">Independent, reproducible checks of weather, climate and environmental papers, datasets and code</span><span class="sub">Every finding is tested, sent to the authors or producers first, and recorded openly<span class="by"> · Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, University of Oklahoma</span></span></span></a></div></div>
@@ -14,19 +14,21 @@
 <div class="meta"><span class="pill status st-reported">Reported to the developers, still open</span><span class="pill type">code</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: Medium</a></div>
 
 <h2>What it is</h2>
-<p>climdex.pcic is the R package from the Pacific Climate Impacts Consortium that computes the 27 ETCCDI climate-extremes indices (hot days, warm spells, heavy rain and so on). Its output feeds the HadEX3 global extremes dataset and CMIP6 index sets.</p>
+<p>climdex.pcic is the R package from the Pacific Climate Impacts Consortium that computes the 27 ETCCDI climate-extremes indices (hot days, warm spells, heavy rain and so on). It is one of the standard tools for these indices.</p>
 <h2>Finding</h2>
-<p>WSDI/CSDI never got the Zhang et al. (2005) in-base bootstrap, leaving a spurious base-period step</p>
+<p>The warm-spell and cold-spell indices (WSDI and CSDI) are computed without the bootstrap of Zhang et al. (2005) for years inside the base period. That leaves a false step at the edge of the base period. In made-up data with no trend, values inside the base period come out 24 to 38% lower than later ones (0.7 to 2.6 days a year). Checked in versions 1.1-11 and 1.2-0.</p>
 
 <table class="facts">
 <tr><th>Verdict</th><td>Real error</td></tr>
-<tr><th>Significance</th><td><strong>Medium</strong> (Size 1 · Reach 2 · Consequence 1 = 4 of 6)<div class="meta" style="margin-top:4px">Basis: Spurious base-period step in WSDI/CSDI (S, local to base period); feeds HadEX3 and CMIP6 ETCCDI indices (R); fix proposed (PR #46), not yet merged (C)</div></td></tr>
+<tr><th>Significance</th><td><strong>Medium</strong> (Size 1 · Reach 2 · Consequence 1 = 4 of 6)<div class="meta" style="margin-top:4px">Basis: Spurious base-period step in WSDI/CSDI (S, local to base period); a standard tool for these indices (R); fix proposed (PR #46), not yet merged (C)</div></td></tr>
 <tr><th>Outcome</th><td>Reported</td></tr>
 
 <tr><th>Where reported</th><td>Email + PR #46</td></tr>
 <tr><th>Date</th><td>2026-11-04</td></tr>
 </table>
-<p class="meta">A fuller write-up, with the evidence and reproduction code, will be added to this page. Questions and corrections are welcome below.</p>
+<h2>Changes to this entry</h2>
+<p>2 January 2027: added the size of the step and the versions tested.</p>
+
 <section id="affected" data-entry="climdex-pcic-etccdi-indices"></section><script src="/assets/affected.js" defer></script>
 <section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=climdex.pcic%20ETCCDI%20indices%20%28feeds%20HadEX3%2C%20CMIP6%20index%20sets%29">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>
 <section class="comments"><h2>Discussion</h2><p class="meta" style="display:block">Questions and discussion are welcome: ask other readers, the authors or the maintainer. Authors and developers are especially welcome to reply. Comments use GitHub Discussions (sign in with GitHub). No GitHub account? <a href="/report.html">Write to us</a>.</p>

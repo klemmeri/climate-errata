@@ -1839,7 +1839,7 @@
    "cite": "CDO 2.4.0 (Climate Data Operators, MPI-M)",
    "topic": "ETCCDI percentile indices (TX90p etc.)",
    "outcome": "clean",
-   "note": "Ran ydrunpctl/eca_tx90p and the etccdi_tx90p operator on a synthetic 60-year AR(1) series with a 1961–1990 base. The eca_* operators have no bootstrap, so the in-base exceedance rate is biased low (9.9% vs 10.6% out of base), the known Zhang et al. (2005) effect; this is documented, and CDO's etccdi_* operators apply the bootstrap, giving 10.6% in base vs 10.6% out of base. ydrunpctl percentiles agree with exact percentiles to within about 0.15 K (0.7 K at the ends of the year). No error found."
+   "note": "Ran ydrunpctl/eca_tx90p and the etccdi_tx90p operator on a synthetic 60-year AR(1) series with a 1961–1990 base. The eca_* operators have no bootstrap, so the in-base exceedance rate is biased low (9.9% vs 10.6% out of base), the known Zhang et al. (2005) effect; this is documented, and CDO's etccdi_tx90p operator applies the bootstrap, giving 10.6% in base vs 10.6% out of base. ydrunpctl percentiles agree with exact percentiles to within about 0.15 K (0.7 K at the ends of the year). No error found in these percentile indices. The warm-spell and cold-spell operators do lack the bootstrap; see the register entry."
   },
   {
    "cite": "MetPy 1.7.1 (Unidata), CAPE/CIN family",

@@ -16,18 +16,18 @@
 <h2>What it is</h2>
 <p>CLIMADA is ETH Zurich&#x27;s open-source platform for climate risk assessment. Its tropical-cyclone module models the wind field around a storm track (here the Emanuel–Rotunno 2011 profile).</p>
 <h2>Finding</h2>
-<p>Peak wind in the ER11 profile comes out above the storm track&#x27;s own maximum, by the forward speed plus a Coriolis term that is left out: about 3 to 9 m/s for typical storms, more for fast-moving ones. Winds far from the centre are also too high. ER11 is an optional profile for wind, but it is the default inside the rainfall model of CLIMADA Petals.</p>
+<p>Peak wind in the ER11 profile comes out above the storm track&#x27;s own maximum, by the forward speed plus a Coriolis term that is left out: about 3 to 9 m/s for typical storms, more for fast-moving ones. Winds far from the centre are also too high. ER11 is an optional profile for wind, but it is the default wind profile in the TCR rainfall model of CLIMADA Petals.</p>
 
 <table class="facts">
 <tr><th>Verdict</th><td>Real error</td></tr>
-<tr><th>Significance</th><td><strong>Medium</strong> (Size 1 · Reach 1 · Consequence 1 = 3 of 6)<div class="meta" style="margin-top:4px">Basis: Peak wind about 6-20% above vmax for typical storms (S); ER11 is a non-default option of CLIMADA (R); no rerun (C)</div></td></tr>
+<tr><th>Significance</th><td><strong>Medium</strong> (Size 1 · Reach 1 · Consequence 1 = 3 of 6)<div class="meta" style="margin-top:4px">Basis: Peak wind about 6-20% above vmax for typical storms (S); optional for wind in CLIMADA, default in the TCR rainfall model of CLIMADA Petals (R); no rerun (C)</div></td></tr>
 <tr><th>Outcome</th><td>Open</td></tr>
 
 <tr><th>Where reported</th><td>GitHub #1356<br><a href="https://github.com/CLIMADA-project/climada_python/issues/1356">https://github.com/CLIMADA-project/climada_python/issues/1356</a></td></tr>
 <tr><th>Date</th><td>2026-11-18</td></tr>
 </table>
 <h2>Changes to this entry</h2>
-<p>2 January 2027: explained what the size depends on, and where ER11 is the default. A workaround is the H10 profile with vmax_from_cen=False.</p>
+<p>2 January 2027: revised the sizes slightly, and explained what they depend on, and where ER11 is the default. A workaround is the H10 profile with vmax_from_cen=False.</p>
 
 <section id="affected" data-entry="climada-er11-hurricane-wind-profile"></section><script src="/assets/affected.js" defer></script>
 <section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=CLIMADA%20%28ETH%29%20ER11%20hurricane%20wind%20profile">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>

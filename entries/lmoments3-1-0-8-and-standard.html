@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><link rel="canonical" href="https://climateerrata.org/entries/lmoments3-1-0-8-and-standard.html">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>lmoments3 1.0.8 (Ouranos; L-moment engine behind xclim PWM fits) and standard_precip SPI — Climate Errata</title>
+<title>lmoments3 1.0.8 (Ouranos; can be used by xclim) and standard_precip SPI — Climate Errata</title>
 <meta name="description" content="Reported to the developers, still open. Wakeby distribution: quantile/CDF/PDF use the scale-dependent γ unscaled and reject valid δ&lt;0, so most fitted…">
 <link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
 <body>
@@ -10,7 +10,7 @@
 
 <main><div class="wrap">
 <p class="meta"><a href="/">← Register</a></p>
-<h1>lmoments3 1.0.8 (Ouranos; L-moment engine behind xclim PWM fits) and standard_precip SPI</h1>
+<h1>lmoments3 1.0.8 (Ouranos; can be used by xclim) and standard_precip SPI</h1>
 <div class="meta"><span class="pill status st-reported">Reported to the developers, still open</span><span class="pill type">code</span><a class="pill sig" href="/about.html#significance" title="How significance is scored">Significance: Medium</a></div>
 
 <h2>What it is</h2>
@@ -20,7 +20,7 @@
 
 <table class="facts">
 <tr><th>Verdict</th><td>Real error</td></tr>
-<tr><th>Significance</th><td><strong>Medium</strong> (Size 2 · Reach 1 · Consequence 1 = 4 of 6)<div class="meta" style="margin-top:4px">Basis: Quantiles NaN or 10–60× wrong vs Hosking&#x27;s R lmom (S); Wakeby niche but reachable via xclim and standard_precip (R); errors gross enough to notice, risk in automated pipelines (C)</div></td></tr>
+<tr><th>Significance</th><td><strong>Medium</strong> (Size 2 · Reach 1 · Consequence 1 = 4 of 6)<div class="meta" style="margin-top:4px">Basis: Most 100-year values missing or wrong vs Hosking&#x27;s R lmom, typically by 30 to 300 times for rain in millimetres (S); Wakeby niche but reachable via xclim and standard_precip (R); errors gross enough to notice, risk in automated pipelines (C)</div></td></tr>
 <tr><th>Outcome</th><td>Open</td></tr>
 <tr><th>Fixed on</th><td>2026-11-24</td></tr><tr><th>Fixed in</th><td><a href="https://github.com/e-baumer/standard_precip/releases/tag/v2.0.1">standard_precip v2.0.1 (24 Nov 2026; PR #37). lmoments3 itself is not yet fixed (#34 open).</a></td></tr><tr><th>Affected versions</th><td>standard_precip v2.0.0 and earlier with dist_type=&#x27;wak&#x27; (first affected version not checked); lmoments3 1.0.8 and earlier</td></tr><tr><th>Is the fix retroactive?</th><td>Forward only. standard_precip now computes the Wakeby CDF itself (checked against Hosking&#x27;s R lmom to about 1e-13), so every &#x27;wak&#x27; index changes; rerun with 2.0.1 or later. Direct users of lmoments3.distr.wak are still affected.</td></tr>
 <tr><th>Where reported</th><td>GitHub lmoments3 #34 (open); standard_precip #35 (fixed by the maintainer in 2.0.1, 24 Nov 2026)<br><a href="https://github.com/Ouranosinc/lmoments3/issues/34">https://github.com/Ouranosinc/lmoments3/issues/34</a></td></tr>
@@ -30,7 +30,7 @@
 <p>2 January 2027: the size of the error depends on the units of the data, which the entry had not said. Fixed in standard_precip 2.0.1; still open in lmoments3.</p>
 
 <section id="affected" data-entry="lmoments3-1-0-8-and-standard"></section><script src="/assets/affected.js" defer></script>
-<section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=lmoments3%201.0.8%20%28Ouranos%3B%20L-moment%20engine%20behind%20xclim%20PWM%20fits%29%20and%20standard_precip%20SPI">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>
+<section class="respond" id="respond"><h2>Authors and producers: respond or object</h2><p>If you are an author, data producer or developer of this work and you disagree with this finding, or think we have misread something, <a href="/report.html?kind=response&entry=lmoments3%201.0.8%20%28Ouranos%3B%20can%20be%20used%20by%20xclim%29%20and%20standard_precip%20SPI">send us your response</a>. We review every response promptly. If it shows our finding is wrong, we correct or withdraw the entry openly (see <a href="/policies.html#corrections">Corrections</a>). If you would like your response shown on this page, it is published unedited, with or without your name as you prefer, and never without your permission. You can also reply publicly in the discussion below.</p></section>
 <section class="comments"><h2>Discussion</h2><p class="meta" style="display:block">Questions and discussion are welcome: ask other readers, the authors or the maintainer. Authors and developers are especially welcome to reply. Comments use GitHub Discussions (sign in with GitHub). No GitHub account? <a href="/report.html">Write to us</a>.</p>
 <div class="policy"><b>Found a new error?</b> Please tell the authors or data producers first, or <a href="/report.html">report it to us privately</a>. New error claims posted here may be hidden until the responsible party has been contacted. <a href="/about.html#posting">Posting policy</a></div>
 

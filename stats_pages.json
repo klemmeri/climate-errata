@@ -145,7 +145,7 @@
 },
 {
 "path": "/entries/climdex-pcic-etccdi-indices.html",
-"title": "climdex.pcic ETCCDI indices (feeds HadEX3, CMIP6 index sets)"
+"title": "climdex.pcic ETCCDI indices"
 },
 {
 "path": "/entries/climextremes-risk-ratios-from-two-samples.html",
@@ -273,7 +273,7 @@
 },
 {
 "path": "/entries/lmoments3-1-0-8-and-standard.html",
-"title": "lmoments3 1.0.8 (Ouranos; L-moment engine behind xclim PWM fits) and standard_precip SPI"
+"title": "lmoments3 1.0.8 (Ouranos; can be used by xclim) and standard_precip SPI"
 },
 {
 "path": "/entries/merchant-et-al-2025-environmental-research.html",

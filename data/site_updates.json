@@ -2,6 +2,11 @@
  "_about": "Changes to the Climate Errata website itself (not errata). Newest first. Rendered to updates.html and site-updates.xml by tools/build.py.",
  "updates": [
   {
+   "date": "2027-01-02",
+   "title": "Seventeen entries corrected or made clearer after a second review",
+   "text": "A second AI review went through 25 register entries that had not had one. We changed the wording of 17 so far. Eight had a mistake or an unfair omission, and those are listed on Our mistakes. The others got numbers, versions or limits they lacked. None was withdrawn. Each page has a dated note."
+  },
+  {
    "date": "2027-01-01",
    "title": "Ali et al. 2026 (hurricane rainfall): withdrawn while we recheck it",
    "text": "A second review found that our check did not follow the paper's method. We measured storm size from the total wind, and the paper uses only the rotating part. So we can't say that its main figure fails to reproduce. We have taken off the High rating and the verdict, and the page says what we got wrong. In the first part of a rerun with the paper's definition (2015 to 2019), its figure falls inside our range. We are running the other years, and will then correct our preprint and our PubPeer comment too."

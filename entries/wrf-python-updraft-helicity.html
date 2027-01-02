@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head><link rel="canonical" href="https://climateerrata.org/entries/wrf-python-updraft-helicity.html">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>wrf-python updraft helicity: Updraft helicity is divided by the map factor squared where it should be multiplied — Climate Errata</title>
-<meta name="description" content="Reported to the developers, still open. Updraft helicity is divided by the map factor squared where it should be multiplied. On mid-latitude Lambert…">
+<title>wrf-python updraft helicity — Climate Errata</title>
+<meta name="description" content="Reported to the developers, still open. Updraft helicity is divided by the map factor where it should be multiplied by it, so the result is off by the…">
 <link rel="stylesheet" href="/assets/style.css"><script data-goatcounter="https://climateerrata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
 <body>
 <header class="site"><div class="banner"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><path d="M7 27 L13 22 L18 25 L24 15 L29 18 L34 10" fill="none" stroke="#7cc4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 31 L34 31" stroke="currentColor" stroke-opacity=".35" stroke-width="1.6"/><circle cx="24" cy="15" r="5.2" fill="none" stroke="#f4c26b" stroke-width="2.4"/><path d="M27.8 18.8 L31.5 22.5" stroke="#f4c26b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="bt"><span class="bn">Climate Errata</span><span class="tag">Independent, reproducible checks of weather, climate and environmental papers, datasets and code</span><span class="sub">Every finding is tested, sent to the authors or producers first, and recorded openly<span class="by"> · Maintained by Mark L. Morrissey, Ph.D., Professor Emeritus of Meteorology, University of Oklahoma</span></span></span></a></div></div>
@@ -16,7 +16,7 @@
 <h2>What it is</h2>
 <p>wrf-python is NCAR&#x27;s Python library for post-processing WRF model output. Updraft helicity is a diagnostic used to identify rotating thunderstorms (supercells).</p>
 <h2>Finding</h2>
-<p>Updraft helicity is divided by the map factor squared where it should be multiplied. On mid-latitude Lambert grids the error is usually a few percent. It reaches 10% or more far from the latitude where the map projection is true.</p>
+<p>Updraft helicity is divided by the map factor where it should be multiplied by it, so the result is off by the map factor squared. On mid-latitude Lambert grids the error is usually a few percent. It reaches 10% or more far from the latitude where the map projection is true.</p>
 
 <table class="facts">
 <tr><th>Verdict</th><td>Real error</td></tr>
